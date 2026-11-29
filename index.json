@@ -5045,8 +5045,8 @@
             "bannerUrl": "",
             "iconUrl": "",
             "screenshots": [],
-            "version": 1179648,
-            "size": 795568254
+            "version": 1245184,
+            "size": 798499483
         },
         "010034500641B01C": {
             "id": "010034500641B01C",
@@ -9226,8 +9226,8 @@
             "bannerUrl": "",
             "iconUrl": "",
             "screenshots": [],
-            "version": 65536,
-            "size": 281254295
+            "version": 262144,
+            "size": 308884526
         },
         "010014B0130F2000": {
             "id": "010014B0130F2000",
@@ -15423,8 +15423,8 @@
             "bannerUrl": "",
             "iconUrl": "",
             "screenshots": [],
-            "version": 720896,
-            "size": 1116288056
+            "version": 786432,
+            "size": 1128520693
         },
         "0100B1A00D8CF004": {
             "id": "0100B1A00D8CF004",
@@ -17326,6 +17326,18 @@
             "screenshots": [],
             "version": 0,
             "size": 39582
+        },
+        "01008B002574C800": {
+            "id": "01008B002574C800",
+            "name": "Super Ultimate Fighters X",
+            "publisher": "",
+            "releaseDate": "",
+            "description": "",
+            "bannerUrl": "",
+            "iconUrl": "",
+            "screenshots": [],
+            "version": 65536,
+            "size": 28117422
         },
         "0100F510278FC000": {
             "id": "0100F510278FC000",
@@ -28573,8 +28585,8 @@
             "bannerUrl": "",
             "iconUrl": "",
             "screenshots": [],
-            "version": 458752,
-            "size": 478906055
+            "version": 524288,
+            "size": 475909567
         },
         "0100D28018AB4000": {
             "id": "0100D28018AB4000",
@@ -48028,6 +48040,18 @@
             "version": 0,
             "size": 71675918
         },
+        "01005E7028566000": {
+            "id": "01005E7028566000",
+            "name": "GT Racing Pro",
+            "publisher": "",
+            "releaseDate": "",
+            "description": "",
+            "bannerUrl": "",
+            "iconUrl": "",
+            "screenshots": [],
+            "version": 0,
+            "size": 1215373858
+        },
         "01006D9013842800": {
             "id": "01006D9013842800",
             "name": "Void Gore",
@@ -52797,6 +52821,18 @@
             ],
             "version": 0,
             "size": 66987820
+        },
+        "01007A3028968000": {
+            "id": "01007A3028968000",
+            "name": "ハッピーウィークエンド",
+            "publisher": "",
+            "releaseDate": "",
+            "description": "",
+            "bannerUrl": "",
+            "iconUrl": "",
+            "screenshots": [],
+            "version": 0,
+            "size": 3247971289
         },
         "0100C6A0235D4800": {
             "id": "0100C6A0235D4800",
@@ -62155,8 +62191,8 @@
             "bannerUrl": "",
             "iconUrl": "",
             "screenshots": [],
-            "version": 262144,
-            "size": 80342471
+            "version": 393216,
+            "size": 81333696
         },
         "010068601DC9A000": {
             "id": "010068601DC9A000",
@@ -66486,6 +66522,18 @@
             ],
             "version": 0,
             "size": 124555813
+        },
+        "01007200201C8800": {
+            "id": "01007200201C8800",
+            "name": "Stella of The End",
+            "publisher": "",
+            "releaseDate": "",
+            "description": "",
+            "bannerUrl": "",
+            "iconUrl": "",
+            "screenshots": [],
+            "version": 131072,
+            "size": 104387571
         },
         "0100E390124D9035": {
             "id": "0100E390124D9035",
@@ -97552,6 +97600,18 @@
             ],
             "version": 0,
             "size": 97213730
+        },
+        "01007D70299C8000": {
+            "id": "01007D70299C8000",
+            "name": "ALICE＝ALICE ＆ BAD MEDICINE 危險老師的特別授課 2in1 PACK for Nintendo Switch",
+            "publisher": "",
+            "releaseDate": "",
+            "description": "",
+            "bannerUrl": "",
+            "iconUrl": "",
+            "screenshots": [],
+            "version": 0,
+            "size": 3320097713
         },
         "0100612015862000": {
             "id": "0100612015862000",
@@ -131887,8 +131947,8 @@
             "bannerUrl": "",
             "iconUrl": "",
             "screenshots": [],
-            "version": 65536,
-            "size": 28179663
+            "version": 131072,
+            "size": 28035376
         },
         "0100BD10190C100C": {
             "id": "0100BD10190C100C",
@@ -193152,6 +193212,18 @@
             "version": 0,
             "size": 55769
         },
+        "01006C1022A26800": {
+            "id": "01006C1022A26800",
+            "name": "Call of Glory - Critical Warfare",
+            "publisher": "",
+            "releaseDate": "",
+            "description": "",
+            "bannerUrl": "",
+            "iconUrl": "",
+            "screenshots": [],
+            "version": 65536,
+            "size": 58621774
+        },
         "0100CF300CD14000": {
             "id": "0100CF300CD14000",
             "name": "フライングスライム",
@@ -205780,8 +205852,8 @@
             "bannerUrl": "",
             "iconUrl": "",
             "screenshots": [],
-            "version": 917504,
-            "size": 3994179129
+            "version": 983040,
+            "size": 4493761326
         },
         "0100CDB00C797006": {
             "id": "0100CDB00C797006",
@@ -253378,8 +253450,8 @@
             "bannerUrl": "",
             "iconUrl": "",
             "screenshots": [],
-            "version": 393216,
-            "size": 66500627
+            "version": 458752,
+            "size": 66194100
         },
         "0100930026340800": {
             "id": "0100930026340800",
@@ -256457,8 +256529,8 @@
             "bannerUrl": "",
             "iconUrl": "",
             "screenshots": [],
-            "version": 131072,
-            "size": 156378780
+            "version": 196608,
+            "size": 162146565
         },
         "01006C00110F2800": {
             "id": "01006C00110F2800",
@@ -310911,6 +310983,18 @@
             "version": 0,
             "size": 319499542
         },
+        "01005E7028567004": {
+            "id": "01005E7028567004",
+            "name": "Gt Racing Pro Expansion Pack #4",
+            "publisher": "",
+            "releaseDate": "",
+            "description": "",
+            "bannerUrl": "",
+            "iconUrl": "",
+            "screenshots": [],
+            "version": 0,
+            "size": 39582
+        },
         "010058500B3E1001": {
             "id": "010058500B3E1001",
             "name": "Labyrinth of Refrain꞉ Coven of Dusk - Labyrinth of Refrain꞉ Coven of Dusk - Meel's Manania Pact",
@@ -311043,6 +311127,18 @@
             ],
             "version": 0,
             "size": 1967477351
+        },
+        "010041D01E3E1001": {
+            "id": "010041D01E3E1001",
+            "name": "Stunt Scooter Simulator Boosted Ride",
+            "publisher": "",
+            "releaseDate": "",
+            "description": "",
+            "bannerUrl": "",
+            "iconUrl": "",
+            "screenshots": [],
+            "version": 0,
+            "size": 39582
         },
         "01002EE00DC03003": {
             "id": "01002EE00DC03003",
@@ -346444,15 +346540,15 @@
         },
         "01003DA0254A4800": {
             "id": "01003DA0254A4800",
-            "name": "BlazBlue Entropy Effect X",
+            "name": "Blazblue Entropy Effect X",
             "publisher": "",
             "releaseDate": "",
             "description": "",
             "bannerUrl": "",
             "iconUrl": "",
             "screenshots": [],
-            "version": 458752,
-            "size": 3307529245
+            "version": 720896,
+            "size": 3580256468
         },
         "0100CA4022140800": {
             "id": "0100CA4022140800",
@@ -371437,8 +371533,8 @@
             "bannerUrl": "",
             "iconUrl": "",
             "screenshots": [],
-            "version": 983040,
-            "size": 226034224
+            "version": 1048576,
+            "size": 226039138
         },
         "010059F0195F0000": {
             "id": "010059F0195F0000",
@@ -396206,6 +396302,18 @@
             "version": 262144,
             "size": 198414101
         },
+        "0100BC402704C800": {
+            "id": "0100BC402704C800",
+            "name": "Eternal Palace Sakura",
+            "publisher": "",
+            "releaseDate": "",
+            "description": "",
+            "bannerUrl": "",
+            "iconUrl": "",
+            "screenshots": [],
+            "version": 65536,
+            "size": 731528153
+        },
         "0100960015200000": {
             "id": "0100960015200000",
             "name": "Fallen Knight",
@@ -408990,7 +409098,7 @@
             "bannerUrl": "",
             "iconUrl": "",
             "screenshots": [],
-            "version": 0,
+            "version": 65536,
             "size": 39582
         },
         "01007EE01D93A000": {
@@ -414517,15 +414625,15 @@
         },
         "010024101D628800": {
             "id": "010024101D628800",
-            "name": "WARZONE CHRONICLES VIRTUAL WARFARE SHOOTER",
+            "name": "Warzone Chronicles: Virtual Warfare Shooter",
             "publisher": "",
             "releaseDate": "",
             "description": "",
             "bannerUrl": "",
             "iconUrl": "",
             "screenshots": [],
-            "version": 393216,
-            "size": 62549849
+            "version": 458752,
+            "size": 147002277
         },
         "0100D1C00BC7E000": {
             "id": "0100D1C00BC7E000",
@@ -434253,6 +434361,18 @@
             "version": 0,
             "size": 24366
         },
+        "01009DE023B88800": {
+            "id": "01009DE023B88800",
+            "name": "Dark Deity 2",
+            "publisher": "",
+            "releaseDate": "",
+            "description": "",
+            "bannerUrl": "",
+            "iconUrl": "",
+            "screenshots": [],
+            "version": 196608,
+            "size": 553884197
+        },
         "0100F3B010F56000": {
             "id": "0100F3B010F56000",
             "name": "Rogue Robots",
@@ -441687,8 +441807,8 @@
             "bannerUrl": "",
             "iconUrl": "",
             "screenshots": [],
-            "version": 589824,
-            "size": 582273586
+            "version": 655360,
+            "size": 583619091
         },
         "0100DFF01ED44800": {
             "id": "0100DFF01ED44800",
@@ -467786,6 +467906,18 @@
             "version": 196608,
             "size": 96151273
         },
+        "01005E7028567002": {
+            "id": "01005E7028567002",
+            "name": "Gt Racing Pro Expansion Pack #2",
+            "publisher": "",
+            "releaseDate": "",
+            "description": "",
+            "bannerUrl": "",
+            "iconUrl": "",
+            "screenshots": [],
+            "version": 0,
+            "size": 39582
+        },
         "0100C200163DE000": {
             "id": "0100C200163DE000",
             "name": "Lynn, The Girl Drawn On Puzzles",
@@ -480798,8 +480930,8 @@
             "bannerUrl": "",
             "iconUrl": "",
             "screenshots": [],
-            "version": 196608,
-            "size": 917606954
+            "version": 262144,
+            "size": 929529056
         },
         "01009E700DB2F006": {
             "id": "01009E700DB2F006",
@@ -496957,6 +497089,18 @@
             "version": 0,
             "size": 21083
         },
+        "01005E7028567001": {
+            "id": "01005E7028567001",
+            "name": "Gt Racing Pro Expansion Pack #1",
+            "publisher": "",
+            "releaseDate": "",
+            "description": "",
+            "bannerUrl": "",
+            "iconUrl": "",
+            "screenshots": [],
+            "version": 0,
+            "size": 39582
+        },
         "0100EC2011B9C800": {
             "id": "0100EC2011B9C800",
             "name": "Star Horizon",
@@ -502073,6 +502217,18 @@
             ],
             "version": 0,
             "size": 24127245
+        },
+        "010041D01E3E1003": {
+            "id": "010041D01E3E1003",
+            "name": "Stunt Scooter Simulator Dual Ride",
+            "publisher": "",
+            "releaseDate": "",
+            "description": "",
+            "bannerUrl": "",
+            "iconUrl": "",
+            "screenshots": [],
+            "version": 65536,
+            "size": 39582
         },
         "01004E900B083007": {
             "id": "01004E900B083007",
@@ -529139,6 +529295,18 @@
             "version": 0,
             "size": 32294463
         },
+        "01005EA0163BF004": {
+            "id": "01005EA0163BF004",
+            "name": "Restaurant Tycoon My Cooking Empire Seasons Pack",
+            "publisher": "",
+            "releaseDate": "",
+            "description": "",
+            "bannerUrl": "",
+            "iconUrl": "",
+            "screenshots": [],
+            "version": 0,
+            "size": 39582
+        },
         "01001AC019A0C000": {
             "id": "01001AC019A0C000",
             "name": "Songs of Conquest",
@@ -540978,8 +541146,8 @@
             "bannerUrl": "",
             "iconUrl": "",
             "screenshots": [],
-            "version": 262144,
-            "size": 1039300868
+            "version": 327680,
+            "size": 1064237255
         },
         "01009A601AE3A000": {
             "id": "01009A601AE3A000",
@@ -544790,8 +544958,8 @@
             "bannerUrl": "",
             "iconUrl": "",
             "screenshots": [],
-            "version": 524288,
-            "size": 15776102
+            "version": 589824,
+            "size": 15576226
         },
         "0100C0400F40C000": {
             "id": "0100C0400F40C000",
@@ -553881,6 +554049,18 @@
             "screenshots": [],
             "version": 131072,
             "size": 135314087
+        },
+        "01006C1022A27001": {
+            "id": "01006C1022A27001",
+            "name": "Call Of Glory Critical Warfare Elite Combat Weapon Pack",
+            "publisher": "",
+            "releaseDate": "",
+            "description": "",
+            "bannerUrl": "",
+            "iconUrl": "",
+            "screenshots": [],
+            "version": 0,
+            "size": 39582
         },
         "010005301A348000": {
             "id": "010005301A348000",
@@ -564864,8 +565044,8 @@
             "bannerUrl": "",
             "iconUrl": "",
             "screenshots": [],
-            "version": 327680,
-            "size": 796659927
+            "version": 393216,
+            "size": 805311691
         },
         "01009120155CD002": {
             "id": "01009120155CD002",
@@ -578651,6 +578831,18 @@
             ],
             "version": 0,
             "size": 258076424
+        },
+        "01005E7028567003": {
+            "id": "01005E7028567003",
+            "name": "Gt Racing Pro Expansion Pack #3",
+            "publisher": "",
+            "releaseDate": "",
+            "description": "",
+            "bannerUrl": "",
+            "iconUrl": "",
+            "screenshots": [],
+            "version": 0,
+            "size": 39582
         },
         "0100080021954000": {
             "id": "0100080021954000",
@@ -602577,6 +602769,18 @@
             ],
             "version": 0,
             "size": 222802851
+        },
+        "010099C02A7E4800": {
+            "id": "010099C02A7E4800",
+            "name": "Golf Up Oasis",
+            "publisher": "",
+            "releaseDate": "",
+            "description": "",
+            "bannerUrl": "",
+            "iconUrl": "",
+            "screenshots": [],
+            "version": 65536,
+            "size": 45374876
         },
         "010089D017A0A800": {
             "id": "010089D017A0A800",
@@ -628612,6 +628816,18 @@
             "version": 0,
             "size": 303033731
         },
+        "010041D01E3E1004": {
+            "id": "010041D01E3E1004",
+            "name": "Stunt Scooter Simulator Golden Ride",
+            "publisher": "",
+            "releaseDate": "",
+            "description": "",
+            "bannerUrl": "",
+            "iconUrl": "",
+            "screenshots": [],
+            "version": 65536,
+            "size": 39582
+        },
         "01005BF021726000": {
             "id": "01005BF021726000",
             "name": "Arcade Archives GANGBUSTERS",
@@ -629335,8 +629551,8 @@
             "bannerUrl": "",
             "iconUrl": "",
             "screenshots": [],
-            "version": 1966080,
-            "size": 2848110650
+            "version": 2031616,
+            "size": 3031692061
         },
         "010029200AB1D001": {
             "id": "010029200AB1D001",
@@ -634862,8 +635078,8 @@
             "bannerUrl": "",
             "iconUrl": "",
             "screenshots": [],
-            "version": 393216,
-            "size": 1152805092
+            "version": 458752,
+            "size": 858026178
         },
         "01009D3018550800": {
             "id": "01009D3018550800",
@@ -637239,8 +637455,8 @@
             "bannerUrl": "",
             "iconUrl": "",
             "screenshots": [],
-            "version": 196608,
-            "size": 1115593763
+            "version": 262144,
+            "size": 1092508311
         },
         "010018100F688800": {
             "id": "010018100F688800",
@@ -640552,6 +640768,18 @@
             "version": 131072,
             "size": 21614163
         },
+        "01007D70299C8800": {
+            "id": "01007D70299C8800",
+            "name": "ALICE＝ALICE ＆ BAD MEDICINE 危險老師的特別授課 2in1 PACK for Nintendo Switch",
+            "publisher": "",
+            "releaseDate": "",
+            "description": "",
+            "bannerUrl": "",
+            "iconUrl": "",
+            "screenshots": [],
+            "version": 65536,
+            "size": 44898780
+        },
         "0100E05011350800": {
             "id": "0100E05011350800",
             "name": "WINGSPAN",
@@ -641986,8 +642214,8 @@
             "bannerUrl": "",
             "iconUrl": "",
             "screenshots": [],
-            "version": 393216,
-            "size": 628509114
+            "version": 458752,
+            "size": 628508429
         },
         "010033F01FCCA800": {
             "id": "010033F01FCCA800",
@@ -642672,12 +642900,17 @@
         "0100DCF013740000": {
             "id": "0100DCF013740000",
             "name": "Nickelodeon All-Star Brawl",
-            "publisher": "",
-            "releaseDate": "",
-            "description": "",
-            "bannerUrl": "",
-            "iconUrl": "",
-            "screenshots": [],
+            "publisher": "Game Mill",
+            "releaseDate": "20211005",
+            "description": "Brawl it out as your favorite Nickelodeon characters in bombastic platform battles! With a power-packed cast of heroes from the Nickelodeon universe, face-off with all-stars from SpongeBob Squarepants, Teenage Mutant Ninja Turtles, The Loud House, Danny Phantom, Aaahh!!! Real Monsters, The Wild Thornberrys, Hey Arnold!, Rugrats, and more to determine ultimate animation dominance. With unique move sets and attacks inspired by their personalities, each character has an individual style of play enabling endless action for Nickelodeon’s legion of fans. Select your favorite and then let the intense brawls begin with online and local multiplayer action.\n \n• Playable characters include SpongeBob, Lincoln Loud, Ninja Turtles Michelangelo and Leonardo, Oblina from Aaahh!!! Real Monsters, Invader Zim, and many more!\n• 20 themed levels like Jellyfish Field from the Spongebob Squarepants series, Technodrome from Teenage Mutant Ninja Turtles series, plus many more!\n• Each character offers a completely different and innovative playstyle and move set drawn from their lovable personalities\n• Battle your friends locally with up to 4 players simultaneously or in online competitive multiplayer",
+            "bannerUrl": "https://api.nlib.cc/nx/0100DCF013740000/banner",
+            "iconUrl": "https://api.nlib.cc/nx/0100DCF013740000/icon/200",
+            "screenshots": [
+                "https://api.nlib.cc/nx/0100DCF013740000/screen/1",
+                "https://api.nlib.cc/nx/0100DCF013740000/screen/2",
+                "https://api.nlib.cc/nx/0100DCF013740000/screen/3",
+                "https://api.nlib.cc/nx/0100DCF013740000/screen/4"
+            ],
             "version": 0,
             "size": 2492777650
         },
