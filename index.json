@@ -66344,15 +66344,15 @@
         },
         "010013C00E930800": {
             "id": "010013C00E930800",
-            "name": "Hollow Knight: Silksong – Nintendo Switch 2 Edition",
+            "name": "Hollow Knight: Silksong",
             "publisher": "",
             "releaseDate": "",
             "description": "",
             "bannerUrl": "",
             "iconUrl": "",
             "screenshots": [],
-            "version": 655360,
-            "size": 339431112
+            "version": 720896,
+            "size": 339439907
         },
         "01004670143D8000": {
             "id": "01004670143D8000",
@@ -284568,6 +284568,18 @@
             "version": 0,
             "size": 407659404
         },
+        "010077701D773007": {
+            "id": "010077701D773007",
+            "name": "Bowling Fever Expansion Pack #7",
+            "publisher": "",
+            "releaseDate": "",
+            "description": "",
+            "bannerUrl": "",
+            "iconUrl": "",
+            "screenshots": [],
+            "version": 0,
+            "size": 39582
+        },
         "010040F019AF3005": {
             "id": "010040F019AF3005",
             "name": "The Treflik Family Magic Shoes",
@@ -300832,17 +300844,12 @@
         "0100AE7012B5E000": {
             "id": "0100AE7012B5E000",
             "name": "동방스펠버블",
-            "publisher": "ARC SYSTEM WORKS",
-            "releaseDate": "20201015",
+            "publisher": "",
+            "releaseDate": "",
             "description": "",
-            "bannerUrl": "https://api.nlib.cc/nx/0100AE7012B5E000/banner",
-            "iconUrl": "https://api.nlib.cc/nx/0100AE7012B5E000/icon/200",
-            "screenshots": [
-                "https://api.nlib.cc/nx/0100AE7012B5E000/screen/1",
-                "https://api.nlib.cc/nx/0100AE7012B5E000/screen/2",
-                "https://api.nlib.cc/nx/0100AE7012B5E000/screen/3",
-                "https://api.nlib.cc/nx/0100AE7012B5E000/screen/4"
-            ],
+            "bannerUrl": "",
+            "iconUrl": "",
+            "screenshots": [],
             "version": 0,
             "size": 1104167133
         },
@@ -346745,8 +346752,8 @@
             "bannerUrl": "",
             "iconUrl": "",
             "screenshots": [],
-            "version": 196608,
-            "size": 2162573351
+            "version": 262144,
+            "size": 2196656922
         },
         "01003A8019D75004": {
             "id": "01003A8019D75004",
@@ -464467,8 +464474,8 @@
             "bannerUrl": "",
             "iconUrl": "",
             "screenshots": [],
-            "version": 2490368,
-            "size": 432246406
+            "version": 2555904,
+            "size": 430491847
         },
         "010003E0099AC000": {
             "id": "010003E0099AC000",
@@ -467881,6 +467888,18 @@
             ],
             "version": 0,
             "size": 471826036
+        },
+        "010077701D773006": {
+            "id": "010077701D773006",
+            "name": "Bowling Fever Expansion Pack #6",
+            "publisher": "",
+            "releaseDate": "",
+            "description": "",
+            "bannerUrl": "",
+            "iconUrl": "",
+            "screenshots": [],
+            "version": 0,
+            "size": 39582
         },
         "010074C021211001": {
             "id": "010074C021211001",
@@ -543283,8 +543302,8 @@
             "bannerUrl": "",
             "iconUrl": "",
             "screenshots": [],
-            "version": 4325376,
-            "size": 3977079840
+            "version": 4390912,
+            "size": 3977075005
         },
         "0100A720148A0000": {
             "id": "0100A720148A0000",
