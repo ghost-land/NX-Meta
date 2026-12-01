@@ -77677,8 +77677,8 @@
             "bannerUrl": "",
             "iconUrl": "",
             "screenshots": [],
-            "version": 65536,
-            "size": 309472221
+            "version": 131072,
+            "size": 150637335
         },
         "0100118016036800": {
             "id": "0100118016036800",
@@ -300844,12 +300844,17 @@
         "0100AE7012B5E000": {
             "id": "0100AE7012B5E000",
             "name": "동방스펠버블",
-            "publisher": "",
-            "releaseDate": "",
+            "publisher": "ARC SYSTEM WORKS",
+            "releaseDate": "20201015",
             "description": "",
-            "bannerUrl": "",
-            "iconUrl": "",
-            "screenshots": [],
+            "bannerUrl": "https://api.nlib.cc/nx/0100AE7012B5E000/banner",
+            "iconUrl": "https://api.nlib.cc/nx/0100AE7012B5E000/icon/200",
+            "screenshots": [
+                "https://api.nlib.cc/nx/0100AE7012B5E000/screen/1",
+                "https://api.nlib.cc/nx/0100AE7012B5E000/screen/2",
+                "https://api.nlib.cc/nx/0100AE7012B5E000/screen/3",
+                "https://api.nlib.cc/nx/0100AE7012B5E000/screen/4"
+            ],
             "version": 0,
             "size": 1104167133
         },
@@ -322905,8 +322910,8 @@
             "bannerUrl": "",
             "iconUrl": "",
             "screenshots": [],
-            "version": 131072,
-            "size": 76189564
+            "version": 196608,
+            "size": 76548860
         },
         "01004C6017F64000": {
             "id": "01004C6017F64000",
@@ -370552,6 +370557,18 @@
             "version": 0,
             "size": 112842653
         },
+        "0100E000276F6800": {
+            "id": "0100E000276F6800",
+            "name": "The Wolf Among Us Remastered",
+            "publisher": "",
+            "releaseDate": "",
+            "description": "",
+            "bannerUrl": "",
+            "iconUrl": "",
+            "screenshots": [],
+            "version": 65536,
+            "size": 713488298
+        },
         "0100D37011F42800": {
             "id": "0100D37011F42800",
             "name": "My Forged Wedding",
@@ -417087,8 +417104,8 @@
             "bannerUrl": "",
             "iconUrl": "",
             "screenshots": [],
-            "version": 131072,
-            "size": 275746775
+            "version": 196608,
+            "size": 281476512
         },
         "01002C902277107F": {
             "id": "01002C902277107F",
@@ -470249,8 +470266,8 @@
             "bannerUrl": "",
             "iconUrl": "",
             "screenshots": [],
-            "version": 65536,
-            "size": 52946956
+            "version": 131072,
+            "size": 53193805
         },
         "0100148018130800": {
             "id": "0100148018130800",
@@ -583978,8 +583995,8 @@
             "bannerUrl": "",
             "iconUrl": "",
             "screenshots": [],
-            "version": 1638400,
-            "size": 135020589
+            "version": 1703936,
+            "size": 136788120
         },
         "01004D600AC15004": {
             "id": "01004D600AC15004",
@@ -617521,6 +617538,18 @@
             "screenshots": [],
             "version": 65536,
             "size": 19584128
+        },
+        "0100E000276F6000": {
+            "id": "0100E000276F6000",
+            "name": "The Wolf Among Us Remastered",
+            "publisher": "",
+            "releaseDate": "",
+            "description": "",
+            "bannerUrl": "",
+            "iconUrl": "",
+            "screenshots": [],
+            "version": 0,
+            "size": 9603596259
         },
         "010041B00D180000": {
             "id": "010041B00D180000",
