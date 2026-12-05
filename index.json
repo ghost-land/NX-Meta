@@ -9226,8 +9226,8 @@
             "bannerUrl": "",
             "iconUrl": "",
             "screenshots": [],
-            "version": 262144,
-            "size": 308884526
+            "version": 327680,
+            "size": 310695134
         },
         "010014B0130F2000": {
             "id": "010014B0130F2000",
@@ -30449,8 +30449,8 @@
             "bannerUrl": "",
             "iconUrl": "",
             "screenshots": [],
-            "version": 65536,
-            "size": 226646009
+            "version": 196608,
+            "size": 226350586
         },
         "0100FF500E738000": {
             "id": "0100FF500E738000",
@@ -39534,8 +39534,8 @@
             "bannerUrl": "",
             "iconUrl": "",
             "screenshots": [],
-            "version": 196608,
-            "size": 482016415
+            "version": 262144,
+            "size": 548117787
         },
         "0100D1900EC8112D": {
             "id": "0100D1900EC8112D",
@@ -40554,8 +40554,8 @@
             "bannerUrl": "",
             "iconUrl": "",
             "screenshots": [],
-            "version": 262144,
-            "size": 355786719
+            "version": 327680,
+            "size": 368301232
         },
         "010081B01A5B6000": {
             "id": "010081B01A5B6000",
@@ -54793,8 +54793,8 @@
             "bannerUrl": "",
             "iconUrl": "",
             "screenshots": [],
-            "version": 327680,
-            "size": 2179879544
+            "version": 393216,
+            "size": 2300556209
         },
         "01001BB014EB6000": {
             "id": "01001BB014EB6000",
@@ -163142,15 +163142,15 @@
         },
         "0100863026B86800": {
             "id": "0100863026B86800",
-            "name": "Under The Island",
+            "name": "UNDER THE ISLAND",
             "publisher": "",
             "releaseDate": "",
             "description": "",
             "bannerUrl": "",
             "iconUrl": "",
             "screenshots": [],
-            "version": 458752,
-            "size": 48531863
+            "version": 524288,
+            "size": 49540023
         },
         "0100F680116A2000": {
             "id": "0100F680116A2000",
@@ -219021,8 +219021,8 @@
             "bannerUrl": "",
             "iconUrl": "",
             "screenshots": [],
-            "version": 1245184,
-            "size": 766042826
+            "version": 1441792,
+            "size": 795467179
         },
         "01000DD01A47C800": {
             "id": "01000DD01A47C800",
@@ -262200,6 +262200,18 @@
             "screenshots": [],
             "version": 0,
             "size": 56543
+        },
+        "0100A1A029580800": {
+            "id": "0100A1A029580800",
+            "name": "brw-sopp_v131072",
+            "publisher": "",
+            "releaseDate": "",
+            "description": "",
+            "bannerUrl": "",
+            "iconUrl": "",
+            "screenshots": [],
+            "version": 131072,
+            "size": 49790329
         },
         "01004DB016A96000": {
             "id": "01004DB016A96000",
@@ -324683,6 +324695,18 @@
             "version": 0,
             "size": 55655
         },
+        "01009A401BDEB004": {
+            "id": "01009A401BDEB004",
+            "name": "Astral Ascent Arven The Wolf Blade",
+            "publisher": "",
+            "releaseDate": "",
+            "description": "",
+            "bannerUrl": "",
+            "iconUrl": "",
+            "screenshots": [],
+            "version": 0,
+            "size": 39588
+        },
         "0100969005E98000": {
             "id": "0100969005E98000",
             "name": "60 Seconds!",
@@ -344461,6 +344485,18 @@
             "version": 65536,
             "size": 336341108
         },
+        "0100A1A029580000": {
+            "id": "0100A1A029580000",
+            "name": "brw-sopp",
+            "publisher": "",
+            "releaseDate": "",
+            "description": "",
+            "bannerUrl": "",
+            "iconUrl": "",
+            "screenshots": [],
+            "version": 0,
+            "size": 195307435
+        },
         "010091D01E6DE000": {
             "id": "010091D01E6DE000",
             "name": "Fantasy Friends: Dream Worlds",
@@ -358999,6 +359035,18 @@
             "screenshots": [],
             "version": 0,
             "size": 39619
+        },
+        "010008402AC02800": {
+            "id": "010008402AC02800",
+            "name": "STEEL VANGUARD:Project ARES",
+            "publisher": "",
+            "releaseDate": "",
+            "description": "",
+            "bannerUrl": "",
+            "iconUrl": "",
+            "screenshots": [],
+            "version": 65536,
+            "size": 184005060
         },
         "01002F501B66C000": {
             "id": "01002F501B66C000",
