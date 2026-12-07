@@ -131883,8 +131883,8 @@
             "bannerUrl": "",
             "iconUrl": "",
             "screenshots": [],
-            "version": 196608,
-            "size": 119143276
+            "version": 262144,
+            "size": 171916848
         },
         "0100E6000F0A6000": {
             "id": "0100E6000F0A6000",
@@ -132535,17 +132535,12 @@
         "0100358015762000": {
             "id": "0100358015762000",
             "name": "CLOSER",
-            "publisher": "2P Games",
-            "releaseDate": "20210729",
-            "description": "CLOSER is a creative adventure game.\n\nThis is a game with distinctive art and gameplay. It contains a lot of creative designs.\n\nThe game tries to make it interesting without fighting. Players need to think about how to accomplish by \"winning by cleverness\".\n\nEach section of the game will have a different experience and gameplay, so that players can experience freshness in every part, and can think about emotional cues of the current mood of the character.\n\nThroughout the game, players need to avoid crisis brought by the enemy, and use some knowledge to deal with the challenges of solving puzzles.\n\nI hope that through this game, everyone will care for those people whose hearts have been traumatized.",
-            "bannerUrl": "https://api.nlib.cc/nx/0100358015762000/banner",
-            "iconUrl": "https://api.nlib.cc/nx/0100358015762000/icon/200",
-            "screenshots": [
-                "https://api.nlib.cc/nx/0100358015762000/screen/1",
-                "https://api.nlib.cc/nx/0100358015762000/screen/2",
-                "https://api.nlib.cc/nx/0100358015762000/screen/3",
-                "https://api.nlib.cc/nx/0100358015762000/screen/4"
-            ],
+            "publisher": "",
+            "releaseDate": "",
+            "description": "",
+            "bannerUrl": "",
+            "iconUrl": "",
+            "screenshots": [],
             "version": 0,
             "size": 83563029
         },
