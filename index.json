@@ -60311,6 +60311,18 @@
             "version": 0,
             "size": 115316262
         },
+        "01006CD023AE8800": {
+            "id": "01006CD023AE8800",
+            "name": "Re-Volt",
+            "publisher": "",
+            "releaseDate": "",
+            "description": "",
+            "bannerUrl": "",
+            "iconUrl": "",
+            "screenshots": [],
+            "version": 131072,
+            "size": 122942675
+        },
         "0100EBD016F1A000": {
             "id": "0100EBD016F1A000",
             "name": "Clan O'Conall and the Crown of the Stag",
@@ -131883,8 +131895,8 @@
             "bannerUrl": "",
             "iconUrl": "",
             "screenshots": [],
-            "version": 262144,
-            "size": 171916848
+            "version": 327680,
+            "size": 230150787
         },
         "0100E6000F0A6000": {
             "id": "0100E6000F0A6000",
@@ -132535,12 +132547,17 @@
         "0100358015762000": {
             "id": "0100358015762000",
             "name": "CLOSER",
-            "publisher": "",
-            "releaseDate": "",
-            "description": "",
-            "bannerUrl": "",
-            "iconUrl": "",
-            "screenshots": [],
+            "publisher": "2P Games",
+            "releaseDate": "20210729",
+            "description": "CLOSER is a creative adventure game.\n\nThis is a game with distinctive art and gameplay. It contains a lot of creative designs.\n\nThe game tries to make it interesting without fighting. Players need to think about how to accomplish by \"winning by cleverness\".\n\nEach section of the game will have a different experience and gameplay, so that players can experience freshness in every part, and can think about emotional cues of the current mood of the character.\n\nThroughout the game, players need to avoid crisis brought by the enemy, and use some knowledge to deal with the challenges of solving puzzles.\n\nI hope that through this game, everyone will care for those people whose hearts have been traumatized.",
+            "bannerUrl": "https://api.nlib.cc/nx/0100358015762000/banner",
+            "iconUrl": "https://api.nlib.cc/nx/0100358015762000/icon/200",
+            "screenshots": [
+                "https://api.nlib.cc/nx/0100358015762000/screen/1",
+                "https://api.nlib.cc/nx/0100358015762000/screen/2",
+                "https://api.nlib.cc/nx/0100358015762000/screen/3",
+                "https://api.nlib.cc/nx/0100358015762000/screen/4"
+            ],
             "version": 0,
             "size": 83563029
         },
@@ -175825,8 +175842,8 @@
             "bannerUrl": "",
             "iconUrl": "",
             "screenshots": [],
-            "version": 1310720,
-            "size": 26586592326
+            "version": 1376256,
+            "size": 26582131055
         },
         "0100EAA00DB9B001": {
             "id": "0100EAA00DB9B001",
@@ -224960,8 +224977,8 @@
             "bannerUrl": "",
             "iconUrl": "",
             "screenshots": [],
-            "version": 196608,
-            "size": 41572484
+            "version": 262144,
+            "size": 43306208
         },
         "0100AE500E76B007": {
             "id": "0100AE500E76B007",
@@ -278605,6 +278622,18 @@
             ],
             "version": 0,
             "size": 315697495
+        },
+        "01006CD023AE8000": {
+            "id": "01006CD023AE8000",
+            "name": "Re-Volt Remastered",
+            "publisher": "",
+            "releaseDate": "",
+            "description": "",
+            "bannerUrl": "",
+            "iconUrl": "",
+            "screenshots": [],
+            "version": 0,
+            "size": 143246201
         },
         "0100B870126CF005": {
             "id": "0100B870126CF005",
@@ -463265,6 +463294,18 @@
             "version": 0,
             "size": 56565
         },
+        "0100434022E6A000": {
+            "id": "0100434022E6A000",
+            "name": "brw-mwsh",
+            "publisher": "",
+            "releaseDate": "",
+            "description": "",
+            "bannerUrl": "",
+            "iconUrl": "",
+            "screenshots": [],
+            "version": 0,
+            "size": 667589686
+        },
         "010055901174105C": {
             "id": "010055901174105C",
             "name": "モンスターハンターライズ - 追加ボイス「ロンディーネ」",
@@ -464937,8 +464978,8 @@
             "bannerUrl": "",
             "iconUrl": "",
             "screenshots": [],
-            "version": 65536,
-            "size": 117861132
+            "version": 131072,
+            "size": 121673454
         },
         "0100A4B0197FE000": {
             "id": "0100A4B0197FE000",
@@ -530937,6 +530978,18 @@
             "version": 0,
             "size": 39582
         },
+        "0100434022E6A800": {
+            "id": "0100434022E6A800",
+            "name": "brw-mwsh_v131072",
+            "publisher": "",
+            "releaseDate": "",
+            "description": "",
+            "bannerUrl": "",
+            "iconUrl": "",
+            "screenshots": [],
+            "version": 131072,
+            "size": 348489330
+        },
         "0100B8B012ECA000": {
             "id": "0100B8B012ECA000",
             "name": "S.N.I.P.E.R. - Hunter Scope",
@@ -536124,15 +536177,15 @@
         },
         "0100C0401921A800": {
             "id": "0100C0401921A800",
-            "name": "River City꞉ Rival Showdown",
+            "name": "River City: Rival Showdown",
             "publisher": "",
             "releaseDate": "",
             "description": "",
             "bannerUrl": "",
             "iconUrl": "",
             "screenshots": [],
-            "version": 196608,
-            "size": 53846463
+            "version": 262144,
+            "size": 60292648
         },
         "0100E5200D1A2000": {
             "id": "0100E5200D1A2000",
@@ -596079,8 +596132,8 @@
             "bannerUrl": "",
             "iconUrl": "",
             "screenshots": [],
-            "version": 65536,
-            "size": 9729839
+            "version": 131072,
+            "size": 124342710
         },
         "010020A01D8E3002": {
             "id": "010020A01D8E3002",
