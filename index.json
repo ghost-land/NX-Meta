@@ -5045,8 +5045,8 @@
             "bannerUrl": "",
             "iconUrl": "",
             "screenshots": [],
-            "version": 1245184,
-            "size": 798499483
+            "version": 1310720,
+            "size": 801314372
         },
         "010034500641B01C": {
             "id": "010034500641B01C",
@@ -7162,6 +7162,18 @@
             "version": 0,
             "size": 55646
         },
+        "010066801DFB906D": {
+            "id": "010066801DFB906D",
+            "name": "Jigsaw Masterpieces 2 Dogs Traveling Through Breathtaking Scenery",
+            "publisher": "",
+            "releaseDate": "",
+            "description": "",
+            "bannerUrl": "",
+            "iconUrl": "",
+            "screenshots": [],
+            "version": 0,
+            "size": 39582
+        },
         "010042900A8CC000": {
             "id": "010042900A8CC000",
             "name": "Robonauts ロボノーツ",
@@ -7238,8 +7250,8 @@
             "bannerUrl": "",
             "iconUrl": "",
             "screenshots": [],
-            "version": 1966080,
-            "size": 112911073
+            "version": 2031616,
+            "size": 114392817
         },
         "0100230005A52000": {
             "id": "0100230005A52000",
@@ -9675,8 +9687,8 @@
             "bannerUrl": "",
             "iconUrl": "",
             "screenshots": [],
-            "version": 131072,
-            "size": 525240979
+            "version": 196608,
+            "size": 673030934
         },
         "0100EE701756B001": {
             "id": "0100EE701756B001",
@@ -14207,8 +14219,8 @@
             "bannerUrl": "",
             "iconUrl": "",
             "screenshots": [],
-            "version": 131072,
-            "size": 54265304
+            "version": 196608,
+            "size": 590707707
         },
         "0100C0200A4C0800": {
             "id": "0100C0200A4C0800",
@@ -26188,6 +26200,18 @@
             "version": 0,
             "size": 55620
         },
+        "0100AD301A982800": {
+            "id": "0100AD301A982800",
+            "name": "Telenet Shooting Collection",
+            "publisher": "",
+            "releaseDate": "",
+            "description": "",
+            "bannerUrl": "",
+            "iconUrl": "",
+            "screenshots": [],
+            "version": 65536,
+            "size": 11181698
+        },
         "01007D901FF7C000": {
             "id": "01007D901FF7C000",
             "name": "Riviera: The Promised Land",
@@ -34370,15 +34394,15 @@
         },
         "01004150200CE800": {
             "id": "01004150200CE800",
-            "name": "FAITH The Unholy Trinity",
+            "name": "FAITH: The Unholy Trinity",
             "publisher": "",
             "releaseDate": "",
             "description": "",
             "bannerUrl": "",
             "iconUrl": "",
             "screenshots": [],
-            "version": 65536,
-            "size": 32077798
+            "version": 131072,
+            "size": 30309888
         },
         "01006A6017B38000": {
             "id": "01006A6017B38000",
@@ -35656,8 +35680,8 @@
             "bannerUrl": "",
             "iconUrl": "",
             "screenshots": [],
-            "version": 262144,
-            "size": 1151041377
+            "version": 327680,
+            "size": 1949202491
         },
         "0100A0600B0F2000": {
             "id": "0100A0600B0F2000",
@@ -52490,8 +52514,8 @@
             "bannerUrl": "",
             "iconUrl": "",
             "screenshots": [],
-            "version": 524288,
-            "size": 248462729
+            "version": 720896,
+            "size": 241237427
         },
         "0100B7F01AF59001": {
             "id": "0100B7F01AF59001",
@@ -66483,8 +66507,8 @@
             "bannerUrl": "",
             "iconUrl": "",
             "screenshots": [],
-            "version": 720896,
-            "size": 339439907
+            "version": 786432,
+            "size": 634229709
         },
         "01004670143D8000": {
             "id": "01004670143D8000",
@@ -66835,6 +66859,18 @@
             ],
             "version": 0,
             "size": 139395081
+        },
+        "0100316025376000": {
+            "id": "0100316025376000",
+            "name": "Dome Keeper",
+            "publisher": "",
+            "releaseDate": "",
+            "description": "",
+            "bannerUrl": "",
+            "iconUrl": "",
+            "screenshots": [],
+            "version": 0,
+            "size": 431400592
         },
         "01006E001823D006": {
             "id": "01006E001823D006",
@@ -81594,6 +81630,18 @@
             "version": 0,
             "size": 58586
         },
+        "0100C52013C3C800": {
+            "id": "0100C52013C3C800",
+            "name": "Kickerinho World",
+            "publisher": "",
+            "releaseDate": "",
+            "description": "",
+            "bannerUrl": "",
+            "iconUrl": "",
+            "screenshots": [],
+            "version": 65536,
+            "size": 25166148
+        },
         "0100415020915003": {
             "id": "0100415020915003",
             "name": "Flight Simulator Delivery Cargo Business Powerlift Cargo",
@@ -83651,6 +83699,23 @@
             "screenshots": [],
             "version": 0,
             "size": 56611
+        },
+        "0100AC201F96A000": {
+            "id": "0100AC201F96A000",
+            "name": "Mousebusters",
+            "publisher": "Odencat",
+            "releaseDate": "20260624",
+            "description": "◆ Welcome to Mousebusters!\nYou just moved into your new place, and are excited to settle in…when all of a sudden, you get turned into a mouse! Thankfully, you soon meet a fellow rodent who knows how to help.\nHe asks you to call him “Chief,” and explains that there’s only one way to break the curse: by ridding the whole apartment building of the ghosts that haunt its inhabitants!\n\n◆ Get to Know Your New Neighbors\nIn each apartment, you'll find a different ghost—but it won't be that easy to track them down. It seems they prey on negative emotions, so in order to smoke them out, you'll have to do some major recon to figure out each resident's biggest insecurities. Just don't get caught!\n\n◆ A Partner You Can Count On\nLuckily, you won't have to go it alone, because you'll be in frequent contact with the Chief throughout each mission. From his comfy desk at HQ, he'll offer plenty of guidance and comedic commentary as you scour the building and solve puzzles to find each ghost.\n\n◆ Engage in Ghost-Zapping Action!\nOnce you've tracked down the source of each resident's woes, you'll have to whip out your trusty ray gun and perform a good ol' fashioned exorcism. Protect yourself from projectiles while targeting their weak points to expose their spectral cores!\n\n◆ Venture Down the Rabbit Hole\nOver the course of your investigations, you'll slowly uncover more and more evidence that suggests something far more ominous is going on with this building...and it seems the Chief knows more about the curse than he's letting on. Just how deep does this conspiracy go?",
+            "bannerUrl": "https://api.nlib.cc/nx/0100AC201F96A000/banner",
+            "iconUrl": "https://api.nlib.cc/nx/0100AC201F96A000/icon/200",
+            "screenshots": [
+                "https://api.nlib.cc/nx/0100AC201F96A000/screen/1",
+                "https://api.nlib.cc/nx/0100AC201F96A000/screen/2",
+                "https://api.nlib.cc/nx/0100AC201F96A000/screen/3",
+                "https://api.nlib.cc/nx/0100AC201F96A000/screen/4"
+            ],
+            "version": 0,
+            "size": 104375384
         },
         "010031F006E76000": {
             "id": "010031F006E76000",
@@ -98017,8 +98082,8 @@
             "bannerUrl": "",
             "iconUrl": "",
             "screenshots": [],
-            "version": 983040,
-            "size": 2858333450
+            "version": 1048576,
+            "size": 2865248097
         },
         "01006B0016AD7086": {
             "id": "01006B0016AD7086",
@@ -112196,6 +112261,18 @@
             "version": 0,
             "size": 43571352
         },
+        "01001C70249B8000": {
+            "id": "01001C70249B8000",
+            "name": "x",
+            "publisher": "",
+            "releaseDate": "",
+            "description": "",
+            "bannerUrl": "",
+            "iconUrl": "",
+            "screenshots": [],
+            "version": 0,
+            "size": 5899177263
+        },
         "0100E4A01548D00B": {
             "id": "0100E4A01548D00B",
             "name": "MONARK - MONARK꞉ Protagonist's Formal Wear",
@@ -117972,8 +118049,8 @@
             "bannerUrl": "",
             "iconUrl": "",
             "screenshots": [],
-            "version": 262144,
-            "size": 898518265
+            "version": 327680,
+            "size": 880623167
         },
         "0100D2400AFB0000": {
             "id": "0100D2400AFB0000",
@@ -118989,8 +119066,8 @@
             "bannerUrl": "",
             "iconUrl": "",
             "screenshots": [],
-            "version": 262144,
-            "size": 78642494
+            "version": 327680,
+            "size": 148760802
         },
         "0100AAA00DD4C800": {
             "id": "0100AAA00DD4C800",
@@ -134979,6 +135056,18 @@
             "version": 0,
             "size": 55604
         },
+        "0100AC201F96A800": {
+            "id": "0100AC201F96A800",
+            "name": "Mousebusters",
+            "publisher": "",
+            "releaseDate": "",
+            "description": "",
+            "bannerUrl": "",
+            "iconUrl": "",
+            "screenshots": [],
+            "version": 65536,
+            "size": 104034232
+        },
         "0100CDB01E748800": {
             "id": "0100CDB01E748800",
             "name": "雷納提斯",
@@ -136021,8 +136110,8 @@
             "bannerUrl": "",
             "iconUrl": "",
             "screenshots": [],
-            "version": 1441792,
-            "size": 2347671732
+            "version": 1507328,
+            "size": 2360745298
         },
         "0100E8500AD59217": {
             "id": "0100E8500AD59217",
@@ -148093,8 +148182,8 @@
             "bannerUrl": "",
             "iconUrl": "",
             "screenshots": [],
-            "version": 65536,
-            "size": 298341788
+            "version": 131072,
+            "size": 310830891
         },
         "0100459009A2B004": {
             "id": "0100459009A2B004",
@@ -167291,8 +167380,8 @@
             "bannerUrl": "",
             "iconUrl": "",
             "screenshots": [],
-            "version": 262144,
-            "size": 331626010
+            "version": 327680,
+            "size": 337236136
         },
         "0100F30013BFD003": {
             "id": "0100F30013BFD003",
@@ -189619,15 +189708,15 @@
         },
         "01001F302542E800": {
             "id": "01001F302542E800",
-            "name": "Nightmare The Lunatic",
+            "name": "Nightmare: The Lunatic",
             "publisher": "",
             "releaseDate": "",
             "description": "",
             "bannerUrl": "",
             "iconUrl": "",
             "screenshots": [],
-            "version": 65536,
-            "size": 79807139
+            "version": 196608,
+            "size": 74600746
         },
         "0100D37009B8A800": {
             "id": "0100D37009B8A800",
@@ -216449,8 +216538,8 @@
             "bannerUrl": "",
             "iconUrl": "",
             "screenshots": [],
-            "version": 131072,
-            "size": 203395257
+            "version": 196608,
+            "size": 298751194
         },
         "010045E0112D0000": {
             "id": "010045E0112D0000",
@@ -224082,8 +224171,8 @@
             "bannerUrl": "",
             "iconUrl": "",
             "screenshots": [],
-            "version": 524288,
-            "size": 1111662154
+            "version": 720896,
+            "size": 1166467630
         },
         "01003DB01ADE8000": {
             "id": "01003DB01ADE8000",
@@ -225266,6 +225355,18 @@
             "screenshots": [],
             "version": 0,
             "size": 39619
+        },
+        "010030B0289BC800": {
+            "id": "010030B0289BC800",
+            "name": "Gods With Guns",
+            "publisher": "",
+            "releaseDate": "",
+            "description": "",
+            "bannerUrl": "",
+            "iconUrl": "",
+            "screenshots": [],
+            "version": 65536,
+            "size": 63262936
         },
         "0100B4D00E6B1004": {
             "id": "0100B4D00E6B1004",
@@ -258839,8 +258940,8 @@
             "bannerUrl": "",
             "iconUrl": "",
             "screenshots": [],
-            "version": 1048576,
-            "size": 388070651
+            "version": 1310720,
+            "size": 391837003
         },
         "0100196016944000": {
             "id": "0100196016944000",
@@ -259370,8 +259471,8 @@
             "bannerUrl": "",
             "iconUrl": "",
             "screenshots": [],
-            "version": 327680,
-            "size": 66254257
+            "version": 393216,
+            "size": 66210702
         },
         "0100717014938000": {
             "id": "0100717014938000",
@@ -267487,15 +267588,15 @@
         },
         "0100806017562800": {
             "id": "0100806017562800",
-            "name": "OshiRabu꞉ Waifus Over Husbandos + Love･or･die",
+            "name": "OshiRabu: Waifus Over Husbandos + Love･or･die",
             "publisher": "",
             "releaseDate": "",
             "description": "",
             "bannerUrl": "",
             "iconUrl": "",
             "screenshots": [],
-            "version": 65536,
-            "size": 14521942
+            "version": 131072,
+            "size": 68696239
         },
         "0100126006EF0000": {
             "id": "0100126006EF0000",
@@ -272595,6 +272696,18 @@
             ],
             "version": 0,
             "size": 107800515
+        },
+        "0100316025376800": {
+            "id": "0100316025376800",
+            "name": "Dome Keeper",
+            "publisher": "",
+            "releaseDate": "",
+            "description": "",
+            "bannerUrl": "",
+            "iconUrl": "",
+            "screenshots": [],
+            "version": 65536,
+            "size": 95040781
         },
         "01005EE0036ED011": {
             "id": "01005EE0036ED011",
@@ -280224,8 +280337,8 @@
             "bannerUrl": "",
             "iconUrl": "",
             "screenshots": [],
-            "version": 131072,
-            "size": 169191485
+            "version": 196608,
+            "size": 173144338
         },
         "0100F7D00A1BC800": {
             "id": "0100F7D00A1BC800",
@@ -305819,8 +305932,8 @@
             "bannerUrl": "",
             "iconUrl": "",
             "screenshots": [],
-            "version": 589824,
-            "size": 408756021
+            "version": 655360,
+            "size": 411373496
         },
         "0100250018710000": {
             "id": "0100250018710000",
@@ -320140,8 +320253,8 @@
             "bannerUrl": "",
             "iconUrl": "",
             "screenshots": [],
-            "version": 2031616,
-            "size": 1386728656
+            "version": 2097152,
+            "size": 1382579611
         },
         "0100DA4017FC2000": {
             "id": "0100DA4017FC2000",
@@ -320685,8 +320798,8 @@
             "bannerUrl": "",
             "iconUrl": "",
             "screenshots": [],
-            "version": 393216,
-            "size": 1049508555
+            "version": 458752,
+            "size": 1099462236
         },
         "0100068010226800": {
             "id": "0100068010226800",
@@ -322508,6 +322621,18 @@
             "screenshots": [],
             "version": 65536,
             "size": 182024967
+        },
+        "01004B9026D16000": {
+            "id": "01004B9026D16000",
+            "name": "DYNAMIC CHORD 動態和弦 feat.Liar-S Remaster edition",
+            "publisher": "",
+            "releaseDate": "",
+            "description": "",
+            "bannerUrl": "",
+            "iconUrl": "",
+            "screenshots": [],
+            "version": 0,
+            "size": 3471184087
         },
         "01001A700C83301A": {
             "id": "01001A700C83301A",
@@ -351032,8 +351157,8 @@
             "bannerUrl": "",
             "iconUrl": "",
             "screenshots": [],
-            "version": 589824,
-            "size": 388574042
+            "version": 655360,
+            "size": 388574202
         },
         "010009D018A07002": {
             "id": "010009D018A07002",
@@ -362625,8 +362750,8 @@
             "bannerUrl": "",
             "iconUrl": "",
             "screenshots": [],
-            "version": 1835008,
-            "size": 111113041
+            "version": 1900544,
+            "size": 115009312
         },
         "01003CE01B40B002": {
             "id": "01003CE01B40B002",
@@ -369398,8 +369523,8 @@
             "bannerUrl": "",
             "iconUrl": "",
             "screenshots": [],
-            "version": 262144,
-            "size": 1373443269
+            "version": 327680,
+            "size": 1363461012
         },
         "0100CC401A16D07B": {
             "id": "0100CC401A16D07B",
@@ -379228,8 +379353,8 @@
             "bannerUrl": "",
             "iconUrl": "",
             "screenshots": [],
-            "version": 327680,
-            "size": 430158357
+            "version": 393216,
+            "size": 430414910
         },
         "0100BDD02A9CE000": {
             "id": "0100BDD02A9CE000",
@@ -413042,8 +413167,8 @@
             "bannerUrl": "",
             "iconUrl": "",
             "screenshots": [],
-            "version": 327680,
-            "size": 822676642
+            "version": 458752,
+            "size": 823545498
         },
         "01002C001564501C": {
             "id": "01002C001564501C",
@@ -422787,8 +422912,8 @@
             "bannerUrl": "",
             "iconUrl": "",
             "screenshots": [],
-            "version": 131072,
-            "size": 121960674
+            "version": 262144,
+            "size": 100067378
         },
         "0100A4D0146B2000": {
             "id": "0100A4D0146B2000",
@@ -432525,6 +432650,18 @@
             "version": 0,
             "size": 31977959
         },
+        "0100FB0029F3E000": {
+            "id": "0100FB0029F3E000",
+            "name": "Shikhondo: BluePieta",
+            "publisher": "",
+            "releaseDate": "",
+            "description": "",
+            "bannerUrl": "",
+            "iconUrl": "",
+            "screenshots": [],
+            "version": 0,
+            "size": 719914968
+        },
         "010016A00AEC1219": {
             "id": "010016A00AEC1219",
             "name": "WARRIORS OROCHI 4 - Scenario Pack 1",
@@ -437112,8 +437249,8 @@
             "bannerUrl": "",
             "iconUrl": "",
             "screenshots": [],
-            "version": 1900544,
-            "size": 2250647921
+            "version": 1966080,
+            "size": 2247125490
         },
         "0100B0401174311F": {
             "id": "0100B0401174311F",
@@ -477013,8 +477150,8 @@
             "bannerUrl": "",
             "iconUrl": "",
             "screenshots": [],
-            "version": 393216,
-            "size": 381616166
+            "version": 458752,
+            "size": 443860812
         },
         "0100E3100450E800": {
             "id": "0100E3100450E800",
@@ -501832,6 +501969,18 @@
             ],
             "version": 0,
             "size": 1340342147
+        },
+        "01007CC01F1EE000": {
+            "id": "01007CC01F1EE000",
+            "name": "brw-yazs",
+            "publisher": "",
+            "releaseDate": "",
+            "description": "",
+            "bannerUrl": "",
+            "iconUrl": "",
+            "screenshots": [],
+            "version": 0,
+            "size": 3046605909
         },
         "010033801EF3B01A": {
             "id": "010033801EF3B01A",
@@ -535640,8 +535789,8 @@
             "bannerUrl": "",
             "iconUrl": "",
             "screenshots": [],
-            "version": 262144,
-            "size": 511965088
+            "version": 327680,
+            "size": 512566997
         },
         "010019D010F0F06C": {
             "id": "010019D010F0F06C",
@@ -551442,8 +551591,8 @@
             "bannerUrl": "",
             "iconUrl": "",
             "screenshots": [],
-            "version": 327680,
-            "size": 246934483
+            "version": 393216,
+            "size": 247010008
         },
         "0100C9600D028800": {
             "id": "0100C9600D028800",
@@ -553365,8 +553514,8 @@
                 "https://api.nlib.cc/nx/0100C3A013840000/screen/3",
                 "https://api.nlib.cc/nx/0100C3A013840000/screen/4"
             ],
-            "version": 0,
-            "size": 4096174553
+            "version": 262144,
+            "size": 1210883872
         },
         "01007CD014C52000": {
             "id": "01007CD014C52000",
@@ -575167,8 +575316,8 @@
             "bannerUrl": "",
             "iconUrl": "",
             "screenshots": [],
-            "version": 393216,
-            "size": 4649756748
+            "version": 458752,
+            "size": 4800919992
         },
         "010036900D0AE000": {
             "id": "010036900D0AE000",
@@ -606455,8 +606604,8 @@
             "bannerUrl": "",
             "iconUrl": "",
             "screenshots": [],
-            "version": 131072,
-            "size": 84760857
+            "version": 196608,
+            "size": 84623021
         },
         "010059B017F9E000": {
             "id": "010059B017F9E000",
@@ -607793,8 +607942,8 @@
             "bannerUrl": "",
             "iconUrl": "",
             "screenshots": [],
-            "version": 1638400,
-            "size": 193863383
+            "version": 1703936,
+            "size": 195555346
         },
         "01004950197B3068": {
             "id": "01004950197B3068",
@@ -639120,8 +639269,8 @@
             "bannerUrl": "",
             "iconUrl": "",
             "screenshots": [],
-            "version": 720896,
-            "size": 1088597177
+            "version": 786432,
+            "size": 1088593696
         },
         "0100DB00117BA800": {
             "id": "0100DB00117BA800",
@@ -649067,8 +649216,8 @@
             "bannerUrl": "",
             "iconUrl": "",
             "screenshots": [],
-            "version": 1572864,
-            "size": 2492089228
+            "version": 1638400,
+            "size": 2503849062
         },
         "010009900947B00E": {
             "id": "010009900947B00E",

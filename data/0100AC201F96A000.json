@@ -1,0 +1,18 @@
+{
+  "name": "Mousebusters",
+  "publisher": "Odencat",
+  "releaseDate": "20260624",
+  "description": "◆ Welcome to Mousebusters!\nYou just moved into your new place, and are excited to settle in…when all of a sudden, you get turned into a mouse! Thankfully, you soon meet a fellow rodent who knows how to help.\nHe asks you to call him “Chief,” and explains that there’s only one way to break the curse: by ridding the whole apartment building of the ghosts that haunt its inhabitants!\n\n◆ Get to Know Your New Neighbors\nIn each apartment, you'll find a different ghost—but it won't be that easy to track them down. It seems they prey on negative emotions, so in order to smoke them out, you'll have to do some major recon to figure out each resident's biggest insecurities. Just don't get caught!\n\n◆ A Partner You Can Count On\nLuckily, you won't have to go it alone, because you'll be in frequent contact with the Chief throughout each mission. From his comfy desk at HQ, he'll offer plenty of guidance and comedic commentary as you scour the building and solve puzzles to find each ghost.\n\n◆ Engage in Ghost-Zapping Action!\nOnce you've tracked down the source of each resident's woes, you'll have to whip out your trusty ray gun and perform a good ol' fashioned exorcism. Protect yourself from projectiles while targeting their weak points to expose their spectral cores!\n\n◆ Venture Down the Rabbit Hole\nOver the course of your investigations, you'll slowly uncover more and more evidence that suggests something far more ominous is going on with this building...and it seems the Chief knows more about the curse than he's letting on. Just how deep does this conspiracy go?",
+  "bannerUrl": "http://api.nlib.cc/nx/0100AC201F96A000/banner",
+  "iconUrl": "https://api.nlib.cc/nx/0100AC201F96A000/icon/200",
+  "screenshots": [
+    "http://api.nlib.cc/nx/0100AC201F96A000/screen/1",
+    "http://api.nlib.cc/nx/0100AC201F96A000/screen/2",
+    "http://api.nlib.cc/nx/0100AC201F96A000/screen/3",
+    "http://api.nlib.cc/nx/0100AC201F96A000/screen/4",
+    "http://api.nlib.cc/nx/0100AC201F96A000/screen/5",
+    "http://api.nlib.cc/nx/0100AC201F96A000/screen/6"
+  ],
+  "version": 0,
+  "size": 104375384
+}
