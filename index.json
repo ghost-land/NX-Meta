@@ -57477,8 +57477,8 @@
             "bannerUrl": "",
             "iconUrl": "",
             "screenshots": [],
-            "version": 393216,
-            "size": 469456733
+            "version": 458752,
+            "size": 474908321
         },
         "01003DD00F94A000": {
             "id": "01003DD00F94A000",
@@ -83108,8 +83108,8 @@
             "bannerUrl": "",
             "iconUrl": "",
             "screenshots": [],
-            "version": 131072,
-            "size": 815018722
+            "version": 196608,
+            "size": 815248336
         },
         "010064701E116000": {
             "id": "010064701E116000",
@@ -157057,6 +157057,18 @@
             "version": 65536,
             "size": 30265480
         },
+        "0100F7001520A000": {
+            "id": "0100F7001520A000",
+            "name": "Elements Destiny",
+            "publisher": "",
+            "releaseDate": "",
+            "description": "",
+            "bannerUrl": "",
+            "iconUrl": "",
+            "screenshots": [],
+            "version": 0,
+            "size": 2715183916
+        },
         "01002B00111A2000": {
             "id": "01002B00111A2000",
             "name": "Hyrule Warriors: Age of Calamity",
@@ -195757,6 +195769,18 @@
             "version": 131072,
             "size": 7337237356
         },
+        "01009C1027CE4800": {
+            "id": "01009C1027CE4800",
+            "name": "小金井荘と金色の揚羽蝶",
+            "publisher": "",
+            "releaseDate": "",
+            "description": "",
+            "bannerUrl": "",
+            "iconUrl": "",
+            "screenshots": [],
+            "version": 65536,
+            "size": 436955132
+        },
         "010025A01EC1D001": {
             "id": "010025A01EC1D001",
             "name": "SUSHI Race More Toppings Race Pack",
@@ -196021,6 +196045,18 @@
             "screenshots": [],
             "version": 196608,
             "size": 56831777
+        },
+        "01001E50163AA000": {
+            "id": "01001E50163AA000",
+            "name": "Fallen City Brawl",
+            "publisher": "",
+            "releaseDate": "",
+            "description": "",
+            "bannerUrl": "",
+            "iconUrl": "",
+            "screenshots": [],
+            "version": 0,
+            "size": 447017028
         },
         "010079200E85D452": {
             "id": "010079200E85D452",
@@ -197420,6 +197456,18 @@
             ],
             "version": 0,
             "size": 1394111777
+        },
+        "0100F7001520A800": {
+            "id": "0100F7001520A800",
+            "name": "Elements Destiny",
+            "publisher": "",
+            "releaseDate": "",
+            "description": "",
+            "bannerUrl": "",
+            "iconUrl": "",
+            "screenshots": [],
+            "version": 131072,
+            "size": 253789563
         },
         "0100A8701AFE4000": {
             "id": "0100A8701AFE4000",
@@ -222335,6 +222383,18 @@
             ],
             "version": 0,
             "size": 309429880
+        },
+        "01007FF023A0E000": {
+            "id": "01007FF023A0E000",
+            "name": "薄桜鬼異聞 ベレジンスキーの魔女",
+            "publisher": "",
+            "releaseDate": "",
+            "description": "",
+            "bannerUrl": "",
+            "iconUrl": "",
+            "screenshots": [],
+            "version": 0,
+            "size": 2740912827
         },
         "0100C79018ABA800": {
             "id": "0100C79018ABA800",
@@ -253374,8 +253434,8 @@
             "bannerUrl": "",
             "iconUrl": "",
             "screenshots": [],
-            "version": 2359296,
-            "size": 926776080
+            "version": 2424832,
+            "size": 930444547
         },
         "0100E21011447003": {
             "id": "0100E21011447003",
@@ -293009,8 +293069,8 @@
             "bannerUrl": "",
             "iconUrl": "",
             "screenshots": [],
-            "version": 3080192,
-            "size": 3724570585
+            "version": 3145728,
+            "size": 3731742869
         },
         "0100920016E24000": {
             "id": "0100920016E24000",
@@ -350950,6 +351010,18 @@
             "version": 0,
             "size": 7991562402
         },
+        "01009C1027CE4000": {
+            "id": "01009C1027CE4000",
+            "name": "小金井荘と金色の揚羽蝶",
+            "publisher": "",
+            "releaseDate": "",
+            "description": "",
+            "bannerUrl": "",
+            "iconUrl": "",
+            "screenshots": [],
+            "version": 0,
+            "size": 2175188144
+        },
         "0100060013786800": {
             "id": "0100060013786800",
             "name": "MazM꞉ The Phantom of the Opera",
@@ -362383,8 +362455,8 @@
             "bannerUrl": "",
             "iconUrl": "",
             "screenshots": [],
-            "version": 196608,
-            "size": 255509104
+            "version": 262144,
+            "size": 262232789
         },
         "0100713010E7A000": {
             "id": "0100713010E7A000",
@@ -381210,6 +381282,18 @@
             "screenshots": [],
             "version": 0,
             "size": 55687
+        },
+        "01007FF023A0E800": {
+            "id": "01007FF023A0E800",
+            "name": "薄桜鬼異聞 ベレジンスキーの魔女",
+            "publisher": "",
+            "releaseDate": "",
+            "description": "",
+            "bannerUrl": "",
+            "iconUrl": "",
+            "screenshots": [],
+            "version": 65536,
+            "size": 227818710
         },
         "0100BD4014D8C000": {
             "id": "0100BD4014D8C000",
@@ -410040,8 +410124,8 @@
             "bannerUrl": "",
             "iconUrl": "",
             "screenshots": [],
-            "version": 8650752,
-            "size": 18986001843
+            "version": 8781824,
+            "size": 19804447174
         },
         "010073C01AF35001": {
             "id": "010073C01AF35001",
@@ -465401,8 +465485,8 @@
             "bannerUrl": "",
             "iconUrl": "",
             "screenshots": [],
-            "version": 2555904,
-            "size": 430491847
+            "version": 2621440,
+            "size": 430588399
         },
         "010003E0099AC000": {
             "id": "010003E0099AC000",
@@ -486595,8 +486679,8 @@
             "bannerUrl": "",
             "iconUrl": "",
             "screenshots": [],
-            "version": 65536,
-            "size": 30868046
+            "version": 131072,
+            "size": 29703330
         },
         "0100D9500FC67008": {
             "id": "0100D9500FC67008",
@@ -501325,15 +501409,15 @@
         },
         "0100D560102C8800": {
             "id": "0100D560102C8800",
-            "name": "BioShock Infinite꞉ The Complete Edition",
+            "name": "BioShock Infinite: The Complete Edition",
             "publisher": "",
             "releaseDate": "",
             "description": "",
             "bannerUrl": "",
             "iconUrl": "",
             "screenshots": [],
-            "version": 65536,
-            "size": 14391337434
+            "version": 131072,
+            "size": 14651212782
         },
         "010070A015100000": {
             "id": "010070A015100000",
@@ -505324,8 +505408,8 @@
             "bannerUrl": "",
             "iconUrl": "",
             "screenshots": [],
-            "version": 327680,
-            "size": 391911862
+            "version": 393216,
+            "size": 400150510
         },
         "010025C0145D4000": {
             "id": "010025C0145D4000",
@@ -548859,6 +548943,18 @@
             "version": 0,
             "size": 27574979
         },
+        "01004EB020804800": {
+            "id": "01004EB020804800",
+            "name": "Alter Age",
+            "publisher": "",
+            "releaseDate": "",
+            "description": "",
+            "bannerUrl": "",
+            "iconUrl": "",
+            "screenshots": [],
+            "version": 65536,
+            "size": 49117372
+        },
         "0100336016172000": {
             "id": "0100336016172000",
             "name": "Repentant",
@@ -561927,8 +562023,8 @@
             "bannerUrl": "",
             "iconUrl": "",
             "screenshots": [],
-            "version": 131072,
-            "size": 2686346443
+            "version": 196608,
+            "size": 2695360382
         },
         "010087A021031001": {
             "id": "010087A021031001",
@@ -638694,8 +638790,8 @@
             "bannerUrl": "",
             "iconUrl": "",
             "screenshots": [],
-            "version": 262144,
-            "size": 1092508311
+            "version": 327680,
+            "size": 1093840354
         },
         "010018100F688800": {
             "id": "010018100F688800",
