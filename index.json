@@ -281903,17 +281903,12 @@
         "0100806017374000": {
             "id": "0100806017374000",
             "name": "Defend the Rook",
-            "publisher": "Goblinz Studio",
-            "releaseDate": "20220414",
-            "description": "- Deploy your heroes to outsmart the enemy -\nEnjoy challenging tactics whilst fighting through waves of enemies.\nTurn the tables on the invaders with the aid of devastating spells! Overcome the odds and outsmart the enemy.\n\n- Build and upgrade your towers to survive the onslaught -\nTo survive you'll need to utilize more than just your heroes wit and prowess! Careful placement of towers and upgrades will be necessary to ensure victory.\n\n- Place traps and barricades to defend your castle -\nUse these wisely to funnel and confuse the invaders. Wreak havoc amongst their ranks and break up their carefully manicured ranks!\n\n- Become a champion to save the kingdom -\nDo you have what it takes to save the land? Jump right in and enjoy a set of procedurally generated roguelike turn-based battles like no other! Every battle fought is unique.",
-            "bannerUrl": "https://api.nlib.cc/nx/0100806017374000/banner",
-            "iconUrl": "https://api.nlib.cc/nx/0100806017374000/icon/200",
-            "screenshots": [
-                "https://api.nlib.cc/nx/0100806017374000/screen/1",
-                "https://api.nlib.cc/nx/0100806017374000/screen/2",
-                "https://api.nlib.cc/nx/0100806017374000/screen/3",
-                "https://api.nlib.cc/nx/0100806017374000/screen/4"
-            ],
+            "publisher": "",
+            "releaseDate": "",
+            "description": "",
+            "bannerUrl": "",
+            "iconUrl": "",
+            "screenshots": [],
             "version": 0,
             "size": 357480054
         },
@@ -294975,6 +294970,23 @@
             "screenshots": [],
             "version": 0,
             "size": 55636
+        },
+        "01001D7027CCC000": {
+            "id": "01001D7027CCC000",
+            "name": "Culdcept The First Saturn Tribute",
+            "publisher": "Clear River Games",
+            "releaseDate": "20260908",
+            "description": "RETURN TO THE BEGINNING \nThe original Culdcept was released in 1997; a combination of digital board game and deck building, it saw numerous sequels, but that very first game never left Japan, until now!\n\nROLL THE DICE \nCuldcept The First uses a die (or two sometimes!) to move around the game board, with the aim of gathering a target amount of magic, then returning to the castle to win.  \nThe spaces on the board are land which can be claimed by summoning a creature to defend them. Land comes in four different colors representing terrain types; these in turn match the creatures’ alignments. Land can also be upgraded, granting additional advantages to its owner.\n\nOVER 300 CARDS \nIf an opponent lands on your space, they can either pay a toll or attack your creature with one of their own. In these battles, players can also use special item cards to maximize their chances of winning. Your deck or “book,” consists of 50 cards of various types, with a total of over 300!\n\nNEW FEATURES\nRewind: Jump back in time.\nQuick Save & Load: available anytime during the game.\nBonus Pack: Get more reward cards after a match.\nReveal Hands: Keep an eye on yours hand and your opponents'.\n\nSTORY \nHumanity was prosperous on the continent of Bablashca. But when mysterious stone tablets appear – fragments of the powerful ancient book, Culdcept –  chaos and conflict follow. \nA lone youth arises to bring peace to the land, and you get to follow along!",
+            "bannerUrl": "https://api.nlib.cc/nx/01001D7027CCC000/banner",
+            "iconUrl": "https://api.nlib.cc/nx/01001D7027CCC000/icon/200",
+            "screenshots": [
+                "https://api.nlib.cc/nx/01001D7027CCC000/screen/1",
+                "https://api.nlib.cc/nx/01001D7027CCC000/screen/2",
+                "https://api.nlib.cc/nx/01001D7027CCC000/screen/3",
+                "https://api.nlib.cc/nx/01001D7027CCC000/screen/4"
+            ],
+            "version": 0,
+            "size": 989968895
         },
         "01008DC019F7A000": {
             "id": "01008DC019F7A000",
@@ -351407,8 +351419,8 @@
             "bannerUrl": "",
             "iconUrl": "",
             "screenshots": [],
-            "version": 65536,
-            "size": 26435748
+            "version": 131072,
+            "size": 27381398
         },
         "0100CC401A16D0AD": {
             "id": "0100CC401A16D0AD",
@@ -505724,12 +505736,17 @@
         "0100CB4016B92000": {
             "id": "0100CB4016B92000",
             "name": "妄想科学ADV CHAOS;CHILD",
-            "publisher": "",
-            "releaseDate": "",
+            "publisher": "MAGES.",
+            "releaseDate": "20220224",
             "description": "",
-            "bannerUrl": "",
-            "iconUrl": "",
-            "screenshots": [],
+            "bannerUrl": "https://api.nlib.cc/nx/0100CB4016B92000/banner",
+            "iconUrl": "https://api.nlib.cc/nx/0100CB4016B92000/icon/200",
+            "screenshots": [
+                "https://api.nlib.cc/nx/0100CB4016B92000/screen/1",
+                "https://api.nlib.cc/nx/0100CB4016B92000/screen/2",
+                "https://api.nlib.cc/nx/0100CB4016B92000/screen/3",
+                "https://api.nlib.cc/nx/0100CB4016B92000/screen/4"
+            ],
             "version": 0,
             "size": 2431830682
         },
@@ -551423,8 +551440,8 @@
             "bannerUrl": "",
             "iconUrl": "",
             "screenshots": [],
-            "version": 327680,
-            "size": 368301232
+            "version": 393216,
+            "size": 425124217
         },
         "01005FE019034000": {
             "id": "01005FE019034000",
