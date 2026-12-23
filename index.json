@@ -5885,8 +5885,8 @@
             "bannerUrl": "",
             "iconUrl": "",
             "screenshots": [],
-            "version": 131072,
-            "size": 456520085
+            "version": 196608,
+            "size": 464194320
         },
         "0100B5B00E77C000": {
             "id": "0100B5B00E77C000",
@@ -19631,6 +19631,18 @@
             "screenshots": [],
             "version": 65536,
             "size": 180627336
+        },
+        "0100CBB027BA500C": {
+            "id": "0100CBB027BA500C",
+            "name": "Avatar Legends The Fighting Game Winter Support Pack",
+            "publisher": "",
+            "releaseDate": "",
+            "description": "",
+            "bannerUrl": "",
+            "iconUrl": "",
+            "screenshots": [],
+            "version": 0,
+            "size": 39588
         },
         "0100916016740000": {
             "id": "0100916016740000",
@@ -35998,6 +36010,18 @@
             "version": 0,
             "size": 74340120
         },
+        "01006A402AAC6000": {
+            "id": "01006A402AAC6000",
+            "name": "Croc's World Construction Kit 3",
+            "publisher": "",
+            "releaseDate": "",
+            "description": "",
+            "bannerUrl": "",
+            "iconUrl": "",
+            "screenshots": [],
+            "version": 0,
+            "size": 93045027
+        },
         "010014001E572000": {
             "id": "010014001E572000",
             "name": "Hike Adventures",
@@ -38455,6 +38479,18 @@
             "screenshots": [],
             "version": 65536,
             "size": 18828125
+        },
+        "01006230239A5003": {
+            "id": "01006230239A5003",
+            "name": "Fishing Simulator 2025 Quest Boost",
+            "publisher": "",
+            "releaseDate": "",
+            "description": "",
+            "bannerUrl": "",
+            "iconUrl": "",
+            "screenshots": [],
+            "version": 0,
+            "size": 39582
         },
         "010009F01F05E000": {
             "id": "010009F01F05E000",
@@ -54775,6 +54811,18 @@
             "screenshots": [],
             "version": 0,
             "size": 23197
+        },
+        "01006A402AAC6800": {
+            "id": "01006A402AAC6800",
+            "name": "Croc's World Construction Kit 3",
+            "publisher": "",
+            "releaseDate": "",
+            "description": "",
+            "bannerUrl": "",
+            "iconUrl": "",
+            "screenshots": [],
+            "version": 131072,
+            "size": 49023415
         },
         "01006E90198A2800": {
             "id": "01006E90198A2800",
@@ -135028,6 +135076,18 @@
             "version": 0,
             "size": 56959
         },
+        "0100CBB027BA500B": {
+            "id": "0100CBB027BA500B",
+            "name": "Avatar Legends The Fighting Game Baby Support Pack",
+            "publisher": "",
+            "releaseDate": "",
+            "description": "",
+            "bannerUrl": "",
+            "iconUrl": "",
+            "screenshots": [],
+            "version": 0,
+            "size": 39588
+        },
         "0100BD801C336000": {
             "id": "0100BD801C336000",
             "name": "Super Ultimate Fighters",
@@ -145019,6 +145079,18 @@
             "screenshots": [],
             "version": 0,
             "size": 55865
+        },
+        "01006230239A5002": {
+            "id": "01006230239A5002",
+            "name": "Fishing Simulator 2025 Big Catch",
+            "publisher": "",
+            "releaseDate": "",
+            "description": "",
+            "bannerUrl": "",
+            "iconUrl": "",
+            "screenshots": [],
+            "version": 0,
+            "size": 39582
         },
         "01009EA00C792000": {
             "id": "01009EA00C792000",
@@ -260876,6 +260948,18 @@
             ],
             "version": 0,
             "size": 5838238830
+        },
+        "01006230239A5001": {
+            "id": "01006230239A5001",
+            "name": "Fishing Simulator 2025 Fishing Boost",
+            "publisher": "",
+            "releaseDate": "",
+            "description": "",
+            "bannerUrl": "",
+            "iconUrl": "",
+            "screenshots": [],
+            "version": 0,
+            "size": 39582
         },
         "0100D9A005ED708E": {
             "id": "0100D9A005ED708E",
@@ -496115,6 +496199,18 @@
             "version": 0,
             "size": 494475718
         },
+        "0100CBB027BA500D": {
+            "id": "0100CBB027BA500D",
+            "name": "Avatar Legends The Fighting Game Tagah Character Pack",
+            "publisher": "",
+            "releaseDate": "",
+            "description": "",
+            "bannerUrl": "",
+            "iconUrl": "",
+            "screenshots": [],
+            "version": 0,
+            "size": 24103
+        },
         "010009601968E800": {
             "id": "010009601968E800",
             "name": "Chippy&Noppo",
@@ -557137,8 +557233,8 @@
             "bannerUrl": "",
             "iconUrl": "",
             "screenshots": [],
-            "version": 327680,
-            "size": 1064237255
+            "version": 393216,
+            "size": 763567487
         },
         "010049F019E06000": {
             "id": "010049F019E06000",
@@ -623265,6 +623361,18 @@
             "version": 0,
             "size": 55614
         },
+        "0100CBB027BA500E": {
+            "id": "0100CBB027BA500E",
+            "name": "Avatar Legends The Fighting Game Avatar Aang Movie Stage",
+            "publisher": "",
+            "releaseDate": "",
+            "description": "",
+            "bannerUrl": "",
+            "iconUrl": "",
+            "screenshots": [],
+            "version": 0,
+            "size": 39588
+        },
         "0100F7901328F0C8": {
             "id": "0100F7901328F0C8",
             "name": "BLUE REFLECTION TIE꞉帝 - 愛央の特別衣装 ライザスタイル",
@@ -633857,8 +633965,8 @@
             "bannerUrl": "",
             "iconUrl": "",
             "screenshots": [],
-            "version": 1245184,
-            "size": 3429413380
+            "version": 1376256,
+            "size": 3429467491
         },
         "01009970122E4000": {
             "id": "01009970122E4000",
