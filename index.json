@@ -61766,6 +61766,18 @@
             "version": 131072,
             "size": 48320502
         },
+        "01002AB026B50800": {
+            "id": "01002AB026B50800",
+            "name": "茉莉花之炯 天命華燭傳",
+            "publisher": "",
+            "releaseDate": "",
+            "description": "",
+            "bannerUrl": "",
+            "iconUrl": "",
+            "screenshots": [],
+            "version": 65536,
+            "size": 45281469
+        },
         "01003A9013DEE800": {
             "id": "01003A9013DEE800",
             "name": "NEW Joe & Mac - Caveman Ninja",
@@ -69516,6 +69528,18 @@
             ],
             "version": 0,
             "size": 94879061
+        },
+        "01002E30202E1002": {
+            "id": "01002E30202E1002",
+            "name": "Mfc Midnight Fight Club New Rival",
+            "publisher": "",
+            "releaseDate": "",
+            "description": "",
+            "bannerUrl": "",
+            "iconUrl": "",
+            "screenshots": [],
+            "version": 131072,
+            "size": 39582
         },
         "0100017022C8E000": {
             "id": "0100017022C8E000",
@@ -83072,6 +83096,18 @@
             ],
             "version": 0,
             "size": 88033417
+        },
+        "01002E30202E1001": {
+            "id": "01002E30202E1001",
+            "name": "Mfc Midnight Fight Club Cash Power",
+            "publisher": "",
+            "releaseDate": "",
+            "description": "",
+            "bannerUrl": "",
+            "iconUrl": "",
+            "screenshots": [],
+            "version": 65536,
+            "size": 39582
         },
         "0100CB8005B2706E": {
             "id": "0100CB8005B2706E",
@@ -99371,6 +99407,18 @@
             ],
             "version": 0,
             "size": 769205380
+        },
+        "01002E30202E1003": {
+            "id": "01002E30202E1003",
+            "name": "Mfc Midnight Fight Club Fighter Arrival",
+            "publisher": "",
+            "releaseDate": "",
+            "description": "",
+            "bannerUrl": "",
+            "iconUrl": "",
+            "screenshots": [],
+            "version": 131072,
+            "size": 39582
         },
         "010040F015A58000": {
             "id": "010040F015A58000",
@@ -177397,6 +177445,23 @@
             "version": 655360,
             "size": 23923230640
         },
+        "0100ECB027316000": {
+            "id": "0100ECB027316000",
+            "name": "Japanese Rural Life Adventure",
+            "publisher": "G-MODE",
+            "releaseDate": "20260305",
+            "description": "Japanese Rural Life Adventure is a relaxing slow-life simulation where you can experience the charm of traditional Japanese countryside living, all in a beautifully crafted pixel-art world.\n\n\n■Game Overview\n\n◆Live in the Japanese countryside surrounded by nature\n\nFix up an old house, make the yard nice, grow your own crops, and become self-sufficient. \nView the cherry blossoms in the spring;\nattend the festival in the summer;\neat roasted sweet potatoes in the fall; \nhear the temple bell ring in winter, and then it's time for the first shrine visit of the New Year.\n\n◆Self-Sufficiency: Hard Work, Deep Flavor\n\nRice --- the essential source of energy for the people in Japan.\nSalt, soy sauce, miso ---- seasonings no Japanese kitchen can do without.\nIn this countryside, many things city dwellers take for granted must be made by hand.\nBy standing in the kitchen or cooking around the traditional irori hearth of your heritage home,\nyou can simulate preparing a wide variety of dishes and seasonings.\nFood made through your own effort tastes extra special.\nDon't be surprised if the game makes you hungry!\n\n◆Bring back life to the village through various events\n\nMany events unfold depending on the season, location, and time of day.\nA villager might ask you to repair an old waterwheel,\nor to help reopen a shuttered candy shop.\nStrengthen your relationships with the locals and restore the liveliness the village once had.\nAs you complete requests and interact with the villagers, you may earn useful items or unlock new areas to explore.\n\n\n■Game Features\n\n- Grow crops, gather materials, and produce goods to gradually improve your heritage home.\n- Enjoy a wide variety of activities, including fishing and bug catching.\n- Meet many villagers in your new hometown, help them with their troubles, and complete missions to open up new areas.\n- Over 100 hours of total playtime packed with numerous in-game missions.\n\n\n■Game System\n\nYour journey begins as the protagonist, a newcomer from the city, starts a solitary life in an old countryside house.\nStart by clearing the overgrown weeds, cleaning the floors, and repairing the \"shoji\" paper screens.\nBy the time you've completed the tutorial, you'll have learned the basics of village life.\nEach morning, an elderly woman visits to sell daily necessities, and each afternoon, a man arrives to buy items you no longer need. Buy and sell goods as you steadily gather everything required to thrive in the village and complete your missions.",
+            "bannerUrl": "https://api.nlib.cc/nx/0100ECB027316000/banner",
+            "iconUrl": "https://api.nlib.cc/nx/0100ECB027316000/icon/200",
+            "screenshots": [
+                "https://api.nlib.cc/nx/0100ECB027316000/screen/1",
+                "https://api.nlib.cc/nx/0100ECB027316000/screen/2",
+                "https://api.nlib.cc/nx/0100ECB027316000/screen/3",
+                "https://api.nlib.cc/nx/0100ECB027316000/screen/4"
+            ],
+            "version": 0,
+            "size": 430761187
+        },
         "010063D01560B004": {
             "id": "010063D01560B004",
             "name": "METAL MAX Xeno Reborn - NS Spark Gun",
@@ -251376,6 +251441,18 @@
             ],
             "version": 0,
             "size": 2152343111
+        },
+        "01002E30202E1004": {
+            "id": "01002E30202E1004",
+            "name": "Mfc Midnight Fight Club Arena Capital",
+            "publisher": "",
+            "releaseDate": "",
+            "description": "",
+            "bannerUrl": "",
+            "iconUrl": "",
+            "screenshots": [],
+            "version": 131072,
+            "size": 39582
         },
         "0100C47021528800": {
             "id": "0100C47021528800",
@@ -376397,6 +376474,18 @@
             "version": 0,
             "size": 51307310
         },
+        "01001D502A962000": {
+            "id": "01001D502A962000",
+            "name": "DISCOPUP",
+            "publisher": "",
+            "releaseDate": "",
+            "description": "",
+            "bannerUrl": "",
+            "iconUrl": "",
+            "screenshots": [],
+            "version": 0,
+            "size": 601655442
+        },
         "01007ED02424E000": {
             "id": "01007ED02424E000",
             "name": "カルタグラ",
@@ -394457,6 +394546,18 @@
             "screenshots": [],
             "version": 65536,
             "size": 55599
+        },
+        "0100BE202A9AA000": {
+            "id": "0100BE202A9AA000",
+            "name": "Miracles of Jesus",
+            "publisher": "",
+            "releaseDate": "",
+            "description": "",
+            "bannerUrl": "",
+            "iconUrl": "",
+            "screenshots": [],
+            "version": 0,
+            "size": 74099878
         },
         "0100E80013BB0800": {
             "id": "0100E80013BB0800",
@@ -484100,6 +484201,18 @@
             ],
             "version": 0,
             "size": 235838580
+        },
+        "01002AB026B50000": {
+            "id": "01002AB026B50000",
+            "name": "茉莉花之炯 天命華燭傳",
+            "publisher": "",
+            "releaseDate": "",
+            "description": "",
+            "bannerUrl": "",
+            "iconUrl": "",
+            "screenshots": [],
+            "version": 0,
+            "size": 5231531665
         },
         "01004BC00B5A0000": {
             "id": "01004BC00B5A0000",
@@ -611650,8 +611763,8 @@
             "bannerUrl": "",
             "iconUrl": "",
             "screenshots": [],
-            "version": 393216,
-            "size": 2300556209
+            "version": 458752,
+            "size": 2299591841
         },
         "010026100A2CA800": {
             "id": "010026100A2CA800",
