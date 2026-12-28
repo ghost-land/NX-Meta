@@ -1,11 +1,18 @@
 {
-  "name": "v-unicorn_academy_island_of_magic",
-  "publisher": "",
-  "releaseDate": "",
-  "description": "",
-  "bannerUrl": "",
-  "iconUrl": "",
-  "screenshots": [],
+  "name": "Unicorn Academy: Island of Magic",
+  "publisher": "Mindscape",
+  "releaseDate": "20261117",
+  "description": "You are invited to join Unicorn Academy! Create a magical connection with your own unicorn and bond with Sophia, Ava, Layla and the other heroes from the series.\n\nStep into the magical world of Unicorn Academy and begin your very own adventure! Create your own first-year student at the academy and call upon the help of Unicorn Academy’s favorite characters. Groom, race and bond with your unicorn. Embark on missions to stop Ravenzella’s evil plot.\n\nIsland of Magic Features:\n\nForge Friendship Bonds\nThe closer you become with your unicorn, the more you discover their powers, skills and per-sonality.\n\nDiscover Unicorn Island\nDiscover hidden paths of the island and the academy. Wield the elemental magic of unicorns to beat challenges and mini games.\n\nBecome part of the Team\nSwitch between your character and your favorite heroes! You play as your own created char-acter, a first year at Unicorn Academy. Whilst exploring, you are joined by Sophia, Ava, Layla, Isabel, Valentina and Rory and wield the magic of their unicorns!\n\nDress Up Riders and Unicorns\nChange your hair, change your clothes, change your unicorn! Freshen up your look with cool outfits and hairstyles.",
+  "bannerUrl": "http://api.nlib.cc/nx/0100B76027538000/banner",
+  "iconUrl": "https://api.nlib.cc/nx/0100B76027538000/icon/200",
+  "screenshots": [
+    "http://api.nlib.cc/nx/0100B76027538000/screen/1",
+    "http://api.nlib.cc/nx/0100B76027538000/screen/2",
+    "http://api.nlib.cc/nx/0100B76027538000/screen/3",
+    "http://api.nlib.cc/nx/0100B76027538000/screen/4",
+    "http://api.nlib.cc/nx/0100B76027538000/screen/5",
+    "http://api.nlib.cc/nx/0100B76027538000/screen/6"
+  ],
   "version": 0,
   "size": 2687466118
 }

@@ -1,11 +1,18 @@
 {
   "name": "HELLBOUND INC",
-  "publisher": "",
-  "releaseDate": "",
-  "description": "",
-  "bannerUrl": "",
-  "iconUrl": "",
-  "screenshots": [],
+  "publisher": "Seashell Studio",
+  "releaseDate": "20261029",
+  "description": "YOU’RE UNDEAD, BUT NOT UNEMPLOYED\nNavigate rooms filled with spikes, flame jets, demonic machinery, and collapsing platforms. Push crates, flip switches, activate conveyor belts, and time your jumps to get each delivery to its destination. Every area is a tightly designed challenge that tests both your reflexes and your problem-solving skills.\n\nYOU WILL DIE. A LOT!\nBut that’s okay,  you’re already un-dead. Instant respawns keep the pace fast as you retry and learn each delivery route. Every room has a solution... but it may not be the one you expect.\n\nTHIS IS YOUR AFTERLIFE NOW\nAs you dive deeper into the warehouse, you’ll encounter even more elaborate delivery puzzles, new environmental hazards, and increasingly absurd demonic logistics systems.\n\nFEATURES\n- 8 Circles of Corporate Hell: Navigate 8 distinct departments, from the red tape of HR to the bottomless greed of Accounting.\n- Precision \"Deliver or Die\" Gameplay: Tight 2D platforming where your package (and your soul) depends on pixel-perfect jumps.\n- 47 Handcrafted Levels: A brutal progression of 6 orientation tutorials and 41 increasingly hellish puzzle rooms.\n- Final Delivery Gauntlets: High-stakes sections at the end of every circle that push your skills to the absolute limit.\n- The Corporate Audit: Hunt for hidden collectibles tucked away in the most dangerous corners of the fulfillment center.\n- Hellish Workplace Soundtrack: An original score to keep your heart rate up while the clock ticks down.",
+  "bannerUrl": "http://api.nlib.cc/nx/010068D02A124000/banner",
+  "iconUrl": "https://api.nlib.cc/nx/010068D02A124000/icon/200",
+  "screenshots": [
+    "http://api.nlib.cc/nx/010068D02A124000/screen/1",
+    "http://api.nlib.cc/nx/010068D02A124000/screen/2",
+    "http://api.nlib.cc/nx/010068D02A124000/screen/3",
+    "http://api.nlib.cc/nx/010068D02A124000/screen/4",
+    "http://api.nlib.cc/nx/010068D02A124000/screen/5",
+    "http://api.nlib.cc/nx/010068D02A124000/screen/6"
+  ],
   "version": 0,
   "size": 282325828
 }

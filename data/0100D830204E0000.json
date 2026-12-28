@@ -1,11 +1,18 @@
 {
   "name": "Tape to Tape",
-  "publisher": "",
-  "releaseDate": "",
-  "description": "",
-  "bannerUrl": "",
-  "iconUrl": "",
-  "screenshots": [],
+  "publisher": "Excellent Rectangle",
+  "releaseDate": "20261023",
+  "description": "Explore a gorgeous roguelite hockey world where every choice matters on your journey to restore hockey to its former glory. Hire unique players, manage your benchwarmers, discover synergies between them, choose new abilities, bribe the referees, visit the Blademaster for upgrades and a lot more.\n\nCRAFT YOUR TEAM\nTake control of Angus McShaggy and lead your squad across a world filled with rival teams, strange characters and increasingly ridiculous challenges.\n\nHit the Training Center to boost your attributes, visit the No. 1 Fan to unlock a new player talent, or stop by the Infirmary to sacrifice a player... for the good of the team.\nBut this isn't a regular hockey season. Lose and your run is over. Start again, take a different route, build a different team using your new unlocks and discover new combinations along the way.\n\nFACE TEAMS THAT DON'T PLAY BY THE RULES\nYour opponents aren't interested in playing ordinary hockey. Take on cheating referees, farting princesses and the most sinister opponents of all: the Golfers.\n\nFace teams with their own players, abilities, strategies and occasionally absurd interpretations of the rules. Learn how they play, adapt your strategy and figure out how to counter their strengths before they end your run.\n\nMASTER EVERY SQUAD\nEach Squad introduces its own twist on the game and can completely change how you approach a run.\n\nBuild your roster by hiring Free Agents with the GM Squad, embrace the physical side of hockey with the Violence Squad, go back to old-school hockey physics with the Retro Squad, or forget the wrist shot entirely and blast away with the Slapshot Squad.\n\nDEEP AND REWARDING GAMEPLAY\nTape to Tape combines fast-paced arcade hockey with responsive controls, big hits, one-timers, saucer passes, desperate saves and plenty of opportunities to send your opponents flying.\nEasy to pick up but with plenty to master, the game rewards good positioning, passing, timing and learning how to take advantage of your team's strengths.\n\nKEY FEATURES\n• A hockey roguelite campaign where every run brings a new path, opponents, events and opportunities to build your team\n• All the replayability and progression of a roguelite, built around fast-paced arcade hockey\n• Face a colorful cast of unique rival teams, each with their own players, abilities and ridiculous ways of playing hockey\n• Experience the entire campaign solo or in local couch co-op\n• Fast, responsive arcade hockey featuring big hits, one-timers, saucer passes, dekes, rebounds and desperate saves\n• Keep coming back with persistent unlocks, including new players, abilities, Relics and Squads\n• Challenge your friends with up to 4 local players in Play Now, Tournament, Shootout and other game modes",
+  "bannerUrl": "http://api.nlib.cc/nx/0100D830204E0000/banner",
+  "iconUrl": "https://api.nlib.cc/nx/0100D830204E0000/icon/200",
+  "screenshots": [
+    "http://api.nlib.cc/nx/0100D830204E0000/screen/1",
+    "http://api.nlib.cc/nx/0100D830204E0000/screen/2",
+    "http://api.nlib.cc/nx/0100D830204E0000/screen/3",
+    "http://api.nlib.cc/nx/0100D830204E0000/screen/4",
+    "http://api.nlib.cc/nx/0100D830204E0000/screen/5",
+    "http://api.nlib.cc/nx/0100D830204E0000/screen/6"
+  ],
   "version": 0,
   "size": 618994974
 }

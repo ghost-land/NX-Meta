@@ -1,11 +1,18 @@
 {
   "name": "The Wolf Among Us Remastered",
-  "publisher": "",
-  "releaseDate": "",
-  "description": "",
-  "bannerUrl": "",
-  "iconUrl": "",
-  "screenshots": [],
+  "publisher": "Telltale",
+  "releaseDate": "20261129",
+  "description": "Step back into Fabletown in The Wolf Among Us Remastered, the definitive edition of Telltale’s acclaimed noir narrative thriller inspired by DC’s award-winning Fables comic series.\n\nCritically acclaimed, The Wolf Among Us became one of the most celebrated story-driven adventures of its generation, praised for its unforgettable characters, sharp writing, and meaningful player choice.\n\nFully remastered with enhanced visuals and modern presentation, this definitive edition brings Bigby Wolf’s first investigation to life with greater atmosphere, immersion, and detail than ever before, honoring the original experience while introducing Fabletown to a new generation of players.\n\nExperience the all-new Noir Mode, which lets you play the entire story in a striking black-and-white presentation inspired by classic noir cinema. Switch it on at any time to make every interrogation, back alley, and hard choice plays out like the detective film Fabletown always deserved.\n\nInvestigate brutal murders, interrogate suspects, explore crime scenes, and uncover a conspiracy hiding beneath the streets of Fabletown, where myths and legends live secretly among us.\nEvery choice carries consequences. In Fabletown, justice isn’t clean, and sometimes the Big Bad Wolf is the only one willing to do what must be done.\n\nRelive where it all began.\n\nKey Features\n- The Complete Award-Winning Story. Experience all five episodes of Telltale’s acclaimed narrative thriller that redefined choice-driven storytelling.\n- Your Choices Carry Forward into The Wolf Among Us 2. Players who sign in to their Telltale Account while playing Remastered can carry those defining choices into the next season of Bigby’s story. Those who prefer to jump straight into The Wolf Among Us 2 can establish their past choices at the start of the game, with no previous play-through required.  However you lived it, The Wolf Among Us 2 will remember.\n- All-New Noir Mode. Experience Fabletown as a classic detective film and play the complete story in a stylish black-and-white noir presentation. With one tap, switch between Noir Mode and the fully remastered look at any time.\n- Enhanced Visuals and Cinematic Presentation. Improved lighting, updated animation, refined environments, and modernized presentation bring the neon-noir world of Fabletown to life like never before.\n- Investigate a Dark Fairy-Tale Mystery. Interrogate suspects, examine crime scenes, and uncover a brutal conspiracy where folklore collides with modern crime drama.\n- Choices That Shape Fabletown. Every decision impacts relationships, dialogue, and how the citizens of Fabletown come to fear, trust, or reject Bigby Wolf.\n- Bonus Content and Behind-the-Scenes Material. Go behind the scenes with developer commentary, concept art, interviews, restored content, and other archival materials exploring the making of The Wolf Among Us.\n- The Definitive Way to Experience Fabletown. Rebuilt for modern platforms, The Wolf Among Us Remastered delivers the complete story with enhanced presentation and new supplemental content for longtime fans and newcomers alike.",
+  "bannerUrl": "http://api.nlib.cc/nx/0100E000276F6000/banner",
+  "iconUrl": "https://api.nlib.cc/nx/0100E000276F6000/icon/200",
+  "screenshots": [
+    "http://api.nlib.cc/nx/0100E000276F6000/screen/1",
+    "http://api.nlib.cc/nx/0100E000276F6000/screen/2",
+    "http://api.nlib.cc/nx/0100E000276F6000/screen/3",
+    "http://api.nlib.cc/nx/0100E000276F6000/screen/4",
+    "http://api.nlib.cc/nx/0100E000276F6000/screen/5",
+    "http://api.nlib.cc/nx/0100E000276F6000/screen/6"
+  ],
   "version": 0,
   "size": 9603596259
 }

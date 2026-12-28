@@ -1,11 +1,18 @@
 {
   "name": "Hadean Tactics",
-  "publisher": "",
-  "releaseDate": "",
-  "description": "",
-  "bannerUrl": "",
-  "iconUrl": "",
-  "screenshots": [],
+  "publisher": "Emberfish Games",
+  "releaseDate": "20261125",
+  "description": "Use your cards to influence the actions of your units and help your Hero defeat the Six Wings of Hell.\n\nWith procedurally generated paths, an assortment of game-changing relics, unique units, and an innovative battle system that combines the control of deckbuilding with semi-real-time combat, no run of Hadean Tactics is ever the same.\n\nRECRUIT YOUR PARTY\nRecruit souls trapped in the underworld to battle automatically for you. Play cards to influence the fight, and combine your units’ skills and alliances with powerful cards and relics to guide them to victory.\n\nEXPLORE THE UNDERWORLD\nFollow procedurally generated paths through the realm’s different circles and face the bosses that rule them. Discover events both in and out of combat.\n\nCREATE YOUR OWN HEROES\nCreate and play with your own custom Heroes and decks. Manage their stats, combine any skill and alliance, and develop and perfect your own synergies and strategies.\n\nThe base game includes:\n- 3 main Heroes, with their own unique decks.\n- 6 variants for the Heroes, changing their playstyle.\n- 260+ cards to discover.\n- 34 different units to recruit and build your party with.\n- Endless customization possibilities with custom Heroes and custom Decks.\n- 50+ monsters to defeat.\n- 9 Bosses.\n- 20 Corruption (difficulty) levels.\n- 95+ items.\n- 45+ different alliances to mix and match.\n- 140+ skills.\n- 40+ random events to encounter.",
+  "bannerUrl": "http://api.nlib.cc/nx/0100CA1015DEC000/banner",
+  "iconUrl": "https://api.nlib.cc/nx/0100CA1015DEC000/icon/200",
+  "screenshots": [
+    "http://api.nlib.cc/nx/0100CA1015DEC000/screen/1",
+    "http://api.nlib.cc/nx/0100CA1015DEC000/screen/2",
+    "http://api.nlib.cc/nx/0100CA1015DEC000/screen/3",
+    "http://api.nlib.cc/nx/0100CA1015DEC000/screen/4",
+    "http://api.nlib.cc/nx/0100CA1015DEC000/screen/5",
+    "http://api.nlib.cc/nx/0100CA1015DEC000/screen/6"
+  ],
   "version": 0,
   "size": 860346444
 }

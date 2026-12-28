@@ -1,11 +1,18 @@
 {
   "name": "Charoite into the Deep",
-  "publisher": "",
-  "releaseDate": "",
-  "description": "",
-  "bannerUrl": "",
-  "iconUrl": "",
-  "screenshots": [],
+  "publisher": "Yonta Miki",
+  "releaseDate": "20261119",
+  "description": "A story of a young witch who commands a golem with mysterious powers, searching for a \"treasure\" said to lie deep underground.\n\nAn action RPG in which the young witch Charois descends underground together with her golem.\nMake use of skills and items to safely reach the deepest depths.\n\n-Story-\nIt was Charois' 10th birthday.\nBefore she knew it, she found herself alone in a dangerous, empty basement, where traps and suspicious shadows lay in wait.\nCharois cannot remember what happened before she came here.\nAll she remembers are the words: \"You must reach the deepest level, no matter what.\"\nHer adventure to find the \"treasure\" said to lie deep below begins.\n\n\"Snapshot Memory Action\" — powered by dowsing\nDangerous traps lurk beneath the ground.\n\nUse dowsing to see through the earth and instantly memorize what lies below, then rely on that memory to avoid danger and press onward.\n\nThis game features multiple endings, but there are no normal, bad, or true endings.\nEvery player's choice is respected.",
+  "bannerUrl": "http://api.nlib.cc/nx/01009BC028996000/banner",
+  "iconUrl": "https://api.nlib.cc/nx/01009BC028996000/icon/200",
+  "screenshots": [
+    "http://api.nlib.cc/nx/01009BC028996000/screen/1",
+    "http://api.nlib.cc/nx/01009BC028996000/screen/2",
+    "http://api.nlib.cc/nx/01009BC028996000/screen/3",
+    "http://api.nlib.cc/nx/01009BC028996000/screen/4",
+    "http://api.nlib.cc/nx/01009BC028996000/screen/5",
+    "http://api.nlib.cc/nx/01009BC028996000/screen/6"
+  ],
   "version": 0,
   "size": 229766717
 }

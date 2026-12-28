@@ -1,11 +1,18 @@
 {
   "name": "鉄道にっぽん！ RealPro 立体都市交通！XROSS OVER 名古屋 編",
-  "publisher": "",
-  "releaseDate": "",
+  "publisher": "ソニックパワード",
+  "releaseDate": "20261029",
   "description": "",
-  "bannerUrl": "",
-  "iconUrl": "",
-  "screenshots": [],
+  "bannerUrl": "http://api.nlib.cc/nx/0100F5D028B2E000/banner",
+  "iconUrl": "https://api.nlib.cc/nx/0100F5D028B2E000/icon/200",
+  "screenshots": [
+    "http://api.nlib.cc/nx/0100F5D028B2E000/screen/1",
+    "http://api.nlib.cc/nx/0100F5D028B2E000/screen/2",
+    "http://api.nlib.cc/nx/0100F5D028B2E000/screen/3",
+    "http://api.nlib.cc/nx/0100F5D028B2E000/screen/4",
+    "http://api.nlib.cc/nx/0100F5D028B2E000/screen/5",
+    "http://api.nlib.cc/nx/0100F5D028B2E000/screen/6"
+  ],
   "version": 0,
   "size": 11733458178
 }

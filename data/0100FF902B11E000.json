@@ -1,11 +1,18 @@
 {
   "name": "Seedbo And That Time The Sun Exploded",
-  "publisher": "",
-  "releaseDate": "",
-  "description": "",
-  "bannerUrl": "",
-  "iconUrl": "",
-  "screenshots": [],
+  "publisher": "Diplodocus Games",
+  "releaseDate": "20261218",
+  "description": "The sun has been destroyed!\n\nUtilize your power as a sun fed seedling to spin, run, and jump through 5 worlds stuffed with collectables and secrets to re-assemble the sun in this bite-sized adventure!\n\nFeaturing:\n- Easy to learn, fun to master control system!\n- 5 worlds packed with secrets + a new world available in the post game!\n- Fully voiced cutscenes!\n- Fully hand drawn sprite work!",
+  "bannerUrl": "http://api.nlib.cc/nx/0100FF902B11E000/banner",
+  "iconUrl": "https://api.nlib.cc/nx/0100FF902B11E000/icon/200",
+  "screenshots": [
+    "http://api.nlib.cc/nx/0100FF902B11E000/screen/1",
+    "http://api.nlib.cc/nx/0100FF902B11E000/screen/2",
+    "http://api.nlib.cc/nx/0100FF902B11E000/screen/3",
+    "http://api.nlib.cc/nx/0100FF902B11E000/screen/4",
+    "http://api.nlib.cc/nx/0100FF902B11E000/screen/5",
+    "http://api.nlib.cc/nx/0100FF902B11E000/screen/6"
+  ],
   "version": 0,
   "size": 179330219
 }

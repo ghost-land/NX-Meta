@@ -1,11 +1,18 @@
 {
   "name": "K-Pop Rising - Dream to Shine",
-  "publisher": "",
-  "releaseDate": "",
-  "description": "",
-  "bannerUrl": "",
-  "iconUrl": "",
-  "screenshots": [],
+  "publisher": "Microids",
+  "releaseDate": "20261105",
+  "description": "Make your dream come true and become a K-Pop Star in this exciting life sim and rhythm game!\n\nTogether with your best friend Nova, you've always dreamed of making your mark in the world of K-Pop… Now it's time to shine! Throw yourself into the race for fame and let your talent sparkle, from the practice rooms to the stage!\nCreate a group that reflects who you are and, together, set out to conquer the world's biggest stages. Take inspiration from your idols and grow your fan community on social media!\n\nMusic is your world, and passion is your driving force: you are the future of K-Pop!\n\n- An Adventure That Suits You\nCustomise your character to match your style and performances: clothes, make-up… everything is possible!\n\n- Your Group, Your Rules!\nYou run the show: create your group, recruit its members and grow your fan community!\n\n- Keep up the Pace!\nFine-tune your singing, dance routines and sense of rhythm to become a fully-fledged star!\n\n- From Your Bedroom to the World's Biggest Stages\nStart at the bottom, work your way up with your passion and talent, and become the icon you've always dreamt of being!\n\n- Shine Solo, Triumph as a Trio!\nExperience the adventure on your own or with two friends: form the group of your dreams and lead it to the very top of K-Pop!\n\n- A 100% K-pop, 100% original soundtrack!\nEnjoy every note of a soundtrack crafted especially for K-pop fans!",
+  "bannerUrl": "http://api.nlib.cc/nx/0100C9302832C000/banner",
+  "iconUrl": "https://api.nlib.cc/nx/0100C9302832C000/icon/200",
+  "screenshots": [
+    "http://api.nlib.cc/nx/0100C9302832C000/screen/1",
+    "http://api.nlib.cc/nx/0100C9302832C000/screen/2",
+    "http://api.nlib.cc/nx/0100C9302832C000/screen/3",
+    "http://api.nlib.cc/nx/0100C9302832C000/screen/4",
+    "http://api.nlib.cc/nx/0100C9302832C000/screen/5",
+    "http://api.nlib.cc/nx/0100C9302832C000/screen/6"
+  ],
   "version": 0,
   "size": 1036154646
 }

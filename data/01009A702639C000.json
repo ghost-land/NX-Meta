@@ -1,11 +1,18 @@
 {
   "name": "VALKYRIE TUNE：Synthesis of Souls",
-  "publisher": "",
-  "releaseDate": "",
-  "description": "",
-  "bannerUrl": "",
-  "iconUrl": "",
-  "screenshots": [],
+  "publisher": "Good Smile Company",
+  "releaseDate": "20261105",
+  "description": "Story\nAn intertwining, resonant serenade of love, sorrow, and fateful encounters calls forth a reboot for the future.\nStep into the shoes of Rei, who wakes up in the Domed City of Initium surrounded by women calling him the Messiah. Determined to regain the memories he lost during years of cryosleep, he begins living with the six beautiful members of the TUNED (Tactical Unit for Neutralization and Enhanced Defense)-young women who wield so-called harmonic weapons.\nThough lonely and confused in a world governed by enigmatic rules, Rei gradually finds comfort in his new companions.\nEven so, he knows that something is amiss...\nAnd it will only be a matter of time before the secrets of the world come to light.\n\nStaff\nExecutive Producer: Kantaro Iwasa (Good Smile Company)\nProducer/Original Concept/Scenario: Akihiro Ishihara (Good Smile Company)\nPlanning: Hiro Tanaka & Akihiro Ishihara (Good Smile Company)\nMain Director/Effects Direction: molion (Frontwing)\nCharacter Design: Shota Imai (Hellarts)\nMusic: Shota Horie (PHYZ)\nDevelopment: Frontwing\nProduction: Good Smile Company\n\nCast\nLisa Caster: Karin Isobe\nErika Stradivari: Hitomi Owada\nIris Bruckner: Shiori Izawa\nMatilda Patricola: Misato Matsuoka\nLaura Clavier: Sumire Uesaka\nMeis Altus: Hikaru Tono\nIrene Selmer: Rina Sato",
+  "bannerUrl": "http://api.nlib.cc/nx/01009A702639C000/banner",
+  "iconUrl": "https://api.nlib.cc/nx/01009A702639C000/icon/200",
+  "screenshots": [
+    "http://api.nlib.cc/nx/01009A702639C000/screen/1",
+    "http://api.nlib.cc/nx/01009A702639C000/screen/2",
+    "http://api.nlib.cc/nx/01009A702639C000/screen/3",
+    "http://api.nlib.cc/nx/01009A702639C000/screen/4",
+    "http://api.nlib.cc/nx/01009A702639C000/screen/5",
+    "http://api.nlib.cc/nx/01009A702639C000/screen/6"
+  ],
   "version": 0,
   "size": 3989444154
 }

@@ -1,11 +1,18 @@
 {
-  "name": "Shikhondo: BluePieta",
-  "publisher": "",
-  "releaseDate": "",
-  "description": "",
-  "bannerUrl": "",
-  "iconUrl": "",
-  "screenshots": [],
+  "name": "Shikhondo: Blue Pieta",
+  "publisher": "CFK",
+  "releaseDate": "20261210",
+  "description": "Several years after the tragedy of the previous game—\nAn apprentice Grim Reaper and a Vampire Hunter.\nTheir intersecting fates open the doors to a new battlefield.\nThe abyss of an \"Urban Fantasy\"\nencroaching upon everyday life... now manifests.\n\nShikhondo Act II begins on a brand-new stage!\n\n\n▶ The \"Soul Collect\" System\nUnleash your power all at once to obliterate your enemies with the ultimate skill: \"Soul Collect.\"\nThe thrilling tension and the sheer exhilaration of unleashing overwhelming firepower will deeply immerse you in the world of Shikhondo.\n\n▶ A Mesmerizing Dance of Bullets! Boss Battles\nAt the end of each stage, captivating bosses with diverse and unique designs await.\nWill you be able to survive these fierce battles to the bitter end...?\n\n▶ Diverse Game Modes to Expand Your Experience\n・Local Co-op Play: Supports 2-player simultaneous play. On the Nintendo Switch™, you can easily share a controller to enjoy the game together anytime!\n・Dual Mode: A single-player mode where you can swap between two characters on the fly.\n・Boss Rush Mode: Take on a relentless gauntlet of formidable foes with no time to catch your breath!\n・Music Room: Take a break and relax while listening to the game's beautiful soundtrack.\n\nFurthermore, we've implemented a wide range of difficulties—from \"Novice\" for series beginners who want to comfortably enjoy the story, to \"Extreme\" for veterans looking to push their limits.\nIt has been crafted as a title that anyone can truly enjoy.\n\nFully Voiced by a Stellar Cast!\n・Grim Reaper            CV: Ikumi Hasegawa\n・Vampire Hunter        CV: Yoshino Aoyama\n・Sister Maria             CV: Sayumi Suzushiro",
+  "bannerUrl": "http://api.nlib.cc/nx/0100FB0029F3E000/banner",
+  "iconUrl": "https://api.nlib.cc/nx/0100FB0029F3E000/icon/200",
+  "screenshots": [
+    "http://api.nlib.cc/nx/0100FB0029F3E000/screen/1",
+    "http://api.nlib.cc/nx/0100FB0029F3E000/screen/2",
+    "http://api.nlib.cc/nx/0100FB0029F3E000/screen/3",
+    "http://api.nlib.cc/nx/0100FB0029F3E000/screen/4",
+    "http://api.nlib.cc/nx/0100FB0029F3E000/screen/5",
+    "http://api.nlib.cc/nx/0100FB0029F3E000/screen/6"
+  ],
   "version": 0,
   "size": 719914968
 }

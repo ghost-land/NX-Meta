@@ -1,11 +1,18 @@
 {
   "name": "Professor Layton and the New World of Steam",
-  "publisher": "",
-  "releaseDate": "",
-  "description": "",
-  "bannerUrl": "",
-  "iconUrl": "",
-  "screenshots": [],
+  "publisher": "LEVEL5",
+  "releaseDate": "20261209",
+  "description": "A new story in Professor Layton, the puzzle-filled fantasy adventure series that has sold over 20 million copies worldwide.\n\nSet in America after the end of the Wild West era, this new adventure takes place in Steam Bison, a remarkable town of invention transformed by rapid advances in steam technology. But as something mysterious is taking place there, Professor Layton and Luke find themselves drawn into a new adventure.\n\n■ Features the Most Puzzles in the Series, Designed by QuizKnock\nQuizKnock, the intellectual entertainment group led by quiz champion Takushi Izawa, is behind the puzzles in this latest adventure. Take on more puzzles than ever before as you progress through the story and uncover the truth.\n\n■ Theme Song by Joe Hisaishi & Lilas\nThe game's theme song features a special collaboration between Joe Hisaishi, who composed the music, and Lilas, who wrote the lyrics and performed the song. Together, these two world-renowned artists bring this new story to life.\n\n■ An Intuitive, Hands-On Puzzle-Solving Experience\nUse the touchscreen to interact directly with the game. Solve puzzles with intuitive, hands-on controls, or tap around town to explore your surroundings.\n\n■ Solve Puzzles Together\nWhether you prefer to take your time solving puzzles on your own or gather around a big screen with family and friends to work them out together, that's all part of the fun of the Layton series.\n\n■ A Completely Revamped Exploration System\nEnjoy a smoother exploration experience with new features unique to this title, including fast travel and Coindar, a robot that can detect hidden hint coins. Of course, you can also take your time exploring the streets of Steam Bison, uncover hidden puzzles, and chat with the townspeople along the way.\n\n■ Puzzles Meet Town Development\nAs you progress through the story, you'll encounter puzzles that contribute to Steam Bison's development. Solve them to upgrade the town's facilities and watch the town flourish.\n\n■ A Cast of Familiar and New Voices\nLayton and Luke return alongside a colorful cast of new characters. Both familiar and new voice actors lend their talents to this new adventure.\n\n■ Daily Puzzles: A New Puzzle Every Day\nNew puzzles will be added daily for over a year following launch, letting you enjoy the game long after you've completed the story.",
+  "bannerUrl": "http://api.nlib.cc/nx/01007E301AA90000/banner",
+  "iconUrl": "https://api.nlib.cc/nx/01007E301AA90000/icon/200",
+  "screenshots": [
+    "http://api.nlib.cc/nx/01007E301AA90000/screen/1",
+    "http://api.nlib.cc/nx/01007E301AA90000/screen/2",
+    "http://api.nlib.cc/nx/01007E301AA90000/screen/3",
+    "http://api.nlib.cc/nx/01007E301AA90000/screen/4",
+    "http://api.nlib.cc/nx/01007E301AA90000/screen/5",
+    "http://api.nlib.cc/nx/01007E301AA90000/screen/6"
+  ],
   "version": 0,
   "size": 10076104703
 }

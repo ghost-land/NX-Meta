@@ -1,11 +1,18 @@
 {
   "name": "Subliminal Backrooms Horror",
-  "publisher": "",
-  "releaseDate": "",
-  "description": "",
-  "bannerUrl": "",
-  "iconUrl": "",
-  "screenshots": [],
+  "publisher": "MORAHAN Studio Games",
+  "releaseDate": "20261024",
+  "description": "Step into the subconscious of a troubled man undergoing an experimental therapy through controlled lucid dreams.\n\nExplore distorted memories from different stages of his life, where familiar places become unsettling nightmares shaped by loneliness, rejection, fear, and trauma. Search for forgotten locations, discover meaningful objects, solve mysterious puzzles, and uncover fragments of a past that has been buried deep within his mind.Each level represents a different chapter of his life, taking you from childhood to adolescence as reality slowly gives way to disturbing visions and psychological horrors.\n\nExplore interconnected areas, unlock new paths, restore your spiritual strength, and prepare for terrifying encounters with the manifestations of his deepest fears. Every memory reveals another piece of his story, while every confrontation brings him closer to overcoming the trauma that has haunted him.\n\nKey Features:\n\t•\tExplore Distorted Memories: Discover unsettling locations from the protagonist’s past.\n\t•\tSolve Mysterious Puzzles: Crack codes, manipulate mechanisms, and uncover hidden paths.\n\t•\tExperience Psychological Horror: Face disturbing events, visual distortions, and manifestations of fear.\n\t•\tConfront Your Trauma: Restore your spiritual strength and battle terrifying bosses representing the protagonist’s deepest fears.\n\nCan you uncover the truth hidden within his memories, confront the fears that shaped his life, and restore a broken mind before the therapy comes to an end?",
+  "bannerUrl": "http://api.nlib.cc/nx/0100D7A029930000/banner",
+  "iconUrl": "https://api.nlib.cc/nx/0100D7A029930000/icon/200",
+  "screenshots": [
+    "http://api.nlib.cc/nx/0100D7A029930000/screen/1",
+    "http://api.nlib.cc/nx/0100D7A029930000/screen/2",
+    "http://api.nlib.cc/nx/0100D7A029930000/screen/3",
+    "http://api.nlib.cc/nx/0100D7A029930000/screen/4",
+    "http://api.nlib.cc/nx/0100D7A029930000/screen/5",
+    "http://api.nlib.cc/nx/0100D7A029930000/screen/6"
+  ],
   "version": 0,
   "size": 1323225323
 }

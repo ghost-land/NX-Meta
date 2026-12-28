@@ -1,11 +1,18 @@
 {
   "name": "Godzilla: Destroy All Monsters Melee Remastered",
-  "publisher": "",
-  "releaseDate": "",
-  "description": "",
-  "bannerUrl": "",
-  "iconUrl": "",
-  "screenshots": [],
+  "publisher": "Atari",
+  "releaseDate": "20261103",
+  "description": "The ultimate kaiju arena brawler is back, completely remastered. From Atari  and original developer, Pipeworks, Godzilla: Destroy All Monsters Melee Remastered updates the 2002 fighter with enhanced visuals and quality of life improvements. Choose your monster and battle it out with a range of brutal attacks through 8 locations, each with day and night variations. Battle through real-world cities, Monster Island, and the alien Mothership. Face off against your friends in local co-op or new online multiplayer.\n\nMaster your skills in cinematic kaiju vs. kaiju battles through familiar cities. Every monster has a distinctive moveset that makes each brawl unique, from vicious melee attacks to ranged energy blasts to special Rage Mode strikes. Tired of throwing punches? Why not throw a skyscraper, instead? The arenas are not just passive locations, and instead allow you to use the environment strategically in combat and even weaponize buildings and other landmarks.\n\nThe visuals throughout the game have been remastered from the ground up to enhance the cinematic experience of the original. Godzilla: Destroy All Monsters Melee Remastered also features gameplay updates, as well as an improved unlock system, so you can unlock monsters, locations, and gallery items in any order you choose.\n\nFEATURES\n\n- The original 2002 Godzilla arena fighter, remastered.\n\n- 12 Kaiju to choose from, each with a uniquely vicious moveset.\n\n- 8 locations, including recreated real-world cities, Monster Island, and the Alien Mothership.\n\n- Gallery items to unlock.\n\n- Play with friends in local co-op and all-new online multiplayer.\n\n- Remastered graphics enhance the cinematic experience of the original.\n\n- Improved unlock system gives you the choice to unlock monsters, locations, and gallery items in any order.\n\n- Also includes additional single-player campaigns for each kaiju.",
+  "bannerUrl": "http://api.nlib.cc/nx/0100A00026D70000/banner",
+  "iconUrl": "https://api.nlib.cc/nx/0100A00026D70000/icon/200",
+  "screenshots": [
+    "http://api.nlib.cc/nx/0100A00026D70000/screen/1",
+    "http://api.nlib.cc/nx/0100A00026D70000/screen/2",
+    "http://api.nlib.cc/nx/0100A00026D70000/screen/3",
+    "http://api.nlib.cc/nx/0100A00026D70000/screen/4",
+    "http://api.nlib.cc/nx/0100A00026D70000/screen/5",
+    "http://api.nlib.cc/nx/0100A00026D70000/screen/6"
+  ],
   "version": 0,
   "size": 3601318967
 }

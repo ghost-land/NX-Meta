@@ -1,11 +1,18 @@
 {
   "name": "Titanium Court",
-  "publisher": "",
-  "releaseDate": "",
-  "description": "",
-  "bannerUrl": "",
-  "iconUrl": "",
-  "screenshots": [],
+  "publisher": "Fellow Traveller",
+  "releaseDate": "20261029",
+  "description": "Well what do we have here? Streetwise tough looking for answers, huh. Well, answers we got, assuming you've got the second half of our agreement? Excellent. Love the satisfying click of an opening briefcase. Come on in, pal. Here's all the \"dirt\" we uncovered on this \"Titanium Court\":\n\nSo, lotta people have heard of this game, but not a lot are coming clean about what it actually is. Most of the witnesses we \"interviewed\" just said it was \"a fanciful rabbit-hole of unending delights\" or some crap like that. Real coy operation they got going on over there, I'll tell ya what. Don't worry, we did manage to shake a few facts out of them. Here you go!\n\nTitle: Titanium Court\nDeveloper: AP Thomson\nPublisher: Fellow Traveller\nNumber of players: 1\nPlay time: 6-30 hours.\n\nNow as for the genre we were having a lot of trouble pinning that down from testimony alone, so we \"acquired\" a copy to see what was up. (Hey what's a private investigation without a little bit of larceny, right?) Anyway, we sent it down to forensics. Let's look at what they have to say.\n\nForensics Report:\nTitanium Court appears to be some kind of match-3 tower-defense roguelike. Or maybe it's a tower-defense puzzle strategy card roguelite? I hesitate to call it a deck-builder because you don't really build a deck but you do sometimes draft a variety of upgrades. Oh, there's also a lot of text but we skipped all of that. Not our department.\nEnd Forensics Report\n\nYeah, I don't know what to make of that either. Maybe this is something the kids are into nowadays? I asked my cocky teenage son but he just rolled his eyes and made some kinda inscrutable hand gesture I can only assume he learned after getting too much screen time. Takes after his old man too much, little punk.\nOh, one more thing. Now I'm not trying to scare you, pal, but during the course of our investigation some clown delivered this box of unmarked bullets directly to our doorstep. Maybe they thought they were sending some kinda message, but it'll take more n' that to scare off our crew. My bet is this is just an unrelated prank, but I've included the bullets anyway, here at the end.\n\nBullets:\n• Puzzling Battles: Swap and match the battlefield terrain so it falls in your favor, or against it.\n• Puzzling Narrative: While you’re here, could you help the Court’s residents search for their missing queen? And could you help their queen search for her missing keys? And could you help the audience search for the Point? You can? Great!\n• Diverse and fulfilling career options: Warlord, Arsonist, Celebrity, Insurance Fraudster. Your time within the Court will qualify you for many of these exalted and lucrative positions.\n• Fully interactive shower: for certain definitions of \"interactive\" and certain definitions of \"shower.\"\nAnyway, that's all the info our investigation turned up. Can’t imagine what you’ll do with it, hehehe, but next time you need some dirt on an inscrutable critically-acclaimed independent videogame, you know who to call.",
+  "bannerUrl": "http://api.nlib.cc/nx/0100FA9028BB8000/banner",
+  "iconUrl": "https://api.nlib.cc/nx/0100FA9028BB8000/icon/200",
+  "screenshots": [
+    "http://api.nlib.cc/nx/0100FA9028BB8000/screen/1",
+    "http://api.nlib.cc/nx/0100FA9028BB8000/screen/2",
+    "http://api.nlib.cc/nx/0100FA9028BB8000/screen/3",
+    "http://api.nlib.cc/nx/0100FA9028BB8000/screen/4",
+    "http://api.nlib.cc/nx/0100FA9028BB8000/screen/5",
+    "http://api.nlib.cc/nx/0100FA9028BB8000/screen/6"
+  ],
   "version": 0,
   "size": 431280193
 }

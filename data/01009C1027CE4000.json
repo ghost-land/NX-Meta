@@ -1,11 +1,18 @@
 {
   "name": "小金井荘と金色の揚羽蝶",
-  "publisher": "",
-  "releaseDate": "",
+  "publisher": "RIGHTWAY",
+  "releaseDate": "20261126",
   "description": "",
-  "bannerUrl": "",
-  "iconUrl": "",
-  "screenshots": [],
+  "bannerUrl": "http://api.nlib.cc/nx/01009C1027CE4000/banner",
+  "iconUrl": "https://api.nlib.cc/nx/01009C1027CE4000/icon/200",
+  "screenshots": [
+    "http://api.nlib.cc/nx/01009C1027CE4000/screen/1",
+    "http://api.nlib.cc/nx/01009C1027CE4000/screen/2",
+    "http://api.nlib.cc/nx/01009C1027CE4000/screen/3",
+    "http://api.nlib.cc/nx/01009C1027CE4000/screen/4",
+    "http://api.nlib.cc/nx/01009C1027CE4000/screen/5",
+    "http://api.nlib.cc/nx/01009C1027CE4000/screen/6"
+  ],
   "version": 0,
   "size": 2175188144
 }

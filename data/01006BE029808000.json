@@ -1,11 +1,18 @@
 {
-  "name": "ZENONIA 1",
-  "publisher": "",
-  "releaseDate": "",
-  "description": "",
-  "bannerUrl": "",
-  "iconUrl": "",
-  "screenshots": [],
+  "name": "ZENONIA",
+  "publisher": "Com2uS Holdings",
+  "releaseDate": "20261014",
+  "description": "Where It All Began\nBefore smartphones. Before app stores.\nZENONIA set the foundation for mobile RPGs.\n\nNow, this iconic action RPG returns in its original form.\n\nA Classic, Reimagined\nBringing back the original charm\nwhile adapting seamlessly to today’s platforms.\nWhether you're here for nostalgia\nor a brand-new adventure—\nZENONIA is ready.\n\nClassic RPG, Timeless Depth\nChoose your path from three distinct classes:\nWarrior – Balanced and resilient\nPaladin – Defensive and reliable\nAssassin – Fast and lethal\nCustomize your stats and gear\nto build a playstyle that’s truly yours.\n\nA Journey Driven by Choice\nIn a world where light and darkness collide,\nevery decision matters.\nUnfold a rich story filled with unexpected events,\nand shape your path between good and evil.\n\nEndless Progression\n- Hundreds of items across multiple tiers\n- Deep systems combining skills, gear, and character growth\nThere is always more to discover.",
+  "bannerUrl": "http://api.nlib.cc/nx/01006BE029808000/banner",
+  "iconUrl": "https://api.nlib.cc/nx/01006BE029808000/icon/200",
+  "screenshots": [
+    "http://api.nlib.cc/nx/01006BE029808000/screen/1",
+    "http://api.nlib.cc/nx/01006BE029808000/screen/2",
+    "http://api.nlib.cc/nx/01006BE029808000/screen/3",
+    "http://api.nlib.cc/nx/01006BE029808000/screen/4",
+    "http://api.nlib.cc/nx/01006BE029808000/screen/5",
+    "http://api.nlib.cc/nx/01006BE029808000/screen/6"
+  ],
   "version": 0,
   "size": 132926706
 }

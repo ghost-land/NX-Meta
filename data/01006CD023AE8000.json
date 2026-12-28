@@ -1,11 +1,18 @@
 {
-  "name": "Re-Volt Remastered",
-  "publisher": "",
-  "releaseDate": "",
-  "description": "",
-  "bannerUrl": "",
-  "iconUrl": "",
-  "screenshots": [],
+  "name": "Re-volt",
+  "publisher": "H2 INTERACTIVE",
+  "releaseDate": "20261105",
+  "description": "※ Features for Nintendo Switch™\nInventory capacity increased to 3 items\nAdditional guidance features\nMinimap added\nAdded 4-player split-screen local multiplayer\n\nFor years Toy-Volt had been producing games and toys for children all over the world. Within months of introducing their first products they shot to the top of their trade.\n\nHowever, it appears that the products have gained minds of their own. Escaping from the shelves that held them prisoners they have entered the real world, and are now creating chaos as they enjoy their new found freedom... the Toy-volt R/C cars have Re-Volted!\n\nRe-Volt lets you guide one of 28 remote control cars through insane race tracks set in unusual environments. Since the cars are the size of real remote control vehicles, objects found around the track are bigger than life. Curbs become huge walls, toys are obstacles, and everything is fair game to drive on, through, or over.\n\nThere are 13 different tracks spread throughout four Cups, including races set in museums, supermarkets, and settings which may look like your own neighborhood.",
+  "bannerUrl": "http://api.nlib.cc/nx/01006CD023AE8000/banner",
+  "iconUrl": "https://api.nlib.cc/nx/01006CD023AE8000/icon/200",
+  "screenshots": [
+    "http://api.nlib.cc/nx/01006CD023AE8000/screen/1",
+    "http://api.nlib.cc/nx/01006CD023AE8000/screen/2",
+    "http://api.nlib.cc/nx/01006CD023AE8000/screen/3",
+    "http://api.nlib.cc/nx/01006CD023AE8000/screen/4",
+    "http://api.nlib.cc/nx/01006CD023AE8000/screen/5",
+    "http://api.nlib.cc/nx/01006CD023AE8000/screen/6"
+  ],
   "version": 0,
   "size": 143246201
 }

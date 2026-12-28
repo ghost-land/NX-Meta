@@ -1,11 +1,18 @@
 {
   "name": "Frostpunk",
-  "publisher": "",
-  "releaseDate": "",
-  "description": "",
-  "bannerUrl": "",
-  "iconUrl": "",
-  "screenshots": [],
+  "publisher": "11 bit studios",
+  "releaseDate": "20261019",
+  "description": "Frostpunk is a society survival game where heat means life and every decision comes at a price. In an entirely frozen world, people develop steam-powered technology to oppose the overwhelming cold. You face the task of building the last city on Earth and securing the means necessary for your community to survive.\n\nOptimization and resource management often clash with empathy and thoughtful decision-making. While city and society management will consume most of the ruler’s time, at some point exploration of the outside world is necessary to understand its history and present state.\n\nWhat decisions will you make to ensure the survival of your society? What will you do when pushed to the limit? And who will you become in the process?\n\nMAKE THE LAW\nEstablish laws that regulate the existence of your growing society. Decide on their working routine, healthcare, food provision and other crucial aspects of everyday life. Maintain their hope and contentment – the moral condition of your society is as important as securing the basic means to keep them fed and safe.\n\nSHAPE YOUR SOCIETY\nIf you reach a turning point, do not hesitate to determine the path of your people. Should you rule them with an iron fist... or show them a way of compassion and faith? Reach for extremes or try to find a fair balance. Whichever you choose, remember: there’s no turning back.\n\nWEIGH UP YOUR CHOICES\nSome of your decisions will seem small – like deciding the fate of a troubled citizen or meeting the demands of a newborn faction – but be aware that the sum of your doings can lead to unexpected results. Your people put their faith in you, but their devotion is not limitless. Leadership can be a burden.\n\nDEVELOP NEW TECHNOLOGIES\nSurvival demands progress. React to current events, but don’t forget about the long term and investing in development and technological progress. Providing a highly advanced infrastructure with self-powered automatons, airships, and other technical wonders is difficult, but achievable. It all depends on your management and leadership skills.\n\nEXPLORE THE FROSTLAND\nWhile New London is your main focus, there is much more to the world than what lies within the limits of your city. Expeditions, while risky, can bring you valuable intel, precious supplies and grow your society’s population. There may be people out there, and their fate lies solely in your hands.",
+  "bannerUrl": "http://api.nlib.cc/nx/0100B1C0249B4000/banner",
+  "iconUrl": "https://api.nlib.cc/nx/0100B1C0249B4000/icon/200",
+  "screenshots": [
+    "http://api.nlib.cc/nx/0100B1C0249B4000/screen/1",
+    "http://api.nlib.cc/nx/0100B1C0249B4000/screen/2",
+    "http://api.nlib.cc/nx/0100B1C0249B4000/screen/3",
+    "http://api.nlib.cc/nx/0100B1C0249B4000/screen/4",
+    "http://api.nlib.cc/nx/0100B1C0249B4000/screen/5",
+    "http://api.nlib.cc/nx/0100B1C0249B4000/screen/6"
+  ],
   "version": 0,
   "size": 3480561440
 }

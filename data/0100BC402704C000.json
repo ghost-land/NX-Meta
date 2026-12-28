@@ -1,11 +1,16 @@
 {
   "name": "Eternal Palace Sakura",
-  "publisher": "",
-  "releaseDate": "",
-  "description": "",
-  "bannerUrl": "",
-  "iconUrl": "",
-  "screenshots": [],
+  "publisher": "Shochiku",
+  "releaseDate": "20261105",
+  "description": "Eternal Palace Sakura is a fast-paced, exhilarating roguelite 3D action game set in a fantastical Japanese-style dungeon that never stops changing shape.\n\nTake control of Retla, a dual-blade-wielding heroine, and face countless trials as you climb toward the top of a beautiful labyrinth where cherry blossoms drift through the air. Enjoy intuitive combo action and strategic build crafting, combining different skills and power-up items on every run.\n\n◆ Blistering 3D Action and a Charming Heroine, Retla\n\nRetla is a \"cool and cute\" girl in a cat-eared hood with tan skin. Use her graceful dual-blade technique and split-second dodges to cut down hordes of enemies and mighty bosses. Unleash the Over Arts, a devastating, game-turning ultimate technique, to blaze your way up the dungeon in style.\n\n◆ A Labyrinth That Changes Every Run × Limitless Builds\n\nThe dungeon's layout, enemies, and items change every time you enter. Freely combine more than 50 kinds of power-up items and skills to forge the ultimate build that is yours alone.\n\n◆ Mugen Depth, Where Risk and Reward Collide, and Plenty of Endgame Content\n\nThe Mugen Depth system makes difficulty and rewards skyrocket the deeper you go. Retreat to safety, or take the risk and aim even higher? That thrilling tug-of-war is the key to conquering the dungeon.",
+  "bannerUrl": "http://api.nlib.cc/nx/0100BC402704C000/banner",
+  "iconUrl": "https://api.nlib.cc/nx/0100BC402704C000/icon/200",
+  "screenshots": [
+    "http://api.nlib.cc/nx/0100BC402704C000/screen/1",
+    "http://api.nlib.cc/nx/0100BC402704C000/screen/2",
+    "http://api.nlib.cc/nx/0100BC402704C000/screen/3",
+    "http://api.nlib.cc/nx/0100BC402704C000/screen/4"
+  ],
   "version": 0,
   "size": 813235149
 }

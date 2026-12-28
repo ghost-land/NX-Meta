@@ -1,11 +1,18 @@
 {
   "name": "Counter Squad",
-  "publisher": "",
-  "releaseDate": "",
-  "description": "",
-  "bannerUrl": "",
-  "iconUrl": "",
-  "screenshots": [],
+  "publisher": "Global Games Publisher",
+  "releaseDate": "20261017",
+  "description": "Step into the world of Counter Squad, an intense tactical shooter where every operation demands skill, teamwork, and smart decision-making. Command an experienced special forces unit as you clear hostile territory, eliminate armed threats, protect civilians, and complete dangerous assignments in enemy-controlled locations. Success depends on careful planning and flawless execution.\n\nFeatures:\n\t•\tLead an Elite Squad – Take charge of a professional tactical unit trained for high-risk combat operations.\n\t•\tPlan Every Assault – Use strategy, positioning, and quick decisions to overcome heavily defended enemies.\n\t•\tAction-Packed Combat – Experience exciting firefights with realistic weapons and responsive shooting mechanics.\n\t•\tChallenging Operations – Complete a variety of mission objectives while unlocking new equipment and increasingly difficult assignments.\n\t•\tMultiple Combat Locations – Fight through city blocks, industrial facilities, military compounds, and other hostile environments.\n\t•\tConstant Battlefield Pressure – Adapt to unexpected enemy movements, reinforcements, and evolving combat situations.\n\nEvery mission puts your leadership to the test. Stay focused, protect your team, and complete every objective to prove that Counter Squad is ready for any challenge.",
+  "bannerUrl": "http://api.nlib.cc/nx/0100633028036000/banner",
+  "iconUrl": "https://api.nlib.cc/nx/0100633028036000/icon/200",
+  "screenshots": [
+    "http://api.nlib.cc/nx/0100633028036000/screen/1",
+    "http://api.nlib.cc/nx/0100633028036000/screen/2",
+    "http://api.nlib.cc/nx/0100633028036000/screen/3",
+    "http://api.nlib.cc/nx/0100633028036000/screen/4",
+    "http://api.nlib.cc/nx/0100633028036000/screen/5",
+    "http://api.nlib.cc/nx/0100633028036000/screen/6"
+  ],
   "version": 0,
   "size": 990229370
 }

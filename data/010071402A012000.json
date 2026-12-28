@@ -1,11 +1,18 @@
 {
   "name": "Cozy Cat Shop",
-  "publisher": "",
-  "releaseDate": "",
-  "description": "",
-  "bannerUrl": "",
-  "iconUrl": "",
-  "screenshots": [],
+  "publisher": "Picnic Play",
+  "releaseDate": "20261016",
+  "description": "Ever dreamed of running the coziest cat shop in town?\n\nWelcome to Cozy Cat Shop, where adorable cats, happy customers, and endless possibilities come together! Build your dream store, discover a variety of charming cat breeds, and create a cozy place where every customer can find their perfect furry companion.\n\nStart small and grow your shop into a bustling cat paradise. Expand your space, customize the interior, build up your business, and surround yourself with more and more adorable cats along the way!\n\nKey features:\n- Discover a variety of cat breeds\n- Grow your cozy cat shop\n- Customize your store\n- Expand your business\n\nMeet lots of adorable cats!",
+  "bannerUrl": "http://api.nlib.cc/nx/010071402A012000/banner",
+  "iconUrl": "https://api.nlib.cc/nx/010071402A012000/icon/200",
+  "screenshots": [
+    "http://api.nlib.cc/nx/010071402A012000/screen/1",
+    "http://api.nlib.cc/nx/010071402A012000/screen/2",
+    "http://api.nlib.cc/nx/010071402A012000/screen/3",
+    "http://api.nlib.cc/nx/010071402A012000/screen/4",
+    "http://api.nlib.cc/nx/010071402A012000/screen/5",
+    "http://api.nlib.cc/nx/010071402A012000/screen/6"
+  ],
   "version": 0,
   "size": 510970813
 }

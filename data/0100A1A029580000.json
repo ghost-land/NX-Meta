@@ -1,11 +1,18 @@
 {
-  "name": "brw-sopp",
-  "publisher": "",
-  "releaseDate": "",
-  "description": "",
-  "bannerUrl": "",
-  "iconUrl": "",
-  "screenshots": [],
+  "name": "SONIC PICO PARK",
+  "publisher": "PICO PARK",
+  "releaseDate": "20261112",
+  "description": "SONIC PICO PARK is a 2D action puzzle game where cooperation is absolutely essential!\n\nThe rules are extremely simple: just get every player across the goal plate on the right side of the stage.\nBut it won't be that easy! Tricky challenges await, and you'll need to work in perfect sync with your teammates to clear each stage.\n\nThis exciting crossover lets every playable character use Sonic's iconic Spin Dash, while adding classic Sonic-style gameplay elements such as Rings, Loops, and Springs! Team up with your friends and take on these new challenges together!\n\nJust like the rest of the series, the game supports 2 to 8 players locally or online, and all content can be enjoyed with any party size.\nOnline play also supports cross-play, with up to 7 players able to join online.\n\nExperience this one-of-a-kind collaboration with your family, friends, partner, or even new teammates you meet online!\n\n* This game can also be played online with 2-8 players on the Nintendo Switch™ Lite.",
+  "bannerUrl": "http://api.nlib.cc/nx/0100A1A029580000/banner",
+  "iconUrl": "https://api.nlib.cc/nx/0100A1A029580000/icon/200",
+  "screenshots": [
+    "http://api.nlib.cc/nx/0100A1A029580000/screen/1",
+    "http://api.nlib.cc/nx/0100A1A029580000/screen/2",
+    "http://api.nlib.cc/nx/0100A1A029580000/screen/3",
+    "http://api.nlib.cc/nx/0100A1A029580000/screen/4",
+    "http://api.nlib.cc/nx/0100A1A029580000/screen/5",
+    "http://api.nlib.cc/nx/0100A1A029580000/screen/6"
+  ],
   "version": 0,
   "size": 195307435
 }

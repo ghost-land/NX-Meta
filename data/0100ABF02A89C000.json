@@ -1,11 +1,18 @@
 {
   "name": "Easy Fishing Simulator",
-  "publisher": "",
-  "releaseDate": "",
-  "description": "",
-  "bannerUrl": "",
-  "iconUrl": "",
-  "screenshots": [],
+  "publisher": "Pix Arts",
+  "releaseDate": "20261017",
+  "description": "Easy Fishing Simulator invites you to unwind by the water with the most accessible fishing experience yet.\n\nCast your line, wait for a bite, and reel in your catch - every step is designed to feel intuitive and rewarding, whether you're a fishing veteran or picking up a rod for the first time.\n\nSimple, satisfying gameplay:\nCast, hook, and fight fish with easy-to-learn controls. Feel the tension on your line as you reel in everything from tiny minnows to trophy-sized catches.\n\nLiving waters:\nFish behave naturally - swimming, exploring, and reacting to your bait. Every species has its own personality, from cautious bottom feeders to aggressive predators chasing your lure.\n\nProgress at your own pace:\nSell your catch, earn money, and upgrade your gear to reach new fishing spots and land bigger fish. Keep your favorites or release them back into the water - the choice is yours.\n\nRelaxing by design\nNo pressure, no timers, no stress. Just you, the water, and the next big catch.\n\nGrab your rod and cast your first line today.\n\nKey features\n- Easy-to-learn fishing controls, perfect for all ages\n- Realistic fish behavior and multiple species to discover\n- Catch, sell, and upgrade your equipment\n- Relaxing, low-pressure gameplay\n- Save your progress and keep building your collection",
+  "bannerUrl": "http://api.nlib.cc/nx/0100ABF02A89C000/banner",
+  "iconUrl": "https://api.nlib.cc/nx/0100ABF02A89C000/icon/200",
+  "screenshots": [
+    "http://api.nlib.cc/nx/0100ABF02A89C000/screen/1",
+    "http://api.nlib.cc/nx/0100ABF02A89C000/screen/2",
+    "http://api.nlib.cc/nx/0100ABF02A89C000/screen/3",
+    "http://api.nlib.cc/nx/0100ABF02A89C000/screen/4",
+    "http://api.nlib.cc/nx/0100ABF02A89C000/screen/5",
+    "http://api.nlib.cc/nx/0100ABF02A89C000/screen/6"
+  ],
   "version": 0,
   "size": 221497090
 }

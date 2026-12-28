@@ -1,11 +1,18 @@
 {
-  "name": "We Are Eva",
-  "publisher": "",
-  "releaseDate": "",
-  "description": "",
-  "bannerUrl": "",
-  "iconUrl": "",
-  "screenshots": [],
+  "name": "We are Eva",
+  "publisher": "Alchemy Games",
+  "releaseDate": "20261104",
+  "description": "Play in multiple dimensions at the same time, traveling through them at will in this innovative 2D platformer that defies boundaries! I'm Eva, by the way, and I promise we'll have fun! Or maybe not... Maybe we'll both suffer horribly... How should I know? I'm just a video game character... Are you still reading this? Wow! As I said, my name is Eva. I’m the main protagonist of the game you’re looking at. Yes, this little platformer game is about me… about me AND dimensional travel! Do you want to know more? Okay, well... I am a (mostly) peaceful creature living between different worlds. Sleeping is usually all I do, but right now, something evil is happening to said worlds, and I want it to stop. That's where I need you, for your ability to see in 2D... There's no time to explain!!!1 FEATURES: DIMENSIONAL TRAVEL Play the game in multiple dimensions simultaneously, traveling through them at will! NOT JUST DECORATIONS All worlds are truly different! One might not let you breathe, while the other will allow you to fly!.. DYNAMIC LEVELS Each level changes whenever you fail! Say \"yes!\" to an ever-fresh experience! FREEDOM OF MOVEMENT Make your way! And if it doesn't work, make another one. YOUR CHARISMATIC COMPANION The best playable character in the history of gaming (according to herself) will never leave you alone! EVER. (guys, we should rewrite this - it sounds like a threat)",
+  "bannerUrl": "http://api.nlib.cc/nx/0100B19026484000/banner",
+  "iconUrl": "https://api.nlib.cc/nx/0100B19026484000/icon/200",
+  "screenshots": [
+    "http://api.nlib.cc/nx/0100B19026484000/screen/1",
+    "http://api.nlib.cc/nx/0100B19026484000/screen/2",
+    "http://api.nlib.cc/nx/0100B19026484000/screen/3",
+    "http://api.nlib.cc/nx/0100B19026484000/screen/4",
+    "http://api.nlib.cc/nx/0100B19026484000/screen/5",
+    "http://api.nlib.cc/nx/0100B19026484000/screen/6"
+  ],
   "version": 0,
   "size": 1119179082
 }

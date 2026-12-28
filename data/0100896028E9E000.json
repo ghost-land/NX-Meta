@@ -1,11 +1,18 @@
 {
   "name": "Million Depth",
-  "publisher": "",
-  "releaseDate": "",
-  "description": "",
-  "bannerUrl": "",
-  "iconUrl": "",
-  "screenshots": [],
+  "publisher": "PLAYISM",
+  "releaseDate": "20261203",
+  "description": "Moma sets off on a journey in search of her friend, who she believes is in the million-floors-deep underground world of Million Depth. However, what awaits is a constantly changing world. The true story behind Million Depth differs between timelines, and Moma's fate too changes with the world around her.\n\nMoma's past decisions have consequences that ripple into the future and even other timelines in unimaginable ways. She will have to piece together fragmented clues from her journey to solve the many mysteries she comes across.\n\nCraft original weapons and engage in strategic time-freezing battles as you dive into the million-floor deep underground world.",
+  "bannerUrl": "http://api.nlib.cc/nx/0100896028E9E000/banner",
+  "iconUrl": "https://api.nlib.cc/nx/0100896028E9E000/icon/200",
+  "screenshots": [
+    "http://api.nlib.cc/nx/0100896028E9E000/screen/1",
+    "http://api.nlib.cc/nx/0100896028E9E000/screen/2",
+    "http://api.nlib.cc/nx/0100896028E9E000/screen/3",
+    "http://api.nlib.cc/nx/0100896028E9E000/screen/4",
+    "http://api.nlib.cc/nx/0100896028E9E000/screen/5",
+    "http://api.nlib.cc/nx/0100896028E9E000/screen/6"
+  ],
   "version": 0,
   "size": 792394770
 }

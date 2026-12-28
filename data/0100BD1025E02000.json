@@ -1,11 +1,18 @@
 {
   "name": "Reverie in the Moonlight",
-  "publisher": "",
-  "releaseDate": "",
-  "description": "",
-  "bannerUrl": "",
-  "iconUrl": "",
-  "screenshots": [],
+  "publisher": "room6",
+  "releaseDate": "20261119",
+  "description": "What if this dream never ended? What if we could dream it together?\n\nReverie in the Moonlight is an action game where, with the help of your stuffed animals, you try to defend yourself from the monsters attacking you night after night.\n\nNightly Visits\n\nLittle Tete’s nights are restless. His dreams are full of horrible monsters attacking him. But then, one night, he meets Luna, and she teaches him how to use his plushies to defend himself.\n\nCute but Strong\n\nWhen faced with a monster, Tete can only do one thing: run away. His plushies, however, can actually fight and defeat monsters. Different animals play different roles, with some focusing on short-range attacks, some on long-range shots, and some on supporting their allies. There are 40 types to choose from, so find your favorites and help them protect Tete from the monsters.\n\nCollect and Strategize\n\nAfter the monsters’ attack is over, you can shop with the gold you found. You can get new plushies and even buy special items that can make you stronger. Some of them will also give you new weaknesses, so it’s up to you to strategize and prepare for the next attack in the best way possible. There are more than 100 items in the game... Will you be able to collect them all?\n\nChange Clothes to Change Strategies\n\nSo, you’ve played the game’s story to the end. Well done. But this is just the start!\n\nYou can change Tete’s clothes, choosing from more than 20 costumes. Each one makes him stronger in some ways and weaker in others. If you want to help Tete defeat his nightmares, you’ll have to find the right plushies and items to go with each costume!",
+  "bannerUrl": "http://api.nlib.cc/nx/0100BD1025E02000/banner",
+  "iconUrl": "https://api.nlib.cc/nx/0100BD1025E02000/icon/200",
+  "screenshots": [
+    "http://api.nlib.cc/nx/0100BD1025E02000/screen/1",
+    "http://api.nlib.cc/nx/0100BD1025E02000/screen/2",
+    "http://api.nlib.cc/nx/0100BD1025E02000/screen/3",
+    "http://api.nlib.cc/nx/0100BD1025E02000/screen/4",
+    "http://api.nlib.cc/nx/0100BD1025E02000/screen/5",
+    "http://api.nlib.cc/nx/0100BD1025E02000/screen/6"
+  ],
   "version": 0,
   "size": 162632143
 }

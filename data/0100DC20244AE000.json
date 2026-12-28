@@ -1,11 +1,18 @@
 {
   "name": "Kowloon's Gate Suzaku",
-  "publisher": "",
-  "releaseDate": "",
-  "description": "",
-  "bannerUrl": "",
-  "iconUrl": "",
-  "screenshots": [],
+  "publisher": "JETMAN",
+  "releaseDate": "20261029",
+  "description": "Kowloon’s Gate Suzaku is the ultimate walking simulator, reimagining the world of the 1997 classic, Kowloon’s Gate.\n\nSet as a prequel, the game invites you to wander the maze-like alleys of the Walled City and soak in the atmosphere of a town steeped in memory—offering perspectives and locations never seen in the original.\n\nYour goal is simple: use photos from a found album as clues to locate specific spots, and bring those memories back to life through psychography.\n\nRerendered in higher detail, these familiar places and nostalgia-inducing characters are waiting for you.\n\nWhat memories will be brought back? Step in, and see for yourself.",
+  "bannerUrl": "http://api.nlib.cc/nx/0100DC20244AE000/banner",
+  "iconUrl": "https://api.nlib.cc/nx/0100DC20244AE000/icon/200",
+  "screenshots": [
+    "http://api.nlib.cc/nx/0100DC20244AE000/screen/1",
+    "http://api.nlib.cc/nx/0100DC20244AE000/screen/2",
+    "http://api.nlib.cc/nx/0100DC20244AE000/screen/3",
+    "http://api.nlib.cc/nx/0100DC20244AE000/screen/4",
+    "http://api.nlib.cc/nx/0100DC20244AE000/screen/5",
+    "http://api.nlib.cc/nx/0100DC20244AE000/screen/6"
+  ],
   "version": 0,
   "size": 1641996565
 }

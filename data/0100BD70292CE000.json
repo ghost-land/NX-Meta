@@ -1,11 +1,18 @@
 {
-  "name": "Aery - Four Season",
-  "publisher": "",
-  "releaseDate": "",
-  "description": "",
-  "bannerUrl": "",
-  "iconUrl": "",
-  "screenshots": [],
+  "name": "Aery - Four Seasons",
+  "publisher": "EpiXR Games",
+  "releaseDate": "20261203",
+  "description": "Aery – Four Seasons is a relaxing, story-driven flight exploration game that carries you through a living world as it turns slowly from one season into the next. You play as a tiny bird-shaped spirit, drifting endlessly forward as the land beneath you blossoms, ripens, fades, and freezes — a full year unfolding one wingbeat at a time.\n\nBegin in the first breath of spring, gliding over orchards heavy with pink and white blossom as meltwater trickles down from the last patches of snow and everything reaches greedily for the light. Drift into the long golden afternoons of summer, where wildflower meadows ripple in the warm air, still lakes mirror the sky, and fireflies begin to glow as the day softens toward dusk. Soar through the amber and crimson forests of autumn, leaves spiraling loose around you and mist gathering in the valleys as great flocks gather to move on. And finally, settle into the deep hush of winter — frozen lakes, bare silver trees, and a night sky rippling with quiet color over the snow.\n\nEach season is its own self-contained world: a unique color palette, atmosphere, and mood that tells a different piece of a larger, quietly unfolding story. Hidden across every landscape are glowing memory fragments — scattered clues to the life this world holds through its endless turning. Collect enough of them and the season shifts, carrying you gently into the next.\n\nAery – Four Seasons is designed above all else to feel good. The flying is smooth and freeing, the world is warm and beautiful, and the story unfolds gently without ever demanding anything of you. Whether you play to explore, to collect, or simply to get lost somewhere peaceful, there is always something new waiting just beyond the changing horizon",
+  "bannerUrl": "http://api.nlib.cc/nx/0100BD70292CE000/banner",
+  "iconUrl": "https://api.nlib.cc/nx/0100BD70292CE000/icon/200",
+  "screenshots": [
+    "http://api.nlib.cc/nx/0100BD70292CE000/screen/1",
+    "http://api.nlib.cc/nx/0100BD70292CE000/screen/2",
+    "http://api.nlib.cc/nx/0100BD70292CE000/screen/3",
+    "http://api.nlib.cc/nx/0100BD70292CE000/screen/4",
+    "http://api.nlib.cc/nx/0100BD70292CE000/screen/5",
+    "http://api.nlib.cc/nx/0100BD70292CE000/screen/6"
+  ],
   "version": 0,
   "size": 1399348457
 }

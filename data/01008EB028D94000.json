@@ -1,11 +1,18 @@
 {
-  "name": "Expelled from Paradise -The Stellar Angel-",
-  "publisher": "",
-  "releaseDate": "",
-  "description": "",
-  "bannerUrl": "",
-  "iconUrl": "",
-  "screenshots": [],
+  "name": "楽園追放 -The Stellar Angel-",
+  "publisher": "TOEI ANIMATION",
+  "releaseDate": "20261126",
+  "description": "The first game in the Expelled from Paradise series: a brand-new sci-fi visual novel.\n\nAngela Balzac left the virtual world of DEVA behind and chose to live on the surface. Now, as she builds a life with her partner Dingo, a new case is brought to her door.\n\nAt the story's key turning points, Angela's heart wavers—and it is you who chooses her course.\n\nThe choice system \"K2-SYSTEM\" takes in the weight of every decision you make, reshaping both her bonds with her companions and the ending she arrives at. How will she choose? What will she lose?\n\nEvery ending lies beyond your choices.",
+  "bannerUrl": "http://api.nlib.cc/nx/01008EB028D94000/banner",
+  "iconUrl": "https://api.nlib.cc/nx/01008EB028D94000/icon/200",
+  "screenshots": [
+    "http://api.nlib.cc/nx/01008EB028D94000/screen/1",
+    "http://api.nlib.cc/nx/01008EB028D94000/screen/2",
+    "http://api.nlib.cc/nx/01008EB028D94000/screen/3",
+    "http://api.nlib.cc/nx/01008EB028D94000/screen/4",
+    "http://api.nlib.cc/nx/01008EB028D94000/screen/5",
+    "http://api.nlib.cc/nx/01008EB028D94000/screen/6"
+  ],
   "version": 0,
   "size": 1211653258
 }

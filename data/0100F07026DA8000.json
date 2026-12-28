@@ -1,11 +1,18 @@
 {
-  "name": "SiN Reloaded",
-  "publisher": "",
-  "releaseDate": "",
-  "description": "",
-  "bannerUrl": "",
-  "iconUrl": "",
-  "screenshots": [],
+  "name": "SiN Reloaded: Nintendo Switch 2 Edition",
+  "publisher": "Atari",
+  "releaseDate": "20260924",
+  "description": "From Nightdive Studios, SiN: Reloaded is a completely remastered experience of the 1998 shooter from Ritual Entertainment. This diamond-in-the-rough, story-driven FPS features memorable characters, horrific enemies, and a devastating arsenal that pushed the Quake II Engine to its limits.\n\nEnter a near-future dystopian world as security consultant Colonel John R. Blade as you take on the seductively evil Doctor Elexis Sinclaire. When Elexis, the CEO of SinTEK Industries, begins injecting the streets with a DNA-altering drug, it's time to reassess the laws of morality. As Blade, you've made a religion out of fighting crime. Now you're going to make Elexis pay for her sins by taking on her unholy army of genetically-engineered mutants.\n\nSiN was celebrated for introducing a groundbreaking amount of interactivity in every level. Hack your way into computer terminals using DOS-style code, use  elevators and security cameras to wreak havoc, you can even zip around in a forklift, patrol boat and a helicopter. Your actions have consequences, creating  branching paths as the game progresses. SiN also helped to pioneer the ability to knock weapons out of an opponent's hands and take area-specific damage from their attacks.\n\nSiN: Reloaded includes the Wages of SiN extra mission pack, where you take on a diabolical mafia boss with a new army of dangerous mutants. Both games have been optimized using the KEX Engine to play on modern systems. The graphics throughout have been beautifully remastered with new textures, control schemes have been modernized, and maps have been improved with Nightdive’s established precision.\n\nFeatures\nPlay the original SiN and the SiN: Wages of Sin extra mission pack, optimized using the KEX Engine.\nBeautifully remastered graphics with HD textures and models, (up to) 60 FPS, anti-aliasing, and upgraded 2D screens and menu art.\nOverhauled control schemes and modernized UI.\nImproved maps throughout the game.\nSwap between remastered visuals and the original SiN Gold version.\nHigher resolution Zak Belika tracks mixed/engineered by Chris Mock.",
+  "bannerUrl": "http://api.nlib.cc/nx/0100F07026DA8000/banner",
+  "iconUrl": "https://api.nlib.cc/nx/0100F07026DA8000/icon/200",
+  "screenshots": [
+    "http://api.nlib.cc/nx/0100F07026DA8000/screen/1",
+    "http://api.nlib.cc/nx/0100F07026DA8000/screen/2",
+    "http://api.nlib.cc/nx/0100F07026DA8000/screen/3",
+    "http://api.nlib.cc/nx/0100F07026DA8000/screen/4",
+    "http://api.nlib.cc/nx/0100F07026DA8000/screen/5",
+    "http://api.nlib.cc/nx/0100F07026DA8000/screen/6"
+  ],
   "version": 0,
   "size": 3240244457
 }

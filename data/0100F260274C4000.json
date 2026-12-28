@@ -1,11 +1,18 @@
 {
   "name": "A Bird Story",
-  "publisher": "",
-  "releaseDate": "",
-  "description": "",
-  "bannerUrl": "",
-  "iconUrl": "",
-  "screenshots": [],
+  "publisher": "Serenity Forge",
+  "releaseDate": "20261015",
+  "description": "Note:\n\nThis is not To the Moon's sequel, but rather a small experimental project.\n\n--------------------------------------------------------------------------\n\nFrom the creator of To the Moon and Finding Paradise: A simple, wordless 1-hour short about a boy who found an injured bird, told through a blur between reality and imagination.\n\nA Bird Story is an interactive pixel animation with the sole purpose of telling a simple story. It is a standalone narrative, with its own beginning and ending.",
+  "bannerUrl": "http://api.nlib.cc/nx/0100F260274C4000/banner",
+  "iconUrl": "https://api.nlib.cc/nx/0100F260274C4000/icon/200",
+  "screenshots": [
+    "http://api.nlib.cc/nx/0100F260274C4000/screen/1",
+    "http://api.nlib.cc/nx/0100F260274C4000/screen/2",
+    "http://api.nlib.cc/nx/0100F260274C4000/screen/3",
+    "http://api.nlib.cc/nx/0100F260274C4000/screen/4",
+    "http://api.nlib.cc/nx/0100F260274C4000/screen/5",
+    "http://api.nlib.cc/nx/0100F260274C4000/screen/6"
+  ],
   "version": 0,
   "size": 707929128
 }

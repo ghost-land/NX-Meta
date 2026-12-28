@@ -1,11 +1,18 @@
 {
   "name": "Top Down Rally Racing",
-  "publisher": "",
-  "releaseDate": "",
-  "description": "",
-  "bannerUrl": "",
-  "iconUrl": "",
-  "screenshots": [],
+  "publisher": "Pix Arts",
+  "releaseDate": "20261016",
+  "description": "Speed across sun-soaked island resorts in this fast-paced top-down rally racer. Tear through coastal roads, palm-lined circuits, and resort backstreets as you climb the ranks to become the ultimate rally champion.\n\nFeatures:\n\n- Island Resort Circuits – Race through vibrant tropical courses inspired by beautiful island resorts\n- Full Car Roster – Choose your ride from a selection of unique vehicles\n- 3 Game Modes – Compete in multiple ways to prove your skill\n- Garage Customization – Personalize your car to match your style\n- Podium Finishes – Battle for the top spot after every race\n- Local Leaderboard – Chase the best times and challenge your friends\n- Save System – Jump back in anytime, right where you left off\n- French & English Language Support\n\nGrab the wheel, hit the coast, and race your way to victory in the most scenic rally on the island!",
+  "bannerUrl": "http://api.nlib.cc/nx/0100BDB02A694000/banner",
+  "iconUrl": "https://api.nlib.cc/nx/0100BDB02A694000/icon/200",
+  "screenshots": [
+    "http://api.nlib.cc/nx/0100BDB02A694000/screen/1",
+    "http://api.nlib.cc/nx/0100BDB02A694000/screen/2",
+    "http://api.nlib.cc/nx/0100BDB02A694000/screen/3",
+    "http://api.nlib.cc/nx/0100BDB02A694000/screen/4",
+    "http://api.nlib.cc/nx/0100BDB02A694000/screen/5",
+    "http://api.nlib.cc/nx/0100BDB02A694000/screen/6"
+  ],
   "version": 0,
   "size": 554913008
 }

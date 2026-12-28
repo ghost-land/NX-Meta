@@ -1,11 +1,18 @@
 {
-  "name": "I am Your Beast",
-  "publisher": "",
-  "releaseDate": "",
-  "description": "",
-  "bannerUrl": "",
-  "iconUrl": "",
-  "screenshots": [],
+  "name": "I Am Your Beast",
+  "publisher": "Strange Scaffold",
+  "releaseDate": "20261020",
+  "description": "I Am Your Beast is a shortform covert revenge thriller FPS about getting hunted across the North American wilderness by the military-industrial complex — and turning the tables.\nYou are secret agent Alphonse Harding. Retired for six years, you've been asked to complete ‘one last job’, one too many times. Declining your latest mission sets in motion a furious guerilla war between you and the Covert Operations Initiative (COI) that litters the forest with bodies and bullet casings.\nBreak your opponents. Use their own equipment against them. Duck into your tunnel network before enemy forces zero in on your location. Repeat.\nFeatures:\n  -  Lightning-fast \"he's-in-the-walls\" player fantasy, complete with superhuman tree climbing and head explosions.\n  - Fully voiced story campaign with 20+ levels.Lush comic book-inspired art style.\n  - Chase side objectives while getting the fastest times possible in replayable micro-sandboxes.\n  - Wield pistols, sniper rifles, bear traps, and more.\n -  Heart-slamming soundtrack from award-winning composer RJ Lake (Space Warlord Organ Trading Simulator, Unbeatable, El Paso, Elsewhere).\n  - Innovative \"kinetic typography\" cutscene system.",
+  "bannerUrl": "http://api.nlib.cc/nx/0100DA102710A000/banner",
+  "iconUrl": "https://api.nlib.cc/nx/0100DA102710A000/icon/200",
+  "screenshots": [
+    "http://api.nlib.cc/nx/0100DA102710A000/screen/1",
+    "http://api.nlib.cc/nx/0100DA102710A000/screen/2",
+    "http://api.nlib.cc/nx/0100DA102710A000/screen/3",
+    "http://api.nlib.cc/nx/0100DA102710A000/screen/4",
+    "http://api.nlib.cc/nx/0100DA102710A000/screen/5",
+    "http://api.nlib.cc/nx/0100DA102710A000/screen/6"
+  ],
   "version": 0,
   "size": 1364398113
 }

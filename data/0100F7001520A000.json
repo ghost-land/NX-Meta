@@ -1,11 +1,18 @@
 {
   "name": "Elements Destiny",
-  "publisher": "",
-  "releaseDate": "",
-  "description": "",
-  "bannerUrl": "",
-  "iconUrl": "",
-  "screenshots": [],
+  "publisher": "Deck 13",
+  "releaseDate": "20261215",
+  "description": "Years have passed. The threat from once seems so far away and unreal these days. And yet, the appearance of a stranger changes everything. Airic O' Fory brings grim news, a warning that another Dark Foray is about to happen. A danger which could consume Solitas forever. A danger also Erika cannot escape as only the descendants of the Clans of Elements have the power and at least the chance to withstand the threat. Not alone of course, only with united forces.\n\nThe alternative doesn't look very promising: The downfall of Solitas, maybe the fall of the world as we know it. Embark on a journey into the unknown. Face unimaginable fears and grim forces and use the power of the elements to destroy the Dark Foray forever.\n\nStep into Erika’s shoes and join her on her seemingly hopeless mission: to find all those who have been chosen to face the dark threat. Assemble a powerful (and at times also cheerful) team that not only supports each other in battle, but also helps one another overcome challenges within the game world.\n\nFace unspeakable creatures that are out to hunt you down. In tactical turn-based battles, it’s up to you to find the right strategy for victory and make the most of your party’s abilities. But it’s not just hostile creatures and enemies that will await you – sometimes it might be just as important to face your own fears.\n\nAlong the way, Erika, Lia, Maline and Karen encounter a vast array of characters. Some will have quests available for them, others will be intent on achieving their own selfish goals - and some will offer a weird and strange view on the events happening in Solitas. Only one thing is certain: each of them could steer the story in a completely new direction. Which one, remains to be seen.",
+  "bannerUrl": "http://api.nlib.cc/nx/0100F7001520A000/banner",
+  "iconUrl": "https://api.nlib.cc/nx/0100F7001520A000/icon/200",
+  "screenshots": [
+    "http://api.nlib.cc/nx/0100F7001520A000/screen/1",
+    "http://api.nlib.cc/nx/0100F7001520A000/screen/2",
+    "http://api.nlib.cc/nx/0100F7001520A000/screen/3",
+    "http://api.nlib.cc/nx/0100F7001520A000/screen/4",
+    "http://api.nlib.cc/nx/0100F7001520A000/screen/5",
+    "http://api.nlib.cc/nx/0100F7001520A000/screen/6"
+  ],
   "version": 0,
   "size": 2715183916
 }

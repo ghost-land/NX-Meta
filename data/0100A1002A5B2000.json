@@ -1,11 +1,18 @@
 {
-  "name": "",
-  "publisher": "",
-  "releaseDate": "",
-  "description": "",
-  "bannerUrl": "",
-  "iconUrl": "",
-  "screenshots": [],
+  "name": "SOMEWHERE SMALL",
+  "publisher": "COMMANDO PANDA",
+  "releaseDate": "20261017",
+  "description": "Keep it on your desk or bedside table as a living art display, set a gentle ambiance with soundscapes, and keep track of your daily tasks with reminders.\n\n■ Make your Nintendo Switch™ a part of your space\n\nTurn your Nintendo Switch into a digital art frame. Explore included pixel-art illustrations and animations, or create your own with the built-in editor. Add ambient sounds while you work, focus, or relax.\n\n■ Keep your day close\n\nMake task lists to track daily routines and upcoming goals. Use the customizable focus timer to shape your work and break sessions around the way you like to concentrate.\n\n■ Wake up gently\n\nWhen the day winds down, turn your Nintendo Switch into a bedside clock. Set an alarm, settle in, and start tomorrow feeling ready.\n\nWelcome to SOMEWHERE SMALL, a quiet place for your Nintendo Switch, and for you.",
+  "bannerUrl": "http://api.nlib.cc/nx/0100A1002A5B2000/banner",
+  "iconUrl": "https://api.nlib.cc/nx/0100A1002A5B2000/icon/200",
+  "screenshots": [
+    "http://api.nlib.cc/nx/0100A1002A5B2000/screen/1",
+    "http://api.nlib.cc/nx/0100A1002A5B2000/screen/2",
+    "http://api.nlib.cc/nx/0100A1002A5B2000/screen/3",
+    "http://api.nlib.cc/nx/0100A1002A5B2000/screen/4",
+    "http://api.nlib.cc/nx/0100A1002A5B2000/screen/5",
+    "http://api.nlib.cc/nx/0100A1002A5B2000/screen/6"
+  ],
   "version": 0,
   "size": 73760239
 }

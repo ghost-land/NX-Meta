@@ -1,11 +1,18 @@
 {
   "name": "PICROSS S CLIMAX",
-  "publisher": "",
-  "releaseDate": "",
-  "description": "",
-  "bannerUrl": "",
-  "iconUrl": "",
-  "screenshots": [],
+  "publisher": "JUPITER",
+  "releaseDate": "20261210",
+  "description": "1,020 handpicked puzzles from nine Picross S titles!\n\nTo make the game enjoyable even for players new to the series, puzzles are organized into three difficulty levels: Easy, Normal, and Hard, allowing everyone to play at their own pace.\n\nThe game features the four familiar Picross S series modes: Picross, Mega Picross, Color Picross, and Clip Picross, as well as Extra, featuring large-scale Picross puzzles.\n\nThere are 450 Picross puzzles, 450 Mega Picross puzzles, 90 Color Picross puzzles, 15 Clip Picross puzzles, and 15 Extra puzzles.\n\nAs a special reward for series veterans, link play data from Picross S through Picross S9 to unlock 40 exclusive high-difficulty bonus puzzles created especially for this title.\n*Bonus puzzles cannot be played without linked play data.\n\nWith Music Player, you can listen to your favorite tracks anytime.\n\nWith Music Player, you can listen to your favorite tracks anytime.\n\nSupports touchscreen controls.\nUp to four players can play together using button controls.\nEnjoy intuitive and comfortable controls, and choose the play style that suits you best.\n\nPicross is a picture crossword puzzle game where you follow hint numbers to complete a picture.\n With simple, easy-to-follow rules, it's a game anyone can play!",
+  "bannerUrl": "http://api.nlib.cc/nx/01006E8027DAE000/banner",
+  "iconUrl": "https://api.nlib.cc/nx/01006E8027DAE000/icon/200",
+  "screenshots": [
+    "http://api.nlib.cc/nx/01006E8027DAE000/screen/1",
+    "http://api.nlib.cc/nx/01006E8027DAE000/screen/2",
+    "http://api.nlib.cc/nx/01006E8027DAE000/screen/3",
+    "http://api.nlib.cc/nx/01006E8027DAE000/screen/4",
+    "http://api.nlib.cc/nx/01006E8027DAE000/screen/5",
+    "http://api.nlib.cc/nx/01006E8027DAE000/screen/6"
+  ],
   "version": 0,
   "size": 326955370
 }

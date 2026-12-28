@@ -1,11 +1,18 @@
 {
   "name": "GT Racing Pro",
-  "publisher": "",
-  "releaseDate": "",
-  "description": "",
-  "bannerUrl": "",
-  "iconUrl": "",
-  "screenshots": [],
+  "publisher": "Baltoro Minis",
+  "releaseDate": "20261127",
+  "description": "Put the pedal to the metal anytime, anywhere with GT Racing PRO! Take the wheel of high-performance GT beasts and battle for the podium across technical, high-speed asphalt tracks. Whether you're playing docked on the big screen or chasing lap records on the go in handheld mode, pure motorsport excitement is at your fingertips!\n\nFeatures:\n\n* 9 High-Performance GT Cars: Choose from a roster of distinct race machines, each with unique handling, top speed, and acceleration profiles.\n\n* 12 Challenging Tracks: Master tight hairpins, sweeping chicanes, and high-speed straights designed to test your racing lines.\n\n* Career & Quick Race Modes: Climb your way to the championship title in a full Career progression, or jump right into immediate track action with Quick Race.\n\n * Dynamic Time & Weather Conditions: Adapt to shifting track grips in blazing sunshine, golden sunset, pitch-black night, or slick, treacherous rain.\n\n* Multiple Camera Angles: Switch seamlessly between dynamic chase cameras and a hyper-immersive in-car cockpit view to feel every turn from behind the wheel.\n\n* 27 In-Game Achievements: Push your driving skills to the limit, beat track records, and unlock every racing milestone.\n\nStart your engine, find the apex, and take the checkered flag in GT Racing PRO!",
+  "bannerUrl": "http://api.nlib.cc/nx/01005E7028566000/banner",
+  "iconUrl": "https://api.nlib.cc/nx/01005E7028566000/icon/200",
+  "screenshots": [
+    "http://api.nlib.cc/nx/01005E7028566000/screen/1",
+    "http://api.nlib.cc/nx/01005E7028566000/screen/2",
+    "http://api.nlib.cc/nx/01005E7028566000/screen/3",
+    "http://api.nlib.cc/nx/01005E7028566000/screen/4",
+    "http://api.nlib.cc/nx/01005E7028566000/screen/5",
+    "http://api.nlib.cc/nx/01005E7028566000/screen/6"
+  ],
   "version": 0,
   "size": 1215373858
 }

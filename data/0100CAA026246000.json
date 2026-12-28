@@ -1,11 +1,18 @@
 {
   "name": "Warhammer Survivors",
-  "publisher": "",
-  "releaseDate": "",
-  "description": "",
-  "bannerUrl": "",
-  "iconUrl": "",
-  "screenshots": [],
+  "publisher": "Auroch Digital",
+  "releaseDate": "20261110",
+  "description": "Warhammer Survivors is a fast-paced roguelite survivors' game, pitting a host of iconic Warhammer characters against endless hordes of enemies from multiple Warhammer factions.\n\nDeveloped by Auroch Digital (Warhammer 40,000: Boltgun) in partnership with Warhammer and poncle (Vampire Survivors), discover the universes of Warhammer 40,000 and Warhammer: Age of Sigmar in all its pixel glory in this new surviv-a-ton.\n\nFEATURES\n- Fast and frantic Survivors gameplay.\n- A roster of iconic characters from the Warhammer 40,000 and Warhammer: Age of Sigmar universes, featuring Warhammer 40,000: Boltgun’s very own Malum Caedo!\n- Multiple modes and stages from across the grim, dark 41st Millennium and the Mortal Realms.\n- An arsenal of familiar weapons, such as the Boltgun, Astartes Chainsword, Whirlwind Axes and easter eggs such as the humble pot of Nuln Oil.\n- A mighty cache of passives and power-ups to aid in enduring against the monstrous legions.\n- Esoteric secrets to uncover and collectables to collect!\n\nUNLEASH DESTRUCTION ACROSS TWO UNIVERSES\nChoose your universe and engage in frenetic battles across the open and ashen plains of Aqshy to the tight and confined corridors of an abandoned Space Hulk. Every stage is a new arena of slaughter, each with its unique enemy faction... and secrets to uncover.\n\nLEGENDARY CHAMPIONS\nSelect from a roster of renowned champions from both the Warhammer 40,000 and Warhammer Age of Sigmar universes. Play as the mighty Space Marine Sternguard Veteran, Malum Caedo, and the lightning-forged Stormcast, Neave Blacktalon, among a host of others. Each character comes with unique weapons and starting stats – no two survivors play the same.\n\nAN ARSENAL OF ICONIC WEAPONS\nWield an arsenal of iconic weapons drawn from the armouries of the far future and the Mortal Realms. Eviscerate Tyranid hordes with a chainsword, or pulverise enemies with the unrelenting Bolter... and, if all that doesn’t work, drown them in a pot of Citadel Nuln Oil paint.\n\nMix and match weapons with power-ups and evolve them into devastating new forms to create screen-clearing storms of bullets, blades and magic.\n\nENDLESS HORDES\nObliterate the skittering, beady-eyed Skaven and their horde of warp-addled abominations or stand your ground against the ravenous Tyranid swarm and its myriads of monstrous Xenos Bioforms. Bring your weapons to bear against the endless hordes of these factions (and more) from the Warhammer 40,000 and Warhammer Age of Sigmar universes!\n\nMETA PROGRESSION\nDeath is not the end for these champions of endless war. A growing roster of unlockable characters, weapons, abilities and rare relics will increase your odds of survival.",
+  "bannerUrl": "http://api.nlib.cc/nx/0100CAA026246000/banner",
+  "iconUrl": "https://api.nlib.cc/nx/0100CAA026246000/icon/200",
+  "screenshots": [
+    "http://api.nlib.cc/nx/0100CAA026246000/screen/1",
+    "http://api.nlib.cc/nx/0100CAA026246000/screen/2",
+    "http://api.nlib.cc/nx/0100CAA026246000/screen/3",
+    "http://api.nlib.cc/nx/0100CAA026246000/screen/4",
+    "http://api.nlib.cc/nx/0100CAA026246000/screen/5",
+    "http://api.nlib.cc/nx/0100CAA026246000/screen/6"
+  ],
   "version": 0,
   "size": 410999475
 }

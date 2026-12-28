@@ -1,11 +1,18 @@
 {
   "name": "Rusty Prison: Horror",
-  "publisher": "",
-  "releaseDate": "",
-  "description": "",
-  "bannerUrl": "",
-  "iconUrl": "",
-  "screenshots": [],
+  "publisher": "Downmeadowstreet",
+  "releaseDate": "20261011",
+  "description": "You found an abandoned prison.\n\nNaturally, you decided to explore it.\n\nRusty Prison: Horror is a creepy exploration game where you wander through a forgotten, rust-covered prison looking for something cool to find. Explore dark cells, strange rooms, broken hallways, and places that probably should have stayed locked.",
+  "bannerUrl": "http://api.nlib.cc/nx/0100CDB029F1A000/banner",
+  "iconUrl": "https://api.nlib.cc/nx/0100CDB029F1A000/icon/200",
+  "screenshots": [
+    "http://api.nlib.cc/nx/0100CDB029F1A000/screen/1",
+    "http://api.nlib.cc/nx/0100CDB029F1A000/screen/2",
+    "http://api.nlib.cc/nx/0100CDB029F1A000/screen/3",
+    "http://api.nlib.cc/nx/0100CDB029F1A000/screen/4",
+    "http://api.nlib.cc/nx/0100CDB029F1A000/screen/5",
+    "http://api.nlib.cc/nx/0100CDB029F1A000/screen/6"
+  ],
   "version": 0,
   "size": 101696984
 }

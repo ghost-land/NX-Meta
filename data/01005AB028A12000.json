@@ -1,11 +1,18 @@
 {
   "name": "Wild Blue Skies",
-  "publisher": "",
-  "releaseDate": "",
-  "description": "",
-  "bannerUrl": "",
-  "iconUrl": "",
-  "screenshots": [],
+  "publisher": "Balor Games",
+  "releaseDate": "20261028",
+  "description": "Wild Blue Skies is a modern take on the classic on-rails adventures of the '90s, built for players who grew up chasing high scores and for a new generation hungry for the real thing.\n\nSoar over oceans, desert ridges, and perilous caves, battling waves of enemies and pushing back Grimclaw's forces. With the help of your squad, you'll fight to restore peace while experiencing the thrill of classic arcade flight-combat!\n\nEasy-to-learn controls make Wild Blue Skies accessible for newcomers and genre veterans alike, while stunning anime-inspired visuals immerse you in a hand-crafted universe. With branching paths, thrilling missions, and a score system that rewards mastery, every flight is an adventure worth repeating.\n\nA Squad Worth Saving\nMeet Bowie, Thorne, Chuck, and Roe: the Blue Bombers. Four pilots, one unbreakable squad. Each one brings their own personality and voice to every sortie. With rival squad encounters and character banter woven throughout the campaign, getting to know them is half the adventure.\n\nFly Your Way\nNo two playthroughs are the same. Branching mission paths keep every flight fresh, with secrets and hidden paths rewarding players who want to master everything the game has to offer.\n\nMaster the Skies\nEasy to pick up. Deeply rewarding to master. Push yourself to earn every medal, uncover every secret path, and find the difference between finishing a mission and truly owning it.",
+  "bannerUrl": "http://api.nlib.cc/nx/01005AB028A12000/banner",
+  "iconUrl": "https://api.nlib.cc/nx/01005AB028A12000/icon/200",
+  "screenshots": [
+    "http://api.nlib.cc/nx/01005AB028A12000/screen/1",
+    "http://api.nlib.cc/nx/01005AB028A12000/screen/2",
+    "http://api.nlib.cc/nx/01005AB028A12000/screen/3",
+    "http://api.nlib.cc/nx/01005AB028A12000/screen/4",
+    "http://api.nlib.cc/nx/01005AB028A12000/screen/5",
+    "http://api.nlib.cc/nx/01005AB028A12000/screen/6"
+  ],
   "version": 0,
   "size": 1475238039
 }
