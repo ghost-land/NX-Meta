@@ -1,11 +1,18 @@
 {
-  "name": "CubicCosmos",
-  "publisher": "",
-  "releaseDate": "",
-  "description": "",
-  "bannerUrl": "",
-  "iconUrl": "",
-  "screenshots": [],
+  "name": "Cubic Cosmos",
+  "publisher": "Happy Player",
+  "releaseDate": "20261015",
+  "description": "Cubic Cosmos is a thrilling fast-paced roguelike card game. Build an unstoppable army of pawns, chain together massive combos, and enjoy endless possibilities!\n\nMix and Match Countless Exciting Strategies\n • Create an army of unstoppable pawns and build up their attributes to beat down the strongest of bosses!\n • Chain together abilities to unleash awesome combos, take endless turns, and deal massive damage... anything is possible!\n • Team up pawns to unlock incredible synergies and clear whole battlefields in a single shot!\n\nBuild an Unbeatable Deck\n • Combine cards and Relics to build an unstoppable deck.\n • Clear runs to unlock 12 different heroes across 3 classes with unique abilities.\n • With 240+ cards, create lethal combinations that are unique to you!\n • Explore unique effect combos with 50+ equippable Relics.\n • Tons of random events make each run a new adventure.\n\nRise to the Challenge in Multiple Game Modes\n • Endless Adventures: With fixed and random boss fights and daily challenges, you'll find new thrills in every run!\n • Scaling Difficulty: Prove yourself in 10+ difficulty levels and emerge stronger than ever.\n • Mastery Mode: Are you a true master of the cosmos? Put your perfectly crafted deck to the test in this high-pressure game mode.",
+  "bannerUrl": "http://api.nlib.cc/nx/01000500296CA000/banner",
+  "iconUrl": "https://api.nlib.cc/nx/01000500296CA000/icon/200",
+  "screenshots": [
+    "http://api.nlib.cc/nx/01000500296CA000/screen/1",
+    "http://api.nlib.cc/nx/01000500296CA000/screen/2",
+    "http://api.nlib.cc/nx/01000500296CA000/screen/3",
+    "http://api.nlib.cc/nx/01000500296CA000/screen/4",
+    "http://api.nlib.cc/nx/01000500296CA000/screen/5",
+    "http://api.nlib.cc/nx/01000500296CA000/screen/6"
+  ],
   "version": 0,
   "size": 610762671
 }

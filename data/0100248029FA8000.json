@@ -1,11 +1,18 @@
 {
-  "name": "v-crocs_world_5",
-  "publisher": "",
-  "releaseDate": "",
-  "description": "",
-  "bannerUrl": "",
-  "iconUrl": "",
-  "screenshots": [],
+  "name": "Croc's World 5",
+  "publisher": "Sprakelsoft",
+  "releaseDate": "20261015",
+  "description": "Millions have played the previous games in the \"Croc's World\" series – now it's time for \"Croc's World 5\"!\n\nRun, jump and swim your way through swamps, ancient Greece, Egypt and the world of the Maya. Whole sections of the levels are constantly on the move, so you have to time your jumps carefully – and in the gravity zones Croc simply carries on running along the ceiling.\n\nFeatures:\n– 60 varied levels across 4 islands\n– NEW: Gravity zones – walk on the ceiling in certain sections\n– NEW: Constantly moving sections of the level – time your jumps\n– Vastly improved graphics\n– 4 different worlds: swamp, Greece, Egypt and Maya\n– 4 wicked boss enemies\n– Collect up to 3 stars in every level\n– Retro mode with CRT screen effect for a true 80s feeling\n– Lots of challenging enemies",
+  "bannerUrl": "http://api.nlib.cc/nx/0100248029FA8000/banner",
+  "iconUrl": "https://api.nlib.cc/nx/0100248029FA8000/icon/200",
+  "screenshots": [
+    "http://api.nlib.cc/nx/0100248029FA8000/screen/1",
+    "http://api.nlib.cc/nx/0100248029FA8000/screen/2",
+    "http://api.nlib.cc/nx/0100248029FA8000/screen/3",
+    "http://api.nlib.cc/nx/0100248029FA8000/screen/4",
+    "http://api.nlib.cc/nx/0100248029FA8000/screen/5",
+    "http://api.nlib.cc/nx/0100248029FA8000/screen/6"
+  ],
   "version": 0,
   "size": 113179218
 }

@@ -1,11 +1,18 @@
 {
-  "name": "brw-mwsh",
-  "publisher": "",
-  "releaseDate": "",
-  "description": "",
-  "bannerUrl": "",
-  "iconUrl": "",
-  "screenshots": [],
+  "name": "Mouthwashing",
+  "publisher": "Critical Reflex",
+  "releaseDate": "20261029",
+  "description": "Mouthwashing is a first-person horror game following the dying crew of a shipwrecked space freighter.\n\nWho could have known what good ol’ Captain Curly was capable of? Guess he thought his crew dying alongside him was only right. But some men can’t even kill themselves properly. Maimed, limbless and unable to speak, but alive, Curly is now at the mercy of the crew he has doomed to a slow death.\n\nDescend into Madness\nFollow the lives of the crew as they weather starvation, isolation, and each other. People were never your strong suit anyway.\n\nZero Chance of Rescue\nThe ship will run out of power within six months. Food rations long before that.\n\nImmersive Storytelling\nPay attention to your surroundings.\n\nPsychological Scares\nYour eyes are lying.\n\nUnforgiving Narrative\nHope to die, or for goodness sake, pray that everyone else did.",
+  "bannerUrl": "http://api.nlib.cc/nx/0100434022E6A000/banner",
+  "iconUrl": "https://api.nlib.cc/nx/0100434022E6A000/icon/200",
+  "screenshots": [
+    "http://api.nlib.cc/nx/0100434022E6A000/screen/1",
+    "http://api.nlib.cc/nx/0100434022E6A000/screen/2",
+    "http://api.nlib.cc/nx/0100434022E6A000/screen/3",
+    "http://api.nlib.cc/nx/0100434022E6A000/screen/4",
+    "http://api.nlib.cc/nx/0100434022E6A000/screen/5",
+    "http://api.nlib.cc/nx/0100434022E6A000/screen/6"
+  ],
   "version": 0,
   "size": 667589686
 }

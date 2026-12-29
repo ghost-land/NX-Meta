@@ -1,11 +1,18 @@
 {
   "name": "The Mysterious Library",
-  "publisher": "",
-  "releaseDate": "",
-  "description": "",
-  "bannerUrl": "",
-  "iconUrl": "",
-  "screenshots": [],
+  "publisher": "HUNTERS",
+  "releaseDate": "20261015",
+  "description": "The Mysterious Library is a visual novel.\nRead your way through a variety of books, including eerie tales, heartwarming stories, and strange yet humorous adventures.\nYou can change the background music, featuring pieces such as Nocturne, Gnossienne, and Gymnopedie.\nTry to read every book and complete the entire collection.",
+  "bannerUrl": "http://api.nlib.cc/nx/01002DE028E88000/banner",
+  "iconUrl": "https://api.nlib.cc/nx/01002DE028E88000/icon/200",
+  "screenshots": [
+    "http://api.nlib.cc/nx/01002DE028E88000/screen/1",
+    "http://api.nlib.cc/nx/01002DE028E88000/screen/2",
+    "http://api.nlib.cc/nx/01002DE028E88000/screen/3",
+    "http://api.nlib.cc/nx/01002DE028E88000/screen/4",
+    "http://api.nlib.cc/nx/01002DE028E88000/screen/5",
+    "http://api.nlib.cc/nx/01002DE028E88000/screen/6"
+  ],
   "version": 0,
   "size": 224828834
 }

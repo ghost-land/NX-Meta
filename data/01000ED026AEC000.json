@@ -1,11 +1,18 @@
 {
   "name": "Arctic Eggs",
-  "publisher": "",
-  "releaseDate": "",
-  "description": "",
-  "bannerUrl": "",
-  "iconUrl": "",
-  "screenshots": [],
+  "publisher": "Critical Reflex",
+  "releaseDate": "20261210",
+  "description": "Eggs: perfection in two parts. The simple whites. The sublime yolk. Each the lesser without its partner. Chorus and verse. A symphony of flavor. The catchy tune reminding us of warm baths and late-night movies. The elevator music to whatever lies beyond.\n\nCooked on both sides. As always\n\nEmbrace the truth in Arctic Eggs, or the Tale of the Modern Odysseus. Slip into the boots of a humble Poultry Peddler, stripped of rank for crimes forgotten. Pan in hand, set forth and feed the hungry inhabitants of this humble habitat. It’s all in the wrist.\n\nSUBSCRIBE NOW TO EGGS+\nWhat are fish but eggs with extra steps? What is bacon but pigs without the fluff? How long should one cook a cigarette? Such questions have plagued poets and kings since man claimed fire. Perhaps in your journey you’ll find the answers. Or like, at least the answers for YOU, dude. That’s what matters most.\n\nTOUCH LIVES\nEveryone has a story. All you have to do is listen. Or don’t. You can just click real fast to get to the cooking parts. It’s not like we’re watching you. YOU bought the game. You can play it now YOU want. I mean, who am I to tell you what to do? Not really my vibe.\n\nREALISTIC PHYSICS\nThe game isn’t hard. Cooking is.\n\nCan you cook an egg on top of Mount Everest? I am not sure. But perhaps that’s irrelevant.",
+  "bannerUrl": "http://api.nlib.cc/nx/01000ED026AEC000/banner",
+  "iconUrl": "https://api.nlib.cc/nx/01000ED026AEC000/icon/200",
+  "screenshots": [
+    "http://api.nlib.cc/nx/01000ED026AEC000/screen/1",
+    "http://api.nlib.cc/nx/01000ED026AEC000/screen/2",
+    "http://api.nlib.cc/nx/01000ED026AEC000/screen/3",
+    "http://api.nlib.cc/nx/01000ED026AEC000/screen/4",
+    "http://api.nlib.cc/nx/01000ED026AEC000/screen/5",
+    "http://api.nlib.cc/nx/01000ED026AEC000/screen/6"
+  ],
   "version": 0,
   "size": 647219490
 }

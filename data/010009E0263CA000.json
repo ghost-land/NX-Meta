@@ -1,11 +1,18 @@
 {
-  "name": "Moomin : Midsummer Madness",
-  "publisher": "",
-  "releaseDate": "",
-  "description": "",
-  "bannerUrl": "",
-  "iconUrl": "",
-  "screenshots": [],
+  "name": "Moomin: Midsummer Madness",
+  "publisher": "Shochiku",
+  "releaseDate": "20261112",
+  "description": "Moomin: Midsummer Madness is a playful point-and-click adventure for children and adults alike.\nMoominvalley has been struck by a sudden flood and Moomintroll and Little My must go on an exciting adventure to find their way home.\nThere will be many surprises and reunions with old friends along the way!\n\n◆ An adventure game based on the original Moomin novel by Tove Jansson!\nFollow the story of Moominsummer Madness, featuring recreations of many iconic scenes, as well as a brand-new adventure created exclusively for this title.\n\n◆Explore the beautiful, hand-drawn Moominvalley\nWarm, hand-drawn art inspired by the original novel brings the beautiful world of Moominvalley to life.\n\n◆Enjoy exciting conversations, exploration, and mini-games\nTalk with all your favourite Moomin characters and play unique mini-games as you search for hidden clues to help you progress.\n\n◆A helpful hint feature\nDon’t worry if you get stuck, as the helpful hint feature is always there to guide you on your way, letting you enjoy the adventure at your own pace.\n\n◆Make the most of each characters’ personality and special abilities\nUse Moomintroll and Little My’s unique abilities to\novercome obstacles, solve puzzles, and find your way home.",
+  "bannerUrl": "http://api.nlib.cc/nx/010009E0263CA000/banner",
+  "iconUrl": "https://api.nlib.cc/nx/010009E0263CA000/icon/200",
+  "screenshots": [
+    "http://api.nlib.cc/nx/010009E0263CA000/screen/1",
+    "http://api.nlib.cc/nx/010009E0263CA000/screen/2",
+    "http://api.nlib.cc/nx/010009E0263CA000/screen/3",
+    "http://api.nlib.cc/nx/010009E0263CA000/screen/4",
+    "http://api.nlib.cc/nx/010009E0263CA000/screen/5",
+    "http://api.nlib.cc/nx/010009E0263CA000/screen/6"
+  ],
   "version": 0,
   "size": 1598181841
 }

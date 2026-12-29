@@ -1,11 +1,18 @@
 {
   "name": "Unpetrified: Echoes of Nature",
-  "publisher": "",
-  "releaseDate": "",
-  "description": "",
-  "bannerUrl": "",
-  "iconUrl": "",
-  "screenshots": [],
+  "publisher": "Mindscape",
+  "releaseDate": "20261110",
+  "description": "Embark on an Emotional Adventure\nUnpetrified: Echoes of Nature is a peaceful and reflective experience, filled with meaningful collectibles, unique emotion-driven interactions, and environmental puzzles. The orchestral soundtrack emphasizes an intimate storyline of unlikely friendship, loss, and love.\n\nExplore a Colorful World\nTravel across vast, beautifully diverse landscapes, each seamlessly blending into the next, filled with unique flora and fauna waiting to be discovered. The progress you make is reflected in the vibrant flowers blooming on the Golem’s back. There are many secrets and collectibles to discover, making for a rewarding exploration experience.\n\nMeet Cute Animals\nAlong the way, you’ll encounter a variety of charming creatures, such as squirrels, peacocks, armadillos, elephants, horses, meerkats and more. During your journey you also meet a curious Fox who turns out to be a helpful ally on your quest. As the adventure unfolds, the Golem and the Fox develop a deep and meaningful bond, highlighting the connection between Nature, and emotions in this ever-changing world.\n\nUncover Secrets\nSolve puzzles that shape the environment around you. Use the Golem’s abilities to interact with the world in creative ways, unlocking new paths and uncovering secrets. Hidden within the remnants of a lost civilization lies the means to reclaim and rejuvenate Nature.\n\nRestore Nature\nBorn again through magic, the Golem is deeply connected to the world around you. Its emotions are influenced by the environment in real time, shaping the weather, plants, and animals nearby. Embark on a journey of self-discovery, seeking purpose and a place to belong.",
+  "bannerUrl": "http://api.nlib.cc/nx/01002C3024354000/banner",
+  "iconUrl": "https://api.nlib.cc/nx/01002C3024354000/icon/200",
+  "screenshots": [
+    "http://api.nlib.cc/nx/01002C3024354000/screen/1",
+    "http://api.nlib.cc/nx/01002C3024354000/screen/2",
+    "http://api.nlib.cc/nx/01002C3024354000/screen/3",
+    "http://api.nlib.cc/nx/01002C3024354000/screen/4",
+    "http://api.nlib.cc/nx/01002C3024354000/screen/5",
+    "http://api.nlib.cc/nx/01002C3024354000/screen/6"
+  ],
   "version": 0,
   "size": 1173872896
 }

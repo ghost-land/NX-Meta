@@ -1,11 +1,18 @@
 {
   "name": "SUNSOFT is Back! Retro Game Selection 2",
-  "publisher": "",
-  "releaseDate": "",
-  "description": "",
-  "bannerUrl": "",
-  "iconUrl": "",
-  "screenshots": [],
+  "publisher": "SUNSOFT",
+  "releaseDate": "20261216",
+  "description": "The second installment of Sunsoft's Retro Game Selection series is here!\nThis collection brings together some of Sunsoft’s most memorable retro titles from the 1980s, from major hits to hidden gems known only to dedicated fans.\n\nUse the newly added save and rewind features to finally beat that game you could never quite beat back then.\nThe collection also includes a Gallery Mode featuring a selection of rare material from the original games, including concept artwork, promotional flyers, and more. Much of which you won't find anywhere else!\n\n【Included Titles】\nSuper Arabian\nSunsoft’s first home console game, released in 1985. In this action game, the hero sets out on a journey to rescue a kidnapped princess.\nDefeat enemies as you make your way through the game and collect all the Magic Jars. Take out multiple enemies at once to transform into the invincible Super Arabian!\n\nIkki\nThe quirky action game that became beloved as a “so-bad-it’s-good” classic, featuring multiplayer for up to two players at the same time. Gonbe, a young farmer, can no longer endure the heavy taxes imposed on his village and finally rises up in rebellion. Collect all the gold coins and rice balls and capture the local magistrate! Ikki is forever!\n\nThe Mystery of Atlantis\nOne day, the mysterious island of Atlantis suddenly rises from the sea. The protagonist sets off for Atlantis Island in search of his missing master.\nA high-difficulty action game featuring a whopping 100 stages. If you couldn’t beat it back then, use the save and rewind features and, this time, finally uncover the mystery of Atlantis!\n\nMaharaja\nAn adventure RPG hidden gem from Sunsoft, released in 1989. One day, while traveling in India, you discover a mysterious wooden box that the king Maharaja has been searching for. This discovery draws you into a battle that will ultimately determine the fate of the world...",
+  "bannerUrl": "http://api.nlib.cc/nx/010027502A090000/banner",
+  "iconUrl": "https://api.nlib.cc/nx/010027502A090000/icon/200",
+  "screenshots": [
+    "http://api.nlib.cc/nx/010027502A090000/screen/1",
+    "http://api.nlib.cc/nx/010027502A090000/screen/2",
+    "http://api.nlib.cc/nx/010027502A090000/screen/3",
+    "http://api.nlib.cc/nx/010027502A090000/screen/4",
+    "http://api.nlib.cc/nx/010027502A090000/screen/5",
+    "http://api.nlib.cc/nx/010027502A090000/screen/6"
+  ],
   "version": 0,
   "size": 483961243
 }

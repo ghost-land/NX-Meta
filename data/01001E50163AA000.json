@@ -1,11 +1,18 @@
 {
   "name": "Fallen City Brawl",
-  "publisher": "",
-  "releaseDate": "",
-  "description": "",
-  "bannerUrl": "",
-  "iconUrl": "",
-  "screenshots": [],
+  "publisher": "eastasiasoft",
+  "releaseDate": "20261028",
+  "description": "As a brutal battle for control of Fallen City’s criminal underworld rages, four strangers join forces to survive and reclaim the streets! With a ferocious wolf at their sides, these unlikely allies will face impossible odds. Along the way, motivations and past lives will collide, further testing their loyalty as well as their fighting skills. Only by binding together can they reach the final showdown that will decide who lives and who falls.\n\nInspired by arcade beat ’em ups of the late ’80s and early ’90s, Fallen City Brawl is a story of ambition and revenge told through intense side-scrolling pixel art action. Huge sprites and animated backgrounds breathe life into the dying city streets, while fighting mechanics offer uncommon depth with destructive combos, counters, air-throws, grappling, parries, special moves and “RIOT” supers! Animated cutscenes and a powerful soundtrack by famed composer Daniel Lindholm set the tone for urban mayhem, playable solo or with friends in local co-op!\n\nFeatures:\n\n• Fight through 7 stages of arcade-inspired action!\n• Choose between 4 playable characters.\n• Execute combos and specials with deep hand-to-hand combat mechanics.\n• Pick up weapons like pipes, bats, knives, firearms, oil drums, chainsaws and more!\n• Clear the screen with special attacks by upgradeable mercenary backup.\n• Battle it out solo or with friends in local co-op.\n• Command a wolf companion or unleash him and watch the carnage!\n• Get in the mood for mayhem with a soundtrack by Daniel Lindholm.",
+  "bannerUrl": "http://api.nlib.cc/nx/01001E50163AA000/banner",
+  "iconUrl": "https://api.nlib.cc/nx/01001E50163AA000/icon/200",
+  "screenshots": [
+    "http://api.nlib.cc/nx/01001E50163AA000/screen/1",
+    "http://api.nlib.cc/nx/01001E50163AA000/screen/2",
+    "http://api.nlib.cc/nx/01001E50163AA000/screen/3",
+    "http://api.nlib.cc/nx/01001E50163AA000/screen/4",
+    "http://api.nlib.cc/nx/01001E50163AA000/screen/5",
+    "http://api.nlib.cc/nx/01001E50163AA000/screen/6"
+  ],
   "version": 0,
   "size": 447017028
 }

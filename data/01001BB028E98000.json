@@ -1,11 +1,17 @@
 {
   "name": "Cat-Astrophy",
-  "publisher": "",
-  "releaseDate": "",
-  "description": "",
-  "bannerUrl": "",
-  "iconUrl": "",
-  "screenshots": [],
+  "publisher": "Pdpartid@games",
+  "releaseDate": "20261105",
+  "description": "Cat-Astrophy is a fast-paced, challenging space action roguelite: its Star Cursor system and evolving modules force you to adapt your build and playstyle in every run, generating chaotic combat and precise jumps. The game delivers constant tension and rewards both improvisation and technical mastery.\n\nIn each run, you’ll travel across procedurally generated planets, combining abilities, choosing paths, and mastering parkour and real-time combat mechanics. Runs are unique: find modules that alter your capabilities, discover hidden synergies, and decide whether to take risks or secure permanent upgrades with star fragments. Death is permanent: dying means learning, reconfiguring, and retrying with new strategies.\n\n● Cosmic Procedural Exploration: Traverse different planets each run, with rooms, routes, and secrets that constantly change, forcing you to adapt your decisions on the fly.\n● Agile, Strategic Combat: Use the Star Cursor to direct precise attacks while moving Polo; action is fluid, sharp, and packed with risk-reward moments.\n● Unique Builds Every Run: Discover modules and reconfigure abilities to create combinations that completely transform your playstyle.\n● Permanent Progression: Collect star fragments to unlock lasting upgrades that open new routes and tactical options between runs.\n● Impactful Paths and Decisions: Choose which planets to explore and which rewards to pursue; your choices shape the pace and difficulty of the adventure.\n● Parkour and Precision: Deadly jumps and challenging platforming sections that blend movement and combat in every encounter.\n● Cosmic Pixel Art Aesthetic: Vibrant worlds, alien creatures, and environments with personality reinforce the game’s tense and frantic tone.\n● Mystery-Driven Story: Discover why Polo was abducted and what forces caused the cat-astrophe; the narrative complements the action without overshadowing gameplay.\n\nCat-Astrophy is for players seeking intensity, replayability, and meaningful decisions. Every death teaches you something new: learn, adjust your build, and overcome what once defeated you.",
+  "bannerUrl": "http://api.nlib.cc/nx/01001BB028E98000/banner",
+  "iconUrl": "https://api.nlib.cc/nx/01001BB028E98000/icon/200",
+  "screenshots": [
+    "http://api.nlib.cc/nx/01001BB028E98000/screen/1",
+    "http://api.nlib.cc/nx/01001BB028E98000/screen/2",
+    "http://api.nlib.cc/nx/01001BB028E98000/screen/3",
+    "http://api.nlib.cc/nx/01001BB028E98000/screen/4",
+    "http://api.nlib.cc/nx/01001BB028E98000/screen/5"
+  ],
   "version": 0,
   "size": 426696625
 }

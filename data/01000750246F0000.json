@@ -1,11 +1,18 @@
 {
   "name": "Shrek 2 Remastered",
-  "publisher": "",
-  "releaseDate": "",
-  "description": "",
-  "bannerUrl": "",
-  "iconUrl": "",
-  "screenshots": [],
+  "publisher": "Aspyr",
+  "releaseDate": "20261110",
+  "description": "Journey through the fairytale kingdom of Far Far Away from Shrek’s swamp to Fiona’s castle and everywhere in between, in a classic action-adventure experience inspired by the DreamWorks Animation movie. Play solo or with up to three friends in co-op, take control of your favorite Shrek heroes as you smash, throw and kick your way against iconic characters from the franchise.\n\nImproved graphics: Everything has been rebuilt with better textures, enhanced UI, 4K resolution and cutscenes.\n\nNew features: Create timeless snapshots using the new Photo Mode and unlock cheats in Cheat Mode to make your playthrough a seamless experience.\n\nUp to 4-player Couch Co-op, Online or Mixed: A cozy, team-based co-op action-adventure game, playable solo or up to 4-Player Couch Co-Op, Online Multiplayer, and Mixed Online Multiplayer & Couch Co-Op.\n\nImmersive levels straight out of a fairytale: From Shrek’s swamp to the castle of Far Far Away, relive iconic moments from the movie featuring beloved characters and hidden Easter Eggs.\n\nSwap heroes at any time: Swap your hero to battle enemies, conquer bosses, and solve environmental puzzles using their unique abilities to advance in the story.\n\nTravel back to a nostalgic era of gaming for some pick-up-and-play casual fun.",
+  "bannerUrl": "http://api.nlib.cc/nx/01000750246F0000/banner",
+  "iconUrl": "https://api.nlib.cc/nx/01000750246F0000/icon/200",
+  "screenshots": [
+    "http://api.nlib.cc/nx/01000750246F0000/screen/1",
+    "http://api.nlib.cc/nx/01000750246F0000/screen/2",
+    "http://api.nlib.cc/nx/01000750246F0000/screen/3",
+    "http://api.nlib.cc/nx/01000750246F0000/screen/4",
+    "http://api.nlib.cc/nx/01000750246F0000/screen/5",
+    "http://api.nlib.cc/nx/01000750246F0000/screen/6"
+  ],
   "version": 0,
   "size": 1495875223
 }

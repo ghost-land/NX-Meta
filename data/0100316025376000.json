@@ -1,11 +1,17 @@
 {
   "name": "Dome Keeper",
-  "publisher": "",
-  "releaseDate": "",
-  "description": "",
-  "bannerUrl": "",
-  "iconUrl": "",
-  "screenshots": [],
+  "publisher": "Raw Fury",
+  "releaseDate": "20261214",
+  "description": "Defend against waves of alien monsters in this unique roguelike action mining game. Use the time between attacks to dig beneath the surface in search of valuable resources and relics – deliver them back to your dome to unlock powerful upgrades and useful new gadgets.\n\nBut it won’t be long until the relentless monsters return - do you risk delving deeper into the mine? Or return to base and prepare for imminent attack? The choice is yours, but make it quickly!\n\nDig\n\nUse your drill and keeper equipment to quickly dig out tunnels and explore the depths beneath your dome. Each run has its own unique, procedurally generated map filled with resources and caves to discover, along with additional gadgets to obtain.\n\nDefend\n\nProtect your dome by operating its powerful weaponry to defend against waves of monster attacks. Upgrade, repair and repel a variety of enemy types that approach across air and ground, each with their own unique attack methods and movement patterns.\n\nDevelop\n\nSpend resources to unlock useful upgrades. Improve dome defences, enhance the impact of your drill, or increase movement speed – choose carefully and strategise to increase odds of survival.\n\nDiscover\n\nCustomise your setup and find a playstyle that works for you by choosing from two unique keeper types, four different domes, and four primary gadgets. Pick a run modifier, adjust difficulty settings and discover dozens of secondary gadgets while you dig through the earth.\n\nMultiplayer\n\nExplore the world of Dome Keeper with friends! Defend your dome together in two player co-op, or go versus in a battle to survive the longest or deliver the most resources.",
+  "bannerUrl": "http://api.nlib.cc/nx/0100316025376000/banner",
+  "iconUrl": "https://api.nlib.cc/nx/0100316025376000/icon/200",
+  "screenshots": [
+    "http://api.nlib.cc/nx/0100316025376000/screen/1",
+    "http://api.nlib.cc/nx/0100316025376000/screen/2",
+    "http://api.nlib.cc/nx/0100316025376000/screen/3",
+    "http://api.nlib.cc/nx/0100316025376000/screen/4",
+    "http://api.nlib.cc/nx/0100316025376000/screen/5"
+  ],
   "version": 0,
   "size": 431400592
 }

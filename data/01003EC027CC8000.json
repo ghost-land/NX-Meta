@@ -1,11 +1,18 @@
 {
-  "name": "Deep Rock Galactic: Survivor",
-  "publisher": "",
-  "releaseDate": "",
-  "description": "",
-  "bannerUrl": "",
-  "iconUrl": "",
-  "screenshots": [],
+  "name": "Deep Rock Galactic: Survivor - Nintendo Switch™ 2 Edition",
+  "publisher": "Ghost Ship Publishing",
+  "releaseDate": "20261009",
+  "description": "DEEP ROCK GALACTIC: SURVIVOR is a single player survivor-like auto-shooter. Take on hordes of lethal aliens, mine riches, and unlock powerful upgrades to survive, as you wield the full arsenal of Deep Rock Galactic. It's one dwarf against all of Planet Hoxxes!",
+  "bannerUrl": "http://api.nlib.cc/nx/01003EC027CC8000/banner",
+  "iconUrl": "https://api.nlib.cc/nx/01003EC027CC8000/icon/200",
+  "screenshots": [
+    "http://api.nlib.cc/nx/01003EC027CC8000/screen/1",
+    "http://api.nlib.cc/nx/01003EC027CC8000/screen/2",
+    "http://api.nlib.cc/nx/01003EC027CC8000/screen/3",
+    "http://api.nlib.cc/nx/01003EC027CC8000/screen/4",
+    "http://api.nlib.cc/nx/01003EC027CC8000/screen/5",
+    "http://api.nlib.cc/nx/01003EC027CC8000/screen/6"
+  ],
   "version": 0,
   "size": 937635681
 }

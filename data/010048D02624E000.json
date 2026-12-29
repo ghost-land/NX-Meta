@@ -1,11 +1,18 @@
 {
   "name": "Dungeon Of Dragon Knight Remake",
-  "publisher": "",
-  "releaseDate": "",
-  "description": "",
-  "bannerUrl": "",
-  "iconUrl": "",
-  "screenshots": [],
+  "publisher": "Shanghai QuanYu Network Technology",
+  "releaseDate": "20261105",
+  "description": "Dungeon Of Dragon Knight Remake is a first-person dungeon-crawling RPG inspired by classic role-playing adventures.\n\nCreate your own party and venture deep into dangerous dungeons filled with monsters, traps, puzzles and hidden secrets. Carefully explore your surroundings, discover concealed passages and mechanisms, collect weapons, armor and useful items, and strengthen your party through battle.\n\nThe game combines grid-based movement with real-time combat, character development, equipment management and dungeon puzzles. Each character has different abilities and traits, so choosing the right party formation and equipment is essential to surviving the dangers ahead.\n\nThe remake retains the core gameplay of the original while improving the visuals, controls and overall gameplay experience.\n\nGather your party, enter the dungeon once again, and discover what lies hidden in the depths of Dungeon Of Dragon Knight.",
+  "bannerUrl": "http://api.nlib.cc/nx/010048D02624E000/banner",
+  "iconUrl": "https://api.nlib.cc/nx/010048D02624E000/icon/200",
+  "screenshots": [
+    "http://api.nlib.cc/nx/010048D02624E000/screen/1",
+    "http://api.nlib.cc/nx/010048D02624E000/screen/2",
+    "http://api.nlib.cc/nx/010048D02624E000/screen/3",
+    "http://api.nlib.cc/nx/010048D02624E000/screen/4",
+    "http://api.nlib.cc/nx/010048D02624E000/screen/5",
+    "http://api.nlib.cc/nx/010048D02624E000/screen/6"
+  ],
   "version": 0,
   "size": 892707823
 }

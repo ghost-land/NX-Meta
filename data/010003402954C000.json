@@ -1,11 +1,18 @@
 {
   "name": "GRIME II",
-  "publisher": "",
-  "releaseDate": "",
-  "description": "",
-  "bannerUrl": "",
-  "iconUrl": "",
-  "screenshots": [],
+  "publisher": "Kwalee",
+  "releaseDate": "20261126",
+  "description": "Become a stealer of forms in GRIME II, the sequel to 2021's acclaimed action-adventure metroidvania. You are a Formless - an art mimic, absorbing creatures and summoning molds in their shape.\n\nVenture into a new and mysterious land in the GRIME universe, where danger and wonder await around every corner. Use your surroundings in tandem with your summoned molds to overcome deadly enemies and epic bosses, all the while exploring a deep world full of diverse cultures and characters.\n\nCreate your own playstyle by choosing from a variety of abilities, weapons, and mold summons. Learn the makings of your enemies as you summon their form to both aid you in combat, as well as in exploring the various secrets paths of the world.\n\nFEATURES\n\nMolds- Absorb defeated enemies, shaping them into molds which can then be used for special attacks.\nUse molds to throw enemies, fire projectiles, stun, and even turn into summons.\n\nEnvironmental Combat - Wherever you go, the environment provides ample opportunities to damage enemies nearby or from a distance. Be wary, for they can do the same to you!\n\nParry and Grasp - Send hand-tendrils to either parry enemy attacks or grasp and absorb them, drawing you closer to learning their shape.\n\nA Lived-in World - Discover incredible locations made of painted nails and giant vases, each with its own unique civilization, culture, and deep characters to converse with.\n\nCustomise your playstyle with over 30 weapons, 20 armours and over 40 abilities.",
+  "bannerUrl": "http://api.nlib.cc/nx/010003402954C000/banner",
+  "iconUrl": "https://api.nlib.cc/nx/010003402954C000/icon/200",
+  "screenshots": [
+    "http://api.nlib.cc/nx/010003402954C000/screen/1",
+    "http://api.nlib.cc/nx/010003402954C000/screen/2",
+    "http://api.nlib.cc/nx/010003402954C000/screen/3",
+    "http://api.nlib.cc/nx/010003402954C000/screen/4",
+    "http://api.nlib.cc/nx/010003402954C000/screen/5",
+    "http://api.nlib.cc/nx/010003402954C000/screen/6"
+  ],
   "version": 0,
   "size": 2565033029
 }

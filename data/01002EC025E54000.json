@@ -1,11 +1,18 @@
 {
-  "name": "Barbie Rewind",
-  "publisher": "",
-  "releaseDate": "",
-  "description": "",
-  "bannerUrl": "",
-  "iconUrl": "",
-  "screenshots": [],
+  "name": "Barbie™ Rewind",
+  "publisher": "Atari",
+  "releaseDate": "20261112",
+  "description": "Decorate the DreamHouse™ through the decades, while playing classic Barbie games in this cozy and creative game. Barbie™ Rewind pulls you back in time through iconic eras of Barbie with stunning pixel art and retro style. Your bestie, Barbie, invites you into her world and entrusts you to update her DreamHouse with your unique style, using items from 65+ years of Barbie history.\n\nChoose from three retro DreamHouse designs for your exterior facade, walls, and floors. You can even mix-and-match them from room to room. Style each room with a fabulous collection of furniture, decor, and accessories, inspired by real Barbie playsets throughout the decades. From a classic pink vanity to a ‘90s inflatable chair, make the DreamHouse unique to your style and creativity.\n\nBarbie has also left you her game collection of 16 Barbie video games from 1991 through 2007. Titles include Barbie™Pet Rescue, Barbie™ Horse Adventures™: Blue Ribbon Race™, and the never-before-released game, Barbie: Vacation Adventure.  Play through the collection to complete additional quests and unlock more items.\n\nPlenty of familiar friends (Ken, Teresa, and Christie!) pop in to get your help with designs for them, too. You can also flip through the pages of Barbie history in the beautiful digital Lookbook.\n\nFEATURES\n\n- Decorate the DreamHouse! Help Barbie decorate with furniture, decor, and accessories inspired by Barbie playsets throughout the years.\n\n- Express Yourself. With 250+ pieces of furniture, decor, and accessories to unlock, the possibilities are endless.\n\n- Play 16 classic Barbie video games.\n\n- Barbie is calling! She leads you through the game and calls you with regular updates and new quests to complete.\n\n- Exclusive digital Lookbook. Flip through the pages of Barbie history, featuring the stories behind some of her most iconic DreamHouses and playsets.",
+  "bannerUrl": "http://api.nlib.cc/nx/01002EC025E54000/banner",
+  "iconUrl": "https://api.nlib.cc/nx/01002EC025E54000/icon/200",
+  "screenshots": [
+    "http://api.nlib.cc/nx/01002EC025E54000/screen/1",
+    "http://api.nlib.cc/nx/01002EC025E54000/screen/2",
+    "http://api.nlib.cc/nx/01002EC025E54000/screen/3",
+    "http://api.nlib.cc/nx/01002EC025E54000/screen/4",
+    "http://api.nlib.cc/nx/01002EC025E54000/screen/5",
+    "http://api.nlib.cc/nx/01002EC025E54000/screen/6"
+  ],
   "version": 0,
   "size": 3748221395
 }

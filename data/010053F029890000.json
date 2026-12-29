@@ -1,11 +1,18 @@
 {
   "name": "Fishing Valley Remastered",
-  "publisher": "",
-  "releaseDate": "",
-  "description": "",
-  "bannerUrl": "",
-  "iconUrl": "",
-  "screenshots": [],
+  "publisher": "Pancake Games",
+  "releaseDate": "20261017",
+  "description": "One small boat. One simple rod. A whole valley waiting beyond the next haven.\n\nFishing Valley Remastered is a quest-driven fishing journey where every trip takes you a little farther. Travel from haven to haven, meet new characters, take on quests, and unlock new waters filled with new species and challenges to discover.\n\nEvery catch can move your journey forward. Sell your haul to upgrade your fishing gear and boat, opening the way to more distant waters and tougher catches — or keep your favorite fish and give them a home in your own aquarium.\n\nSome species are easy to find. Others may take the right location, the right equipment, and a little more skill. Chase rare catches, complete your collection, follow the story, or simply take the boat out and enjoy the peaceful rhythm of fishing at your own pace.\n\n• Travel from haven to haven and take on quests along the way\n• Discover and collect a variety of fish species\n• Upgrade your fishing gear and boat to reach new waters\n• Keep your favorite catches and grow your own aquarium\n• Follow the story or simply enjoy fishing at your own pace\n\nFishing Valley Remastered brings the original adventure back with refreshed presentation, refined gameplay, and a renewed focus on exploration, progression, and the satisfaction of one more cast.",
+  "bannerUrl": "http://api.nlib.cc/nx/010053F029890000/banner",
+  "iconUrl": "https://api.nlib.cc/nx/010053F029890000/icon/200",
+  "screenshots": [
+    "http://api.nlib.cc/nx/010053F029890000/screen/1",
+    "http://api.nlib.cc/nx/010053F029890000/screen/2",
+    "http://api.nlib.cc/nx/010053F029890000/screen/3",
+    "http://api.nlib.cc/nx/010053F029890000/screen/4",
+    "http://api.nlib.cc/nx/010053F029890000/screen/5",
+    "http://api.nlib.cc/nx/010053F029890000/screen/6"
+  ],
   "version": 0,
   "size": 405124240
 }

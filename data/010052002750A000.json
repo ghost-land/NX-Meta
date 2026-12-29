@@ -1,11 +1,17 @@
 {
-  "name": "brw-wcmq",
-  "publisher": "",
-  "releaseDate": "",
-  "description": "",
-  "bannerUrl": "",
-  "iconUrl": "",
-  "screenshots": [],
+  "name": "Winx Club - Moonlight Quest",
+  "publisher": "Balio Studio",
+  "releaseDate": "20261130",
+  "description": "TRANSFORM AND TAKE FLIGHT\nPlay as Bloom, transform at will and spread your wings! Fly freely across the open world and rediscover the iconic locations of the original Winx Club series, from the ground and the skies, in search of secrets and surprises.\n\nA BRAND-NEW STORY\nThe mysterious Festival of the 100 Moons will not go as planned... Explore, master your magical powers and fight epic battles to overcome the dangers threatening the Magic Dimension.\n\nCHALLENGES AND PLAYABLE CHARACTERS\nExtend the adventure beyond the main quest:\n- 32 challenges across 4 game modes\n- Activities to share with family and friends\n- 24 playable characters in Challenge Mode, so you can play as your favorite heroines from the Winx Club universe\n\nGet your wings ready - a brand-new magical adventure is about to begin.",
+  "bannerUrl": "http://api.nlib.cc/nx/010052002750A000/banner",
+  "iconUrl": "https://api.nlib.cc/nx/010052002750A000/icon/200",
+  "screenshots": [
+    "http://api.nlib.cc/nx/010052002750A000/screen/1",
+    "http://api.nlib.cc/nx/010052002750A000/screen/2",
+    "http://api.nlib.cc/nx/010052002750A000/screen/3",
+    "http://api.nlib.cc/nx/010052002750A000/screen/4",
+    "http://api.nlib.cc/nx/010052002750A000/screen/5"
+  ],
   "version": 0,
   "size": 1281129966
 }

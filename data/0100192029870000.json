@@ -1,11 +1,18 @@
 {
-  "name": "Cielvia Inherited By Defeat",
-  "publisher": "",
-  "releaseDate": "",
-  "description": "",
-  "bannerUrl": "",
-  "iconUrl": "",
-  "screenshots": [],
+  "name": "Cielvia-Inherited By Defeat-",
+  "publisher": "MomomoGameWorks",
+  "releaseDate": "20261119",
+  "description": "The young girl Cielvia continues to fight in a world overrun by monsters.\n\nLight Form specializes in ranged attacks, while Dark Form excels in close combat.\nSwitch between these two forms to take on hordes of enemies and powerful bosses.\n\nDefeat is not the end.\nGain new powers through battle, create your own unique build, and challenge yourself again and again.\n\n【Switch Between Light and Dark Forms】\nLight Form allows you to unleash wide-ranging ranged attacks, while Dark Form delivers powerful melee strikes.\nSwitch forms to adapt to the situation and discover the most effective way to fight.\n\n【A Different Build Every Run】\nThe abilities you acquire throughout the game change the way you fight.\nWill you strengthen your attacks or improve your survivability?\nYour choices can lead to completely different playstyles.\n\n【Grow Stronger Through Defeat】\nWhen you are defeated by an enemy, you may be able to extract a special ability from them.\nEven when facing a formidable foe, you can gain new powers and rise to challenge them once more.\n\n【Unique Enemies and Powerful Bosses】\nMonsters with distinct abilities and behaviors stand in your way.\nStudy their attack patterns, exploit their weaknesses, and claim victory.",
+  "bannerUrl": "http://api.nlib.cc/nx/0100192029870000/banner",
+  "iconUrl": "https://api.nlib.cc/nx/0100192029870000/icon/200",
+  "screenshots": [
+    "http://api.nlib.cc/nx/0100192029870000/screen/1",
+    "http://api.nlib.cc/nx/0100192029870000/screen/2",
+    "http://api.nlib.cc/nx/0100192029870000/screen/3",
+    "http://api.nlib.cc/nx/0100192029870000/screen/4",
+    "http://api.nlib.cc/nx/0100192029870000/screen/5",
+    "http://api.nlib.cc/nx/0100192029870000/screen/6"
+  ],
   "version": 0,
   "size": 200252934
 }
